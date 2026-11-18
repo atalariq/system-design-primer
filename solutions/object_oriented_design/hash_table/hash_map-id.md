@@ -1,0 +1,74 @@
+---
+layout: reader
+lang: id
+title: Merancang hash map
+---
+
+
+[Unduh notebook Indonesia](hash_map-id.ipynb)
+
+
+Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
+
+# Merancang hash map
+
+## Batasan dan asumsi
+
+* Demi kesederhanaan, apakah key hanya berupa integer?
+    * Ya
+* Untuk collision resolution, dapatkah kita menggunakan chaining?
+    * Ya
+* Apakah kita perlu memperhatikan load factor?
+    * Tidak
+* Dapatkah kita mengasumsikan input valid, atau kita harus memvalidasinya?
+    * Asumsikan input valid
+* Dapatkah kita mengasumsikan data ini muat di memory?
+    * Ya
+
+## Solusi
+
+```python
+%%writefile hash_map.py
+class Item(object):
+
+    def __init__(self, key, value):
+        self.key = key
+        self.value = value
+
+
+class HashTable(object):
+
+    def __init__(self, size):
+        self.size = size
+        self.table = [[] for _ in range(self.size)]
+
+    def _hash_function(self, key):
+        return key % self.size
+
+    def set(self, key, value):
+        hash_index = self._hash_function(key)
+        for item in self.table[hash_index]:
+            if item.key == key:
+                item.value = value
+                return
+        self.table[hash_index].append(Item(key, value))
+
+    def get(self, key):
+        hash_index = self._hash_function(key)
+        for item in self.table[hash_index]:
+            if item.key == key:
+                return item.value
+        raise KeyError('Key not found')
+
+    def remove(self, key):
+        hash_index = self._hash_function(key)
+        for index, item in enumerate(self.table[hash_index]):
+            if item.key == key:
+                del self.table[hash_index][index]
+                return
+        raise KeyError('Key not found')
+```
+
+```text
+Overwriting hash_map.py
+```

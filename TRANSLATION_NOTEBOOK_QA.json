@@ -1,0 +1,98 @@
+[
+  {
+    "source": "solutions/object_oriented_design/call_center/call_center.ipynb",
+    "translation": "solutions/object_oriented_design/call_center/call_center-id.ipynb",
+    "source_sha256": "63868054cca6d3327b77c743720f29ad45f927b5d1c870d98336dee7dd59a437",
+    "markdown_cells": 4,
+    "code_and_outputs_identical": true,
+    "status": "translated-independently-ai-reviewed",
+    "reviewer": "coordinator Codex",
+    "human_review": false,
+    "independent_review": {
+      "reviewer": "Codex engineering_review",
+      "date": "2026-11-18",
+      "result": "all24 prose pairs passed; code/output equality verified",
+      "human_review": false
+    }
+  },
+  {
+    "source": "solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb",
+    "translation": "solutions/object_oriented_design/deck_of_cards/deck_of_cards-id.ipynb",
+    "source_sha256": "7811560f5be0fee28e6dc65cd74934b65e8ebc72968e4f01ffbccabdf43718db",
+    "markdown_cells": 4,
+    "code_and_outputs_identical": true,
+    "status": "translated-independently-ai-reviewed",
+    "reviewer": "coordinator Codex",
+    "human_review": false,
+    "independent_review": {
+      "reviewer": "Codex engineering_review",
+      "date": "2026-11-18",
+      "result": "all24 prose pairs passed; code/output equality verified",
+      "human_review": false
+    }
+  },
+  {
+    "source": "solutions/object_oriented_design/hash_table/hash_map.ipynb",
+    "translation": "solutions/object_oriented_design/hash_table/hash_map-id.ipynb",
+    "source_sha256": "f0940496c720b3489c307aac6a8d0f044e73b94915e35acee287183b3c8be8d7",
+    "markdown_cells": 4,
+    "code_and_outputs_identical": true,
+    "status": "translated-independently-ai-reviewed",
+    "reviewer": "coordinator Codex",
+    "human_review": false,
+    "independent_review": {
+      "reviewer": "Codex engineering_review",
+      "date": "2026-11-18",
+      "result": "all24 prose pairs passed; code/output equality verified",
+      "human_review": false
+    }
+  },
+  {
+    "source": "solutions/object_oriented_design/lru_cache/lru_cache.ipynb",
+    "translation": "solutions/object_oriented_design/lru_cache/lru_cache-id.ipynb",
+    "source_sha256": "2b0b2f76ebdc7cfcb5e48e522db6627daacb556ffe39566978cb6caa3f08a5a8",
+    "markdown_cells": 4,
+    "code_and_outputs_identical": true,
+    "status": "translated-independently-ai-reviewed",
+    "reviewer": "coordinator Codex",
+    "human_review": false,
+    "independent_review": {
+      "reviewer": "Codex engineering_review",
+      "date": "2026-11-18",
+      "result": "all24 prose pairs passed; code/output equality verified",
+      "human_review": false
+    }
+  },
+  {
+    "source": "solutions/object_oriented_design/online_chat/online_chat.ipynb",
+    "translation": "solutions/object_oriented_design/online_chat/online_chat-id.ipynb",
+    "source_sha256": "498497ff64e00bb22117e4e468ef13df13da5fb8bd215447bb73a0f0bffd894f",
+    "markdown_cells": 4,
+    "code_and_outputs_identical": true,
+    "status": "translated-independently-ai-reviewed",
+    "reviewer": "coordinator Codex",
+    "human_review": false,
+    "independent_review": {
+      "reviewer": "Codex engineering_review",
+      "date": "2026-11-18",
+      "result": "all24 prose pairs passed; code/output equality verified",
+      "human_review": false
+    }
+  },
+  {
+    "source": "solutions/object_oriented_design/parking_lot/parking_lot.ipynb",
+    "translation": "solutions/object_oriented_design/parking_lot/parking_lot-id.ipynb",
+    "source_sha256": "f8a38f493fa001b2d36d212f6e6913e6c9fff401d75a8e44549604cde4ca8bd9",
+    "markdown_cells": 4,
+    "code_and_outputs_identical": true,
+    "status": "translated-independently-ai-reviewed",
+    "reviewer": "coordinator Codex",
+    "human_review": false,
+    "independent_review": {
+      "reviewer": "Codex engineering_review",
+      "date": "2026-11-18",
+      "result": "all24 prose pairs passed; code/output equality verified",
+      "human_review": false
+    }
+  }
+]

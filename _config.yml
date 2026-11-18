@@ -1,0 +1,23 @@
+title: System Design Primer — Indonesia
+url: https://www.atalariq.dev
+baseurl: /system-design-primer
+repository: atalariq/system-design-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+exclude:
+  - scripts
+  - TRANSLATION_QA.json
+  - TRANSLATION_STATUS.md
+  - TRANSLATION_PROGRESS.json
+  - TRANSLATION_GUIDE.md
+  - TRANSLATION_GLOSSARY.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: reader

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | escape }}</title>
+<link rel="stylesheet" href="{{ '/assets/reader.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#content">Lewati ke isi</a>
+<header><a href="{{ '/' | relative_url }}">System Design Primer — Indonesia</a> · <a href="{{ '/README-id.html' | relative_url }}">Materi</a> · <a href="https://github.com/atalariq/system-design-primer">Repository</a></header>
+<aside>Terjemahan komunitas untuk belajar, dibuat dan diperiksa dengan bantuan AI; belum ditinjau manusia. Sumber: Donne Martin dan kontributor <a href="https://github.com/donnemartin/system-design-primer/tree/ae9bbd7b02d90b9866215de185217d33f39ab733">System Design Primer</a>. Materi dan adaptasi: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Terjemahan ini tidak menyiratkan dukungan resmi penulis.</aside>
+<main id="content">{{ content }}</main>
+<footer><a href="{{ '/' | relative_url }}">Beranda</a> · <a href="#content">Kembali ke awal isi</a></footer>
+</body>
+</html>
