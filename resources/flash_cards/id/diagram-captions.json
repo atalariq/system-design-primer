@@ -1,0 +1,2797 @@
+{
+  "schema": 1,
+  "language": "id",
+  "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+  "source_repository": "https://github.com/donnemartin/system-design-primer",
+  "policy": "Gambar sumber tidak diubah, tidak diganti, dan tidak diringkas. Keterangan bahasa Indonesia menemani gambar di dokumen, di halaman keterangan diagram, dan di kartu Anki yang memuat gambar yang sama. Label teknis (nama komponen, protokol, pola, produk) dipertahankan dalam bahasa Inggris; teks penjelas yang terbaca diterjemahkan.",
+  "counts": {
+    "references": 59,
+    "urls": 57,
+    "images": 50,
+    "media": 45
+  },
+  "documents": {
+    "README.md": {
+      "translation": "README-id.md",
+      "title": "README"
+    },
+    "solutions/system_design/mint/README.md": {
+      "translation": "solutions/system_design/mint/README-id.md",
+      "title": "mint"
+    },
+    "solutions/system_design/pastebin/README.md": {
+      "translation": "solutions/system_design/pastebin/README-id.md",
+      "title": "pastebin"
+    },
+    "solutions/system_design/query_cache/README.md": {
+      "translation": "solutions/system_design/query_cache/README-id.md",
+      "title": "query_cache"
+    },
+    "solutions/system_design/sales_rank/README.md": {
+      "translation": "solutions/system_design/sales_rank/README-id.md",
+      "title": "sales_rank"
+    },
+    "solutions/system_design/scaling_aws/README.md": {
+      "translation": "solutions/system_design/scaling_aws/README-id.md",
+      "title": "scaling_aws"
+    },
+    "solutions/system_design/social_graph/README.md": {
+      "translation": "solutions/system_design/social_graph/README-id.md",
+      "title": "social_graph"
+    },
+    "solutions/system_design/twitter/README.md": {
+      "translation": "solutions/system_design/twitter/README-id.md",
+      "title": "twitter"
+    },
+    "solutions/system_design/web_crawler/README.md": {
+      "translation": "solutions/system_design/web_crawler/README-id.md",
+      "title": "web_crawler"
+    }
+  },
+  "diagrams": [
+    {
+      "id": "jj3a5n8",
+      "anchor": "diagram-jj3a5n8",
+      "title": "Arsitektur akhir pada skala besar",
+      "image": {
+        "path": "images/jj3A5N8.png",
+        "sha256": "963c16b9d49f788d04bbe0ed2d74de50e438a47426e37fe9393a416121970686",
+        "width": 1234,
+        "height": 1666
+      },
+      "asset_copy": "assets/diagrams/sdp_id_963c16b9d49f788d04bb.png",
+      "media_name": "_sdp_id_963c16b9d49f788d04bb.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_963c16b9d49f788d04bb.png",
+        "images/jj3A5N8.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "The System Design Primer",
+          "alt": "",
+          "kind": "html"
+        },
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-a-system-that-scales-to-millions-of-users-on-aws",
+          "section_title": "Rancang sistem yang dapat menangani jutaan pengguna di AWS",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/scaling_aws/README.md",
+          "translation": "solutions/system_design/scaling_aws/README-id.md",
+          "section_anchor": null,
+          "section_title": "Users+++++",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Worker Service",
+          "Queue",
+          "Write API Async",
+          "Write API",
+          "Read API",
+          "Memory Cache",
+          "NoSQL",
+          "SQL Write Master-Slave",
+          "SQL Read Replicas",
+          "Object Store",
+          "Customers A-M SQL",
+          "Customers N-Z SQL",
+          "Customers SQL",
+          "Products SQL",
+          "Sharding",
+          "Federation"
+        ],
+        "translated": []
+      },
+      "caption": "Arsitektur akhir latihan scaling: Client memakai DNS dan dilayani CDN untuk konten statis; permintaan dinamis masuk lewat Load Balancer ke Web Server. Jalur tulis memakai Write API dan Write API Async dengan bantuan Queue serta Worker Service; jalur baca memakai Read API dan Memory Cache. Penyimpanan mencakup NoSQL, SQL Write Master-Slave, SQL Read Replicas, dan Object Store. Dua shard Customers A-M SQL serta Customers N-Z SQL menunjukkan Sharding, sedangkan Customers SQL dan Products SQL menunjukkan Federation.",
+      "order": 0
+    },
+    {
+      "id": "zdcakb3",
+      "anchor": "diagram-zdcakb3",
+      "title": "Deck Anki System Design dan System Design Exercises",
+      "image": {
+        "path": "images/zdCAkB3.png",
+        "sha256": "4f33f4578d9f4b7dbe874ea17790fa8911b108c5f70e2f20fa429c6728465762",
+        "width": 2880,
+        "height": 2560
+      },
+      "asset_copy": null,
+      "media_name": null,
+      "source_urls": [
+        "images/zdCAkB3.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Anki flashcards",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "System Design",
+          "System Design Exercises",
+          "User datagram protocol (UDP)",
+          "Step 2: Create a high level design",
+          "UDP",
+          "connectionless",
+          "DHCP",
+          "TCP",
+          "VoIP",
+          "AGAIN",
+          "HARD",
+          "GOOD",
+          "EASY",
+          "Client",
+          "Web Server",
+          "Search API",
+          "User Graph Service",
+          "Lookup Service",
+          "Person Server"
+        ],
+        "translated": [
+          {
+            "en": "Not all data is present. Do not resend.",
+            "id": "Tidak semua data tersedia. Jangan kirim ulang."
+          },
+          {
+            "en": "Source: How to make a multiplayer game",
+            "id": "Sumber: How to make a multiplayer game"
+          },
+          {
+            "en": "UDP is connectionless. Datagrams (analogous to packets) are guaranteed only at the datagram level.",
+            "id": "UDP bersifat connectionless. Datagram, yang serupa dengan paket, hanya dijamin pada tingkat datagram."
+          },
+          {
+            "en": "Datagrams might reach their destination out of order or not at all. UDP does not support congestion control.",
+            "id": "Datagram dapat tiba tidak berurutan atau tidak tiba sama sekali. UDP tidak mendukung congestion control."
+          },
+          {
+            "en": "Without the guarantees that TCP support, UDP is generally more efficient.",
+            "id": "Tanpa jaminan yang dimiliki TCP, UDP umumnya lebih efisien."
+          },
+          {
+            "en": "UDP can broadcast, sending datagrams to all devices on the subnet.",
+            "id": "UDP dapat melakukan broadcast, yaitu mengirim datagram ke semua perangkat di subnet."
+          },
+          {
+            "en": "This is useful with DHCP because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address.",
+            "id": "Ini berguna pada DHCP karena client belum menerima alamat IP, sehingga TCP tidak dapat mengalirkan data tanpa alamat tersebut."
+          },
+          {
+            "en": "UDP is less reliable but works well in real time use cases such as VoIP, video chat, streaming, and realtime gaming.",
+            "id": "UDP kurang andal tetapi cocok untuk penggunaan real time seperti VoIP, video chat, streaming, dan game real time."
+          },
+          {
+            "en": "Outline a high level design with all important components.",
+            "id": "Uraikan desain tingkat tinggi dengan semua komponen penting."
+          }
+        ]
+      },
+      "caption": "Dua tangkapan layar aplikasi Anki yang menampilkan kartu dari deck System Design dan System Design Exercises. Teks antarmuka dan isi kartu tetap dalam bahasa Inggris karena gambar sumber tidak diubah; teks penjelas pada kedua kartu diterjemahkan pada halaman Keterangan diagram.",
+      "order": 1
+    },
+    {
+      "id": "b4ytaen",
+      "anchor": "diagram-b4ytaen",
+      "title": "Deck coding Interactive Coding Challenges",
+      "image": {
+        "path": "images/b4YtAEN.png",
+        "sha256": "823f173ce3a3312a71cf1007febb9df318872529b6ad8a9450a274acb7aea66f",
+        "width": 2926,
+        "height": 2560
+      },
+      "asset_copy": null,
+      "media_name": null,
+      "source_urls": [
+        "images/b4YtAEN.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "coding-resource-interactive-coding-challenges",
+          "section_title": "Sumber belajar coding: Interactive Coding Challenges",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Coding",
+          "Algorithm",
+          "extract_min",
+          "Node",
+          "LinkedList",
+          "Python",
+          "AGAIN",
+          "HARD",
+          "GOOD",
+          "EASY"
+        ],
+        "translated": [
+          {
+            "en": "A heap is a complete binary tree where each node is smaller than its children.",
+            "id": "Heap adalah complete binary tree yang setiap node-nya lebih kecil daripada anak-anaknya."
+          },
+          {
+            "en": "Save the root as the value to be returned: 5",
+            "id": "Simpan root sebagai nilai yang akan dikembalikan: 5"
+          },
+          {
+            "en": "Move the right most element to the root: 25",
+            "id": "Pindahkan elemen paling kanan ke root: 25"
+          },
+          {
+            "en": "Bubble down 25: Swap 25 and 15 (the smaller child)",
+            "id": "Turunkan 25: tukar 25 dan 15 (anak yang lebih kecil)"
+          }
+        ]
+      },
+      "caption": "Dua tangkapan layar aplikasi Anki untuk deck Coding: satu kartu berisi algoritma extract_min pada heap, satu kartu berisi kode Python untuk Node dan LinkedList. Kode dan nama fungsi dipertahankan; teks penjelas pada kartu kiri diterjemahkan pada halaman Keterangan diagram.",
+      "order": 2
+    },
+    {
+      "id": "jrubaf7",
+      "anchor": "diagram-jrubaf7",
+      "title": "Arsitektur timeline dan pencarian Twitter",
+      "image": {
+        "path": "images/jrUBAF7.png",
+        "sha256": "c3a14a67452816f4eebb9f506324b3977810887900948a37558d8dac047db287",
+        "width": 1348,
+        "height": 1390
+      },
+      "asset_copy": "assets/diagrams/sdp_id_c3a14a67452816f4eebb.png",
+      "media_name": "_sdp_id_c3a14a67452816f4eebb.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_c3a14a67452816f4eebb.png",
+        "images/jrUBAF7.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "index-of-system-design-topics",
+          "section_title": "Indeks topik system design",
+          "alt": "",
+          "kind": "html"
+        },
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+          "section_title": "Rancang timeline dan pencarian Twitter (atau feed dan pencarian Facebook)",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/twitter/README.md",
+          "translation": "solutions/system_design/twitter/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Read API",
+          "Write API",
+          "Search API",
+          "Tweet Info Service",
+          "Timeline Service",
+          "Fan Out Service",
+          "User Graph Service",
+          "User Info Service",
+          "Search Service",
+          "Notification Service",
+          "Memory Cache",
+          "SQL Read Replicas",
+          "SQL Write Master-Slave",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain akhir Twitter: Client memakai DNS dan CDN untuk konten statis; permintaan dinamis masuk lewat Load Balancer ke Web Server. Web Server memanggil Read API, Write API, dan Search API. Read API memakai Timeline Service, yang mengambil data dari Tweet Info Service dan User Info Service; Write API memakai Fan Out Service, yang memakai User Graph Service; Search API memakai Search Service. Fan Out Service mengisi Notification Service dan Memory Cache, sedangkan Timeline Service juga membaca Memory Cache. Data tersimpan di SQL Read Replicas, SQL Write Master-Slave, dan Object Store.",
+      "order": 3
+    },
+    {
+      "id": "ofvllex",
+      "anchor": "diagram-ofvllex",
+      "title": "Panduan belajar",
+      "image": {
+        "path": "images/OfVllex.png",
+        "sha256": "5ab30ea6f0265eafbcc16b5863d65ad79792328c61682fcc9f3ad10bcc51ef9b",
+        "width": 1128,
+        "height": 906
+      },
+      "asset_copy": null,
+      "media_name": null,
+      "source_urls": [
+        "images/OfVllex.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "study-guide",
+          "section_title": "Panduan belajar",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "System Design Topics",
+          "Short",
+          "Medium",
+          "Long",
+          "Load Balancer",
+          "How To Approach A System Design Interview Question",
+          "Real-World Architectures",
+          "Company Engineering Blogs",
+          "System Design Interview Questions & Solutions",
+          "Object-Oriented Interview Questions & Solutions",
+          "Additional System Design Interview Questions"
+        ],
+        "translated": [
+          {
+            "en": "Review",
+            "id": "Ulasan"
+          },
+          {
+            "en": "Timeline",
+            "id": "Lini masa"
+          },
+          {
+            "en": "Work Through Most",
+            "id": "Kerjakan sebagian besar"
+          },
+          {
+            "en": "Work Through Many",
+            "id": "Kerjakan banyak"
+          },
+          {
+            "en": "Work Through Some",
+            "id": "Kerjakan sebagian"
+          },
+          {
+            "en": "Aim For Breadth",
+            "id": "Targetkan keluasan"
+          },
+          {
+            "en": "Aim For Breadth + Some Depth",
+            "id": "Targetkan keluasan + sedikit kedalaman"
+          },
+          {
+            "en": "Aim For Breadth + More Depth",
+            "id": "Targetkan keluasan + lebih banyak kedalaman"
+          }
+        ]
+      },
+      "caption": "Peta belajar System Design Topics: Short, Medium, dan Long mengarah ke topik Load Balancer. Kotak Review di kanan memuat How To Approach A System Design Interview Question, Real-World Architectures, dan Company Engineering Blogs. Dari Load Balancer, tiga cabang menuju kumpulan soal System Design, kumpulan soal Object-Oriented, dan Additional System Design Interview Questions.",
+      "order": 4
+    },
+    {
+      "id": "4edxg0t",
+      "anchor": "diagram-4edxg0t",
+      "title": "Arsitektur akhir Pastebin",
+      "image": {
+        "path": "images/4edXG0T.png",
+        "sha256": "a978d3792ad7088935f8fff137cc38392ee6f547b5e7c06f0bc4e99e0cd6fcc0",
+        "width": 936,
+        "height": 1360
+      },
+      "asset_copy": "assets/diagrams/sdp_id_a978d3792ad7088935f8.png",
+      "media_name": "_sdp_id_a978d3792ad7088935f8.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_a978d3792ad7088935f8.png",
+        "images/4edXG0T.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-pastebincom-or-bitly",
+          "section_title": "Rancang Pastebin.com (atau Bit.ly)",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/pastebin/README.md",
+          "translation": "solutions/system_design/pastebin/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Write API",
+          "Read API",
+          "Analytics",
+          "Memory Cache",
+          "SQL Write Master-Slave",
+          "SQL Read Replicas",
+          "SQL Analytics",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Alur desain akhir Pastebin: Client diarahkan oleh DNS dan dilayani CDN, lalu Load Balancer meneruskan permintaan ke Web Server. Web Server melayani Write API dan Read API; Analytics mengolah log secara batch. Read API memakai Memory Cache, sedangkan data permanen tersebar ke SQL Write Master-Slave, SQL Read Replicas, SQL Analytics, dan Object Store.",
+      "order": 5
+    },
+    {
+      "id": "bwxptqa",
+      "anchor": "diagram-bwxptqa",
+      "title": "Desain web crawler",
+      "image": {
+        "path": "images/bWxPtQA.png",
+        "sha256": "e7cf3121a4e1da52df5d78cca8ef75a0f6d95d23fef8b3bc9faf90b6d8886c4a",
+        "width": 1078,
+        "height": 1304
+      },
+      "asset_copy": "assets/diagrams/sdp_id_e7cf3121a4e1da52df5d.png",
+      "media_name": "_sdp_id_e7cf3121a4e1da52df5d.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_e7cf3121a4e1da52df5d.png",
+        "images/bWxPtQA.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-a-web-crawler",
+          "section_title": "Rancang web crawler",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/web_crawler/README.md",
+          "translation": "solutions/system_design/web_crawler/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "Load Balancer",
+          "Web Server",
+          "Query API",
+          "Reverse Index Service",
+          "Document Service",
+          "Queue",
+          "Crawler Service",
+          "Memory Cache",
+          "NoSQL"
+        ],
+        "translated": [
+          {
+            "en": "User search data flow",
+            "id": "Alur pencarian pengguna"
+          },
+          {
+            "en": "Crawler data flow",
+            "id": "Alur data crawler"
+          }
+        ]
+      },
+      "caption": "Desain akhir web crawler: Web Server memanggil Query API, yang membaca hasil dari Reverse Index Service dan Document Service dengan bantuan Memory Cache. Crawler Service menyimpan halaman ke NoSQL, lalu menaruh tugas ke Queue untuk Reverse Index Service dan Queue untuk Document Service. Garis putus-putus menandai alur pencarian pengguna, sedangkan garis penuh menandai alur data crawler.",
+      "order": 6
+    },
+    {
+      "id": "v5q57vu",
+      "anchor": "diagram-v5q57vu",
+      "title": "Desain akhir Mint.com",
+      "image": {
+        "path": "images/V5q57vU.png",
+        "sha256": "a17f30f093921f143d53115fdce50ecf18c6c7888ed7614b110b0b8536521ed3",
+        "width": 1308,
+        "height": 1332
+      },
+      "asset_copy": "assets/diagrams/sdp_id_a17f30f093921f143d53.png",
+      "media_name": "_sdp_id_a17f30f093921f143d53.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_a17f30f093921f143d53.png",
+        "images/V5q57vU.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-mintcom",
+          "section_title": "Rancang Mint.com",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/mint/README.md",
+          "translation": "solutions/system_design/mint/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Category Service",
+          "Budget Service",
+          "Notification Service",
+          "Transaction Extraction Service",
+          "Queue",
+          "Accounts API",
+          "Read API",
+          "Memory Cache",
+          "SQL Write Master-Slave",
+          "SQL Read Replicas",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain akhir Mint.com: Web Server memanggil Accounts API dan Read API. Accounts API menaruh job ke Queue yang diambil Transaction Extraction Service; layanan itu memakai Category Service dan Budget Service, sedangkan Budget Service memakai Notification Service untuk memberi tahu pengguna. Data tersimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store, dengan Memory Cache di jalur baca.",
+      "order": 7
+    },
+    {
+      "id": "cdcv5g7",
+      "anchor": "diagram-cdcv5g7",
+      "title": "Desain struktur data jejaring sosial",
+      "image": {
+        "path": "images/cdCv5g7.png",
+        "sha256": "3ddaad49d0e6f990a85005d48d1bac2f7f3a0b669398fe6730f2831310def2eb",
+        "width": 774,
+        "height": 1042
+      },
+      "asset_copy": "assets/diagrams/sdp_id_3ddaad49d0e6f990a850.png",
+      "media_name": "_sdp_id_3ddaad49d0e6f990a850.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_3ddaad49d0e6f990a850.png",
+        "images/cdCv5g7.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-the-data-structures-for-a-social-network",
+          "section_title": "Rancang struktur data untuk jejaring sosial",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/social_graph/README.md",
+          "translation": "solutions/system_design/social_graph/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "Load Balancer",
+          "Web Server",
+          "Query API",
+          "User Graph Service",
+          "Lookup Service",
+          "Person Server",
+          "Memory Cache"
+        ],
+        "translated": []
+      },
+      "caption": "Query API menerima permintaan dari Web Server dan memanggil User Graph Service. Layanan graf itu memakai Lookup Service untuk menemukan orang, Person Server untuk mengambil data orang, dan Memory Cache untuk mempercepat pembacaan hubungan.",
+      "order": 8
+    },
+    {
+      "id": "4j99mhe",
+      "anchor": "diagram-4j99mhe",
+      "title": "Desain key-value store untuk search engine",
+      "image": {
+        "path": "images/4j99mhe.png",
+        "sha256": "0add63466555e5b378d54b0a223b010dd35930a0b536b93ceb73dee80cb334e0",
+        "width": 542,
+        "height": 1096
+      },
+      "asset_copy": "assets/diagrams/sdp_id_0add63466555e5b378d5.png",
+      "media_name": "_sdp_id_0add63466555e5b378d5.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_0add63466555e5b378d5.png",
+        "images/4j99mhe.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-a-key-value-store-for-a-search-engine",
+          "section_title": "Rancang key-value store untuk search engine",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/query_cache/README.md",
+          "translation": "solutions/system_design/query_cache/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "Load Balancer",
+          "Web Server",
+          "Query API",
+          "Reverse Index Service",
+          "Document Service",
+          "Memory Cache"
+        ],
+        "translated": []
+      },
+      "caption": "Client melakukan lookup DNS, lalu permintaan masuk lewat Load Balancer dan Web Server ke Query API. Query API memakai Memory Cache dan meneruskan pencarian ke Reverse Index Service serta Document Service. Reverse Index Service mengembalikan daftar dokumen yang cocok, lalu Document Service menyusun isi dokumen itu.",
+      "order": 9
+    },
+    {
+      "id": "mzexp06",
+      "anchor": "diagram-mzexp06",
+      "title": "Desain peringkat penjualan Amazon",
+      "image": {
+        "path": "images/MzExP06.png",
+        "sha256": "b8db8707b6e52e4b89aeb118c3dd3f8c2634d4be3bc0bc60a3d58e8b69146428",
+        "width": 924,
+        "height": 1376
+      },
+      "asset_copy": "assets/diagrams/sdp_id_b8db8707b6e52e4b89ae.png",
+      "media_name": "_sdp_id_b8db8707b6e52e4b89ae.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_b8db8707b6e52e4b89ae.png",
+        "images/MzExP06.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "design-amazons-sales-ranking-by-category-feature",
+          "section_title": "Rancang fitur peringkat penjualan berdasarkan kategori milik Amazon",
+          "alt": "Imgur",
+          "kind": "markdown"
+        },
+        {
+          "source": "solutions/system_design/sales_rank/README.md",
+          "translation": "solutions/system_design/sales_rank/README-id.md",
+          "section_anchor": "step-4-scale-the-design",
+          "section_title": "Langkah 4: Lakukan scaling pada desain",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Sales API",
+          "Read API",
+          "Sales Rank Service",
+          "Memory Cache",
+          "SQL Write Master-Slave",
+          "SQL Read Replicas",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain akhir fitur peringkat penjualan: Web Server melayani Sales API dan Read API, dengan Sales Rank Service menghitung peringkat. Memory Cache mempercepat pembacaan, sedangkan data disimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store.",
+      "order": 10
+    },
+    {
+      "id": "bglmi2u",
+      "anchor": "diagram-bglmi2u",
+      "title": "Teorema CAP",
+      "image": {
+        "path": "images/bgLMI2u.png",
+        "sha256": "6e2f3dbae2f0a3ccef4c10ac61de24337cefa111a7f7ca481e0b4aaf75e39bfa",
+        "width": 500,
+        "height": 303
+      },
+      "asset_copy": "assets/diagrams/sdp_id_6e2f3dbae2f0a3ccef4c.png",
+      "media_name": "_sdp_id_6e2f3dbae2f0a3ccef4c.png",
+      "source_urls": [
+        "images/bgLMI2u.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "CAP theorem",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Consistency",
+          "Availability",
+          "Partition Tolerance",
+          "N1",
+          "N2",
+          "x"
+        ],
+        "translated": []
+      },
+      "caption": "Teorema CAP menyatakan bahwa sistem terdistribusi hanya dapat memenuhi dua dari tiga jaminan: Consistency, Availability, dan Partition Tolerance. Sketsa menunjukkan dua node N1 dan N2: pada Consistency keduanya memegang nilai x yang sama, pada Availability keduanya menjawab permintaan, dan pada Partition Tolerance hubungan antar-node terputus; dalam definisi CAP, sistem harus tetap beroperasi saat itu terjadi.",
+      "order": 11
+    },
+    {
+      "id": "ioylj4i",
+      "anchor": "diagram-ioylj4i",
+      "title": "Alur resolusi nama DNS",
+      "image": {
+        "path": "images/IOyLj4i.jpg",
+        "sha256": "4376ed66c93b2261534f41394b0c51bab8a5287fd036160e011368df79b613a6",
+        "width": 638,
+        "height": 449
+      },
+      "asset_copy": "assets/diagrams/sdp_id_4376ed66c93b2261534f.jpg",
+      "media_name": "_sdp_id_4376ed66c93b2261534f.jpg",
+      "source_urls": [
+        "images/IOyLj4i.jpg"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Domain name system",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "DNS",
+          "ROOT DNS SERVER",
+          "ISP DNS SERVER",
+          "www.google.com",
+          "173.194.115.96"
+        ],
+        "translated": [
+          {
+            "en": "How Does DNS Work?",
+            "id": "Bagaimana DNS bekerja?"
+          },
+          {
+            "en": "I need directions to www.google.com",
+            "id": "Saya butuh petunjuk arah ke www.google.com"
+          },
+          {
+            "en": "That domain is not in my server. I will ask another DNS Server",
+            "id": "Domain itu tidak ada di server saya. Saya akan bertanya ke DNS Server lain"
+          },
+          {
+            "en": "That's in my cache, it maps to: 173.194.115.96",
+            "id": "Itu ada di cache saya, dipetakan ke: 173.194.115.96"
+          },
+          {
+            "en": "Great, I put that in my cache in case I get another request",
+            "id": "Bagus, saya simpan di cache kalau ada permintaan lain"
+          },
+          {
+            "en": "Great, now I know how to get to www.google.com",
+            "id": "Bagus, sekarang saya tahu cara mencapai www.google.com"
+          }
+        ]
+      },
+      "caption": "Client meminta alamat untuk www.google.com. ISP DNS Server belum menyimpan jawabannya, lalu bertanya ke ROOT DNS SERVER. Jawaban 173.194.115.96 dikembalikan, disimpan di cache ISP DNS Server, dan diteruskan ke client. Percakapan pada gambar diterjemahkan pada halaman Keterangan diagram.",
+      "order": 12
+    },
+    {
+      "id": "h9taugi",
+      "anchor": "diagram-h9taugi",
+      "title": "Content delivery network",
+      "image": {
+        "path": "images/h9TAuGI.jpg",
+        "sha256": "cdfefab29aa6779051209ac1cb1696b6b2ce5634fd9f09e7f76a5cac34c0cd20",
+        "width": 1000,
+        "height": 555
+      },
+      "asset_copy": "assets/diagrams/sdp_id_cdfefab29aa677905120.jpg",
+      "media_name": "_sdp_id_cdfefab29aa677905120.jpg",
+      "source_urls": [
+        "images/h9TAuGI.jpg"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Content delivery network",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [],
+        "translated": []
+      },
+      "caption": "Content delivery network: server asal di tengah mengirimkan konten ke edge server yang tersebar di banyak wilayah. Setiap edge server melayani client di sekitarnya, sehingga permintaan konten tidak selalu harus menempuh perjalanan jauh ke server asal.",
+      "order": 13
+    },
+    {
+      "id": "h81n9ik",
+      "anchor": "diagram-h81n9ik",
+      "title": "Load balancer dan worker pool",
+      "image": {
+        "path": "images/h81n9iK.png",
+        "sha256": "6d9d7104fcf2f1a673133040203d84f9a4bf81295d2f46964262b20bf5a6fe8e",
+        "width": 1019,
+        "height": 681
+      },
+      "asset_copy": "assets/diagrams/sdp_id_6d9d7104fcf2f1a67313.png",
+      "media_name": "_sdp_id_6d9d7104fcf2f1a67313.png",
+      "source_urls": [
+        "images/h81n9iK.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Load balancer",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Dispatcher",
+          "Worker Pool",
+          "Worker",
+          "Random",
+          "Round robin",
+          "Least busy",
+          "Sticky session",
+          "cookies",
+          "request parameters"
+        ],
+        "translated": [
+          {
+            "en": "Pick a worker to forward request",
+            "id": "Pilih worker untuk meneruskan request"
+          },
+          {
+            "en": "Wait for its response",
+            "id": "Tunggu jawabannya"
+          },
+          {
+            "en": "Forward the response to client",
+            "id": "Teruskan jawaban ke client"
+          }
+        ]
+      },
+      "caption": "Dispatcher menerima request dari Client, memilih satu Worker di Worker Pool, menunggu jawabannya, lalu meneruskan jawaban itu ke Client. Pemilihan worker dapat memakai Random, Round robin, Least busy, Sticky session atau cookies, maupun berdasarkan parameter request.",
+      "order": 14
+    },
+    {
+      "id": "n41azff",
+      "anchor": "diagram-n41azff",
+      "title": "Reverse proxy",
+      "image": {
+        "path": "images/n41Azff.png",
+        "sha256": "ad98e630b154f666cbf52d731e230bfa1c9d4f7450b8e572a9eb164466272523",
+        "width": 421,
+        "height": 161
+      },
+      "asset_copy": null,
+      "media_name": null,
+      "source_urls": [
+        "images/n41Azff.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Reverse proxy (web server)",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Internet",
+          "Proxy",
+          "Web server",
+          "example.com",
+          "Internal network"
+        ],
+        "translated": []
+      },
+      "caption": "Permintaan dari Internet masuk ke Proxy yang mewakili example.com, lalu diteruskan ke Web server di dalam internal network. Dari luar hanya Proxy yang terlihat; Web server berada di internal network.",
+      "order": 15
+    },
+    {
+      "id": "yb5sywm",
+      "anchor": "diagram-yb5sywm",
+      "title": "Application layer",
+      "image": {
+        "path": "images/yB5SYwm.png",
+        "sha256": "7ad1157d587eeb590e7a7935df3d29d5ac34b28ccc6e1f344b8b359c0abb7515",
+        "width": 1000,
+        "height": 300
+      },
+      "asset_copy": "assets/diagrams/sdp_id_7ad1157d587eeb590e7a.png",
+      "media_name": "_sdp_id_7ad1157d587eeb590e7a.png",
+      "source_urls": [
+        "images/yB5SYwm.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Application layer",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Request",
+          "Load Balancer",
+          "Web Server",
+          "Platform Server",
+          "Database"
+        ],
+        "translated": []
+      },
+      "caption": "Request melewati Load Balancer yang membaginya ke beberapa Web Server. Setiap Web Server memanggil Platform Server, lalu Platform Server membaca atau menulis ke salah satu Database. Lapisan aplikasi dan platform dipisahkan agar tiap bagian dapat diskalakan sendiri.",
+      "order": 16
+    },
+    {
+      "id": "xkm5cxz",
+      "anchor": "diagram-xkm5cxz",
+      "title": "Replikasi dengan cache di depan read replica",
+      "image": {
+        "path": "images/Xkm5CXz.png",
+        "sha256": "f40c78739f67aa3b4c8d22443a5f80a88f3c110d5c811da293c3c458173b4fdb",
+        "width": 2184,
+        "height": 1276
+      },
+      "asset_copy": "assets/diagrams/sdp_id_f40c78739f67aa3b4c8d.png",
+      "media_name": "_sdp_id_f40c78739f67aa3b4c8d.png",
+      "source_urls": [
+        "images/Xkm5CXz.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Database",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Web Instance",
+          "CACHE",
+          "Read Replica",
+          "Write Master",
+          "M",
+          "R"
+        ],
+        "translated": []
+      },
+      "caption": "Beberapa Web Instance menulis ke Write Master dan membaca dari dua Read Replica. Panah hijau dari setiap Web Instance menuju CACHE menunjukkan akses cache. Replikasi dari master ke replica dijelaskan pada bagian teks, bukan digambarkan sebagai panah di sini.",
+      "order": 17
+    },
+    {
+      "id": "c9iogtn",
+      "anchor": "diagram-c9iogtn",
+      "title": "Master-slave replication",
+      "image": {
+        "path": "images/C9ioGtn.png",
+        "sha256": "e2fab6ed9801ad600df87083e668f2f67817bd5fddb465234875f8c2ac82f538",
+        "width": 1246,
+        "height": 839
+      },
+      "asset_copy": "assets/diagrams/sdp_id_e2fab6ed9801ad600df8.png",
+      "media_name": "_sdp_id_e2fab6ed9801ad600df8.png",
+      "source_urls": [
+        "images/C9ioGtn.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Master-slave replication",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Master",
+          "Slave",
+          "Replication",
+          "Reads/Writes",
+          "Reads"
+        ],
+        "translated": []
+      },
+      "caption": "Satu Client mengirim Reads/Writes ke Master, lalu Master mereplikasi perubahan ke dua Slave. Client lain hanya mengirim Reads ke Slave. Dengan pola ini penulisan tetap terpusat di master, sedangkan pembacaan dibagi ke beberapa slave.",
+      "order": 18
+    },
+    {
+      "id": "krahlgg",
+      "anchor": "diagram-krahlgg",
+      "title": "Master-master replication",
+      "image": {
+        "path": "images/krAHLGg.png",
+        "sha256": "58667ada7347b168cdec7b0f1a384dcd9a3dc31b4640f5d4e8ae1604eb6010f3",
+        "width": 1028,
+        "height": 610
+      },
+      "asset_copy": "assets/diagrams/sdp_id_58667ada7347b168cdec.png",
+      "media_name": "_sdp_id_58667ada7347b168cdec.png",
+      "source_urls": [
+        "images/krAHLGg.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Master-master replication",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Master",
+          "Replication",
+          "Reads/Writes"
+        ],
+        "translated": []
+      },
+      "caption": "Masing-masing Client membaca dan menulis ke salah satu Master. Kedua Master mereplikasi perubahan satu sama lain, sehingga keduanya menerima operasi tulis dan harus menyelesaikan konflik bila terjadi.",
+      "order": 19
+    },
+    {
+      "id": "u3qv33e",
+      "anchor": "diagram-u3qv33e",
+      "title": "Federation",
+      "image": {
+        "path": "images/U3qV33e.png",
+        "sha256": "19b6a7aa257fcffb784601ec0e7b6c2f7b3c5219f42af2ee4e86e80914ee4e26",
+        "width": 594,
+        "height": 768
+      },
+      "asset_copy": "assets/diagrams/sdp_id_19b6a7aa257fcffb7846.png",
+      "media_name": "_sdp_id_19b6a7aa257fcffb7846.png",
+      "source_urls": [
+        "images/U3qV33e.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Federation",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Forums DB",
+          "Users DB",
+          "Products DB",
+          "M",
+          "S",
+          "R"
+        ],
+        "translated": []
+      },
+      "caption": "Federation memecah data menurut fungsi ke database terpisah: Forums DB, Users DB, dan Products DB. Masing-masing memiliki master (M), slave (S), dan read replica (R) sendiri, sehingga tiap kelompok dapat diskala dan dikelola secara terpisah.",
+      "order": 20
+    },
+    {
+      "id": "wu8x5id",
+      "anchor": "diagram-wu8x5id",
+      "title": "Sharding",
+      "image": {
+        "path": "images/wU8x5Id.png",
+        "sha256": "a16bc2d5f5fdcc72b887e8d48e1915abfcbd53c2ad2c48d34f6db3012185cd9d",
+        "width": 642,
+        "height": 728
+      },
+      "asset_copy": "assets/diagrams/sdp_id_a16bc2d5f5fdcc72b887.png",
+      "media_name": "_sdp_id_a16bc2d5f5fdcc72b887.png",
+      "source_urls": [
+        "images/wU8x5Id.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Sharding",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Application",
+          "Load balancer",
+          "User[Adam]",
+          "User [A-C]",
+          "User [D-F]",
+          "User [G-I]",
+          "User [X-Y]"
+        ],
+        "translated": []
+      },
+      "caption": "Application mengirim User[Adam] ke Load balancer, yang mengarahkan data ke shard berdasarkan rentang kunci: User [A-C], User [D-F], User [G-I], dan User [X-Y]. Setiap shard menyimpan sebagian baris, sehingga satu tabel tidak harus ditangani oleh satu server.",
+      "order": 21
+    },
+    {
+      "id": "n16iogk",
+      "anchor": "diagram-n16iogk",
+      "title": "Wide column store",
+      "image": {
+        "path": "images/n16iOGk.png",
+        "sha256": "8fa7530e6fa08b12dd1ca13e84fcec1c10db4453aae225231b54eaf57a574de0",
+        "width": 581,
+        "height": 231
+      },
+      "asset_copy": "assets/diagrams/sdp_id_8fa7530e6fa08b12dd1c.png",
+      "media_name": "_sdp_id_8fa7530e6fa08b12dd1c.png",
+      "source_urls": [
+        "images/n16iOGk.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Wide column store",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "super column family",
+          "companies",
+          "row key",
+          "column family",
+          "column",
+          "address",
+          "website",
+          "city",
+          "state",
+          "street",
+          "subdomain",
+          "domain",
+          "protocol",
+          "San Francisco",
+          "California",
+          "Kearny St.",
+          "www",
+          "grio.com",
+          "http"
+        ],
+        "translated": []
+      },
+      "caption": "Contoh struktur wide column store: super column family companies membungkus dua column family, address dan website. Satu row key menampung keduanya, dan setiap column family berisi kolom seperti city, state, street, subdomain, domain, dan protocol. Istilah penyusunnya dipertahankan dalam bahasa Inggris.",
+      "order": 22
+    },
+    {
+      "id": "fncl65g",
+      "anchor": "diagram-fncl65g",
+      "title": "Graph database",
+      "image": {
+        "path": "images/fNcl65g.png",
+        "sha256": "a7e3445cb70756d849a845c044aea3bff030b748082386331018427cb87a31e8",
+        "width": 616,
+        "height": 436
+      },
+      "asset_copy": "assets/diagrams/sdp_id_a7e3445cb70756d849a8.png",
+      "media_name": "_sdp_id_a7e3445cb70756d849a8.png",
+      "source_urls": [
+        "images/fNcl65g.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Graph database",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Id",
+          "Name",
+          "Age",
+          "Type",
+          "Label: knows",
+          "Label: is_member",
+          "Since",
+          "Alice",
+          "Bob",
+          "Chess",
+          "Group",
+          "Members"
+        ],
+        "translated": []
+      },
+      "caption": "Graf memuat node Alice, Bob, dan grup Chess beserta edge berlabel knows dan is_member. Dua edge lain berlabel Members, kemungkinan salah ketik untuk is_member pada sumber asli. Edge dapat menyimpan properti seperti Id dan Since, sehingga hubungan ikut menjadi bagian dari model data.",
+      "order": 23
+    },
+    {
+      "id": "wxgqg5f",
+      "anchor": "diagram-wxgqg5f",
+      "title": "SQL atau NoSQL: dua model data",
+      "image": {
+        "path": "images/wXGqG5f.png",
+        "sha256": "41fedb1ed08709f189616a75c900157a101b78ad9ffb4cad316f235abb3a9a30",
+        "width": 553,
+        "height": 316
+      },
+      "asset_copy": "assets/diagrams/sdp_id_41fedb1ed08709f18961.png",
+      "media_name": "_sdp_id_41fedb1ed08709f18961.png",
+      "source_urls": [
+        "images/wXGqG5f.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "sql-or-nosql",
+          "section_title": "SQL atau NoSQL",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Relational data model",
+          "Document data model",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "JSON"
+        ],
+        "translated": [
+          {
+            "en": "Highly-structured table organization with rigidly-defined data formats and record structure.",
+            "id": "Organisasi tabel yang sangat terstruktur dengan format data dan struktur record yang ditetapkan secara kaku."
+          },
+          {
+            "en": "Collection of complex documents with arbitrary, nested data formats and varying record format.",
+            "id": "Kumpulan dokumen kompleks dengan format data bersarang yang bebas dan format record yang bervariasi."
+          }
+        ]
+      },
+      "caption": "Perbandingan model data relasional dan model data dokumen. Tabel relasional menata baris dan kolom dengan format yang kaku, sedangkan model dokumen menyimpan dokumen kompleks yang bersarang dengan format record yang bervariasi.",
+      "order": 24
+    },
+    {
+      "id": "q6z24la",
+      "anchor": "diagram-q6z24la",
+      "title": "Cache di depan worker pool",
+      "image": {
+        "path": "images/Q6z24La.png",
+        "sha256": "c35d7c17f875b8045f12ee1f2b64db192d2a23e1c25fd53a5582473a3e277219",
+        "width": 1032,
+        "height": 596
+      },
+      "asset_copy": "assets/diagrams/sdp_id_c35d7c17f875b8045f12.png",
+      "media_name": "_sdp_id_c35d7c17f875b8045f12.png",
+      "source_urls": [
+        "images/Q6z24La.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Cache",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Dispatcher",
+          "Cache",
+          "Worker Pool",
+          "Worker"
+        ],
+        "translated": [
+          {
+            "en": "Lookup cache",
+            "id": "Periksa cache"
+          },
+          {
+            "en": "If found result, return to client",
+            "id": "Jika hasil ditemukan, kembalikan ke client"
+          },
+          {
+            "en": "Otherwise, forward to worker, store result to cache",
+            "id": "Jika tidak, teruskan ke worker dan simpan hasilnya ke cache"
+          }
+        ]
+      },
+      "caption": "Dispatcher memeriksa Cache lebih dahulu. Jika hasilnya ada, hasil itu langsung dikembalikan ke Client. Jika tidak ada, request diteruskan ke salah satu Worker di Worker Pool, lalu hasilnya disimpan ke Cache dan dikembalikan ke Client.",
+      "order": 25
+    },
+    {
+      "id": "onjorqk",
+      "anchor": "diagram-onjorqk",
+      "title": "Cache-aside",
+      "image": {
+        "path": "images/ONjORqk.png",
+        "sha256": "f8baa030832f403c4b4a9d91c7b8c404b02a8e0e5c3aa4078d141c0f4ce58ace",
+        "width": 1290,
+        "height": 494
+      },
+      "asset_copy": "assets/diagrams/sdp_id_f8baa030832f403c4b4a.png",
+      "media_name": "_sdp_id_f8baa030832f403c4b4a.png",
+      "source_urls": [
+        "images/ONjORqk.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Cache-aside",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Cache",
+          "Storage"
+        ],
+        "translated": []
+      },
+      "caption": "Client membaca dari Cache; bila data tidak ada di sana, Client membaca dari Storage. Aplikasi lalu menyimpan hasilnya ke Cache agar permintaan berikutnya dapat dilayani lebih cepat.",
+      "order": 26
+    },
+    {
+      "id": "0vbc0hn",
+      "anchor": "diagram-0vbc0hn",
+      "title": "Write-through",
+      "image": {
+        "path": "images/0vBc0hN.png",
+        "sha256": "7f42296d6c314a3c12fae2460d004970ff04a4427564ff06937a55a813a51705",
+        "width": 514,
+        "height": 728
+      },
+      "asset_copy": "assets/diagrams/sdp_id_7f42296d6c314a3c12fa.png",
+      "media_name": "_sdp_id_7f42296d6c314a3c12fa.png",
+      "source_urls": [
+        "images/0vBc0hN.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Write-through",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "User",
+          "Cache",
+          "DB"
+        ],
+        "translated": [
+          {
+            "en": "Write to cache",
+            "id": "Tulis ke cache"
+          },
+          {
+            "en": "Store in DB",
+            "id": "Simpan di DB"
+          },
+          {
+            "en": "Return to user",
+            "id": "Kembalikan ke user"
+          }
+        ]
+      },
+      "caption": "Alur write-through: data ditulis ke Cache lebih dahulu, lalu disimpan ke DB, dan setelah itu jawaban dikembalikan ke User. Cache dan database diperbarui pada jalur penulisan yang sama, sehingga keduanya cenderung konsisten.",
+      "order": 27
+    },
+    {
+      "id": "rgsrvjg",
+      "anchor": "diagram-rgsrvjg",
+      "title": "Write-behind (write-back)",
+      "image": {
+        "path": "images/rgSrvjG.png",
+        "sha256": "af90c715a18871045382df81e6fa9c012e415aa5355c728f17eee259d4571dd4",
+        "width": 786,
+        "height": 728
+      },
+      "asset_copy": "assets/diagrams/sdp_id_af90c715a18871045382.png",
+      "media_name": "_sdp_id_af90c715a18871045382.png",
+      "source_urls": [
+        "images/rgSrvjG.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Write-behind (write-back)",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "User",
+          "Cache",
+          "Queue",
+          "Event processor",
+          "DB"
+        ],
+        "translated": [
+          {
+            "en": "Write to cache",
+            "id": "Tulis ke cache"
+          },
+          {
+            "en": "Add event to queue",
+            "id": "Tambahkan event ke queue"
+          },
+          {
+            "en": "Return to user",
+            "id": "Kembalikan ke user"
+          },
+          {
+            "en": "Asynchronously: select and execute event",
+            "id": "Secara asinkron: pilih dan jalankan event"
+          }
+        ]
+      },
+      "caption": "Alur write-behind mengikuti urutan pada gambar: User menulis ke Cache, Cache menambahkan event ke Queue, lalu jawaban dikembalikan ke User tanpa menunggu DB. Event processor mengambil event dari Queue secara asinkron dan menuliskannya ke DB.",
+      "order": 28
+    },
+    {
+      "id": "kxtjqge",
+      "anchor": "diagram-kxtjqge",
+      "title": "Refresh-ahead",
+      "image": {
+        "path": "images/kxtjqgE.png",
+        "sha256": "920751970586291bddd8db82ffb37f40447fd7fd81e4a1b54d1e37e10b14b1c9",
+        "width": 1290,
+        "height": 296
+      },
+      "asset_copy": "assets/diagrams/sdp_id_920751970586291bddd8.png",
+      "media_name": "_sdp_id_920751970586291bddd8.png",
+      "source_urls": [
+        "images/kxtjqgE.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Refresh-ahead",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Cache",
+          "Storage"
+        ],
+        "translated": []
+      },
+      "caption": "Cache menyajikan data ke Client dan memperbarui entry sebelum kedaluwarsa dengan membaca ulang dari Storage. Garis putus-putus menandai pembaruan proaktif itu, sehingga permintaan berikutnya tidak perlu menunggu cache miss.",
+      "order": 29
+    },
+    {
+      "id": "54gyssx",
+      "anchor": "diagram-54gyssx",
+      "title": "Alur asynchronism dengan message queue",
+      "image": {
+        "path": "images/54GYsSx.png",
+        "sha256": "b975ef346a0935ca296e6efdb06b77f96b0499bab50e6d394105f340789e39fa",
+        "width": 1000,
+        "height": 228
+      },
+      "asset_copy": "assets/diagrams/sdp_id_b975ef346a0935ca296e.png",
+      "media_name": "_sdp_id_b975ef346a0935ca296e.png",
+      "source_urls": [
+        "images/54GYsSx.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Asynchronism",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Request",
+          "Web Server",
+          "Message Queue",
+          "Queue Consumer",
+          "Database"
+        ],
+        "translated": []
+      },
+      "caption": "Request masuk ke Web Server. Web Server menulis ke Database dan mengirim pesan ke Message Queue; Queue Consumer mengambil pesan dari antrean lalu memperbarui Database. Pola ini memisahkan pekerjaan lambat dari jalur permintaan yang menunggu jawaban.",
+      "order": 30
+    },
+    {
+      "id": "5keocqs",
+      "anchor": "diagram-5keocqs",
+      "title": "Model tujuh lapisan OSI",
+      "image": {
+        "path": "images/5KeocQs.jpg",
+        "sha256": "fbd67a9febe6b55a01fc738e63766d24ffe219826804ec49e82d87f832c488d6",
+        "width": 710,
+        "height": 619
+      },
+      "asset_copy": "assets/diagrams/sdp_id_fbd67a9febe6b55a01fc.jpg",
+      "media_name": "_sdp_id_fbd67a9febe6b55a01fc.jpg",
+      "source_urls": [
+        "images/5KeocQs.jpg"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "communication",
+          "section_title": "Komunikasi",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Application (7)",
+          "Presentation (6)",
+          "Session (5)",
+          "Transport (4)",
+          "Network (3)",
+          "Data Link (2)",
+          "Physical (1)",
+          "SMTP",
+          "JPEG/ASCII",
+          "EBCDIC/TIFF/GIF",
+          "PICT",
+          "RPC/SQL/NFS",
+          "NetBIOS",
+          "TCP/SPX/UDP",
+          "IP/IPX/ICMP",
+          "PPP/SLIP",
+          "Switch",
+          "Bridge",
+          "WAP",
+          "Router",
+          "Hub",
+          "Routing"
+        ],
+        "translated": [
+          {
+            "en": "Serves as the window for users and application processes to access the network services.",
+            "id": "Menjadi jendela bagi pengguna dan proses aplikasi untuk mengakses layanan jaringan."
+          },
+          {
+            "en": "Formats the data to be presented to the Application layer. It can be viewed as the Translator for the network.",
+            "id": "Memformat data agar dapat disajikan ke lapisan Application; dapat dianggap sebagai penerjemah bagi jaringan."
+          },
+          {
+            "en": "Allows session establishment between processes running on different stations.",
+            "id": "Memungkinkan pembentukan sesi antara proses yang berjalan di station berbeda."
+          },
+          {
+            "en": "Ensures that messages are delivered error-free, in sequence, and with no losses or duplications.",
+            "id": "Memastikan pesan terkirim tanpa error, berurutan, dan tanpa kehilangan atau duplikasi."
+          },
+          {
+            "en": "Controls the operations of the subnet, deciding which physical path the data takes.",
+            "id": "Mengendalikan operasi subnet dan menentukan jalur fisik yang ditempuh data."
+          },
+          {
+            "en": "Provides error-free transfer of data frames from one node to another over the Physical layer.",
+            "id": "Menyediakan transfer frame data tanpa error dari satu node ke node lain melalui lapisan Physical."
+          },
+          {
+            "en": "Concerned with the transmission and reception of the unstructured raw bit stream over the physical medium.",
+            "id": "Menangani transmisi dan penerimaan aliran bit mentah yang tidak terstruktur melalui media fisik."
+          },
+          {
+            "en": "Host to Host, Flow Control",
+            "id": "Host ke host, kontrol aliran"
+          },
+          {
+            "en": "Packets (letter, contains IP address)",
+            "id": "Paket (berisi alamat IP)"
+          },
+          {
+            "en": "Frames (envelopes, contains MAC address)",
+            "id": "Frame (berisi alamat MAC)"
+          },
+          {
+            "en": "Physical structure: Cables, hubs, etc.",
+            "id": "Struktur fisik: kabel, hub, dan sebagainya"
+          },
+          {
+            "en": "Layer",
+            "id": "Lapisan"
+          },
+          {
+            "en": "Application/Example",
+            "id": "Aplikasi/contoh"
+          },
+          {
+            "en": "Central Device/Protocols",
+            "id": "Perangkat pusat/protokol"
+          },
+          {
+            "en": "Application (7)",
+            "id": "Application (7) — lapisan aplikasi"
+          },
+          {
+            "en": "End User layer",
+            "id": "Lapisan pengguna akhir"
+          },
+          {
+            "en": "Program that opens what was sent or creates what is to be sent",
+            "id": "Program yang membuka data yang dikirim atau membuat data yang akan dikirim"
+          },
+          {
+            "en": "Resource sharing",
+            "id": "Berbagi resource"
+          },
+          {
+            "en": "Remote file access",
+            "id": "Akses file jarak jauh"
+          },
+          {
+            "en": "Remote printer access",
+            "id": "Akses printer jarak jauh"
+          },
+          {
+            "en": "Directory services",
+            "id": "Layanan direktori"
+          },
+          {
+            "en": "Network management",
+            "id": "Manajemen jaringan"
+          },
+          {
+            "en": "Presentation (6)",
+            "id": "Presentation (6) — lapisan presentasi"
+          },
+          {
+            "en": "Syntax layer",
+            "id": "Lapisan sintaks"
+          },
+          {
+            "en": "encrypt & decrypt (if needed)",
+            "id": "enkripsi dan dekripsi (bila perlu)"
+          },
+          {
+            "en": "Character code translation",
+            "id": "Terjemahan kode karakter"
+          },
+          {
+            "en": "Data conversion",
+            "id": "Konversi data"
+          },
+          {
+            "en": "Data compression",
+            "id": "Kompresi data"
+          },
+          {
+            "en": "Data encryption",
+            "id": "Enkripsi data"
+          },
+          {
+            "en": "Character set translation",
+            "id": "Terjemahan set karakter"
+          },
+          {
+            "en": "Session (5)",
+            "id": "Session (5) — lapisan sesi"
+          },
+          {
+            "en": "Synch & send to ports (logical ports)",
+            "id": "Sinkronisasi dan pengiriman ke port (port logis)"
+          },
+          {
+            "en": "Session establishment, maintenance and termination",
+            "id": "Pembentukan, pemeliharaan, dan penghentian sesi"
+          },
+          {
+            "en": "Session support: perform security, name recognition, logging, etc.",
+            "id": "Dukungan sesi: keamanan, pengenalan nama, pencatatan, dan sebagainya"
+          },
+          {
+            "en": "Transport (4)",
+            "id": "Transport (4) — lapisan transport"
+          },
+          {
+            "en": "Message segmentation",
+            "id": "Segmentasi pesan"
+          },
+          {
+            "en": "Message acknowledgment",
+            "id": "Acknowledgment pesan"
+          },
+          {
+            "en": "Message traffic control",
+            "id": "Kontrol lalu lintas pesan"
+          },
+          {
+            "en": "Session multiplexing",
+            "id": "Multiplexing sesi"
+          },
+          {
+            "en": "Network (3)",
+            "id": "Network (3) — lapisan jaringan"
+          },
+          {
+            "en": "Subnet traffic control",
+            "id": "Kontrol lalu lintas subnet"
+          },
+          {
+            "en": "Frame fragmentation",
+            "id": "Fragmentasi frame"
+          },
+          {
+            "en": "Logical-physical address mapping",
+            "id": "Pemetaan alamat logis ke fisik"
+          },
+          {
+            "en": "Subnet usage accounting",
+            "id": "Akuntansi penggunaan subnet"
+          },
+          {
+            "en": "Data Link (2)",
+            "id": "Data Link (2) — lapisan data link"
+          },
+          {
+            "en": "Establishes and terminates the logical link between nodes",
+            "id": "Membentuk dan mengakhiri tautan logis antar-node"
+          },
+          {
+            "en": "Frame traffic control",
+            "id": "Kontrol lalu lintas frame"
+          },
+          {
+            "en": "Frame sequencing",
+            "id": "Pengurutan frame"
+          },
+          {
+            "en": "Frame acknowledgment",
+            "id": "Acknowledgment frame"
+          },
+          {
+            "en": "Frame delimiting",
+            "id": "Pembatasan frame"
+          },
+          {
+            "en": "Frame error checking",
+            "id": "Pemeriksaan error frame"
+          },
+          {
+            "en": "Media access control",
+            "id": "Kontrol akses media"
+          },
+          {
+            "en": "Physical (1)",
+            "id": "Physical (1) — lapisan fisik"
+          },
+          {
+            "en": "Data encoding",
+            "id": "Pengodean data"
+          },
+          {
+            "en": "Physical medium attachment",
+            "id": "Attachment media fisik"
+          },
+          {
+            "en": "Transmission technique - Baseband or Broadband",
+            "id": "Teknik transmisi - baseband atau broadband"
+          },
+          {
+            "en": "Physical medium transmission Bits & Volts",
+            "id": "Transmisi media fisik: bit dan volt"
+          },
+          {
+            "en": "PACKETING",
+            "id": "PEMAKETAN"
+          },
+          {
+            "en": "Land Based Layers",
+            "id": "Lapisan berbasis darat"
+          }
+        ]
+      },
+      "caption": "Tabel model OSI dari lapisan Application (7) sampai Physical (1), beserta contoh aplikasi, protokol, dan perangkat pada kolom ketiga. Nama lapisan, protokol, dan perangkat dipertahankan dalam bahasa Inggris; teks penjelas dan judul kolom diterjemahkan pada halaman Keterangan diagram.",
+      "order": 31
+    },
+    {
+      "id": "jdasdvg",
+      "anchor": "diagram-jdasdvg",
+      "title": "Transmission control protocol (TCP)",
+      "image": {
+        "path": "images/JdAsdvG.jpg",
+        "sha256": "dca499936e7eb6e8a153f29f54942a8738d6e6b562cc8a5935f8f017251fc447",
+        "width": 495,
+        "height": 188
+      },
+      "asset_copy": "assets/diagrams/sdp_id_dca499936e7eb6e8a153.jpg",
+      "media_name": "_sdp_id_dca499936e7eb6e8a153.jpg",
+      "source_urls": [
+        "images/JdAsdvG.jpg"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Transmission control protocol (TCP)",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "TCP",
+          "connection oriented"
+        ],
+        "translated": [
+          {
+            "en": "Error! Data is corrupted, please resend.",
+            "id": "Error! Data rusak, mohon kirim ulang."
+          }
+        ]
+      },
+      "caption": "TCP bersifat connection oriented. Data dikirim sebagai paket berurutan dan penerima memeriksa keutuhannya; jika data rusak, penerima meminta pengiriman ulang.",
+      "order": 32
+    },
+    {
+      "id": "yzdrjta",
+      "anchor": "diagram-yzdrjta",
+      "title": "User datagram protocol (UDP)",
+      "image": {
+        "path": "images/yzDrJtA.jpg",
+        "sha256": "b424404dc63dfde3481e297f114739af5f60d2123fa41f3e474079ed10952e03",
+        "width": 495,
+        "height": 173
+      },
+      "asset_copy": "assets/diagrams/sdp_id_b424404dc63dfde3481e.jpg",
+      "media_name": "_sdp_id_b424404dc63dfde3481e.jpg",
+      "source_urls": [
+        "images/yzDrJtA.jpg"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "User datagram protocol (UDP)",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "UDP",
+          "connectionless"
+        ],
+        "translated": [
+          {
+            "en": "Not all data is present. Do not resend.",
+            "id": "Tidak semua data tersedia. Jangan kirim ulang."
+          }
+        ]
+      },
+      "caption": "UDP bersifat connectionless. Paket dikirim tanpa jaminan urutan atau kelengkapan, dan penerima tidak meminta pengiriman ulang ketika ada data yang hilang.",
+      "order": 33
+    },
+    {
+      "id": "if4mkb5",
+      "anchor": "diagram-if4mkb5",
+      "title": "Remote procedure call (RPC)",
+      "image": {
+        "path": "images/iF4Mkb5.png",
+        "sha256": "ec17fdedbc6778b36b4b6115b90b5cd2161f6ea0958bb34065ae6a9906e9c511",
+        "width": 762,
+        "height": 294
+      },
+      "asset_copy": "assets/diagrams/sdp_id_ec17fdedbc6778b36b4b.png",
+      "media_name": "_sdp_id_ec17fdedbc6778b36b4b.png",
+      "source_urls": [
+        "images/iF4Mkb5.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": null,
+          "section_title": "Remote procedure call (RPC)",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "client process",
+          "server process",
+          "client program",
+          "client stub procedure",
+          "communication module",
+          "dispatcher",
+          "server stub procedure",
+          "service procedure",
+          "Request",
+          "Reply",
+          "RPC"
+        ],
+        "translated": []
+      },
+      "caption": "Client process memuat client program, client stub procedure, dan communication module. Request dikirim ke server process, yang memuat communication module, dispatcher, server stub procedure, dan service procedure; jawabannya kembali sebagai Reply dari server stub ke client stub. Stub menyembunyikan detail komunikasi dari program pemanggil.",
+      "order": 34
+    },
+    {
+      "id": "latency-numbers",
+      "anchor": "diagram-latency-numbers",
+      "title": "Angka latency dalam visualisasi",
+      "image": {
+        "path": "assets/diagrams/sdp_id_5516da0a747f6b7b043c.png",
+        "sha256": "5516da0a747f6b7b043cc4c8349815dcf462d748a2f5d1fa35c06637bef075ef",
+        "width": 1024,
+        "height": 512
+      },
+      "asset_copy": "assets/diagrams/sdp_id_5516da0a747f6b7b043c.png",
+      "media_name": "_sdp_id_5516da0a747f6b7b043c.png",
+      "source_urls": [
+        "assets/diagrams/sdp_id_5516da0a747f6b7b043c.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "latency-numbers-visualized",
+          "section_title": "Angka latency dalam visualisasi",
+          "alt": "",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "camo-403-cache",
+      "labels": {
+        "retained": [
+          "1 ns",
+          "100 ns",
+          "1 us",
+          "10 us",
+          "1 ms",
+          "L1 cache reference",
+          "Branch mispredict",
+          "L2 cache reference",
+          "Main memory reference",
+          "Mutex lock/unlock",
+          "Compress 1KB with Zippy",
+          "Send 1KB over 1Gbps network",
+          "SSD random read",
+          "SSD",
+          "Read 1MB sequentially from memory",
+          "Round trip in same datacenter",
+          "Read 1MB sequentially from SSD",
+          "Read 1MB sequentially from disk",
+          "Disk seek",
+          "1Gbps",
+          "1MB",
+          "1KB",
+          "1GB/s"
+        ],
+        "translated": [
+          {
+            "en": "Latency Numbers Every Programmer Should Know",
+            "id": "Angka latency yang perlu diketahui setiap programmer"
+          },
+          {
+            "en": "Packet roundtrip CA to Netherlands",
+            "id": "Round trip paket dari California ke Belanda"
+          },
+          {
+            "en": "Source: https://gist.github.com/2841832",
+            "id": "Sumber: https://gist.github.com/2841832"
+          }
+        ]
+      },
+      "caption": "Visualisasi angka latency yang perlu diketahui programmer, dari L1 cache reference (0,5 ns) sampai packet roundtrip California-Belanda (150 ms). Tiap kolom memakai satuan yang berbeda (1 ns, 100 ns, 10 us, 1 ms), sehingga jumlah kotak sebanding dengan latency pada skala kolomnya. Angka dan satuan tidak diubah; label yang mengandung prosa diterjemahkan pada halaman Keterangan diagram.",
+      "order": 35,
+      "availability_note": "URL camo asli mengembalikan HTTP 403; byte gambar diambil dari cache image-cache/k0t1e.png dengan sha256 5516da0a747f6b7b043cc4c8349815dcf462d748a2f5d1fa35c06637bef075ef, sama dengan berkas lokal.",
+      "original_source_url": "https://camo.githubusercontent.com/77f72259e1eb58596b564d1ad823af1853bc60a3/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67"
+    },
+    {
+      "id": "tcuo2fw",
+      "anchor": "diagram-tcuo2fw",
+      "title": "Arsitektur dunia nyata",
+      "image": {
+        "path": "images/TcUo2fw.png",
+        "sha256": "687fb2dc2a94cd167ff2fa327ff2bfd9942499f0585b6eb24ccd7c426e2e2286",
+        "width": 1475,
+        "height": 1101
+      },
+      "asset_copy": null,
+      "media_name": null,
+      "source_urls": [
+        "images/TcUo2fw.png"
+      ],
+      "occurrences": [
+        {
+          "source": "README.md",
+          "translation": "README-id.md",
+          "section_anchor": "real-world-architectures",
+          "section_title": "Arsitektur dunia nyata",
+          "alt": "",
+          "kind": "html"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Write API",
+          "Ingester",
+          "Fanout",
+          "Earlybird",
+          "Redis",
+          "HTTP Push",
+          "Mobile Push",
+          "Hadoop",
+          "Blender",
+          "Timeline Service",
+          "Search Index",
+          "Timeline Cache",
+          "Push Compute",
+          "Batch Compute"
+        ],
+        "translated": []
+      },
+      "caption": "Arsitektur timeline Twitter: Write API meneruskan pekerjaan ke Ingester, Fanout, HTTP Push, Mobile Push, dan Hadoop. Ingester mengisi Search Index lewat Earlybird, Fanout mengisi Timeline Cache di Redis, HTTP Push dan Mobile Push mengirim notifikasi ke perangkat, sedangkan Batch Compute memproses data di Hadoop. Blender menyusun halaman pencarian untuk web dan Timeline Service menyusun timeline untuk web; Push Compute mengirim hasil ke perangkat mobile.",
+      "order": 36
+    },
+    {
+      "id": "mint-step2",
+      "anchor": "diagram-mint-step2",
+      "title": "Desain tingkat tinggi Mint.com",
+      "image": {
+        "path": "assets/diagrams/sdp_id_93123bfb16cd645cf105.png",
+        "sha256": "93123bfb16cd645cf1057c1b179f4b306402079b2a684f3844ac8061ba8b48ca",
+        "width": 978,
+        "height": 912
+      },
+      "asset_copy": "assets/diagrams/sdp_id_93123bfb16cd645cf105.png",
+      "media_name": "_sdp_id_93123bfb16cd645cf105.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_93123bfb16cd645cf105.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/mint/README.md",
+          "translation": "solutions/system_design/mint/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Category Service",
+          "Budget Service",
+          "Notification Service",
+          "Transaction Extraction Service",
+          "Queue",
+          "Accounts API",
+          "SQL",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal Mint.com: Client memanggil Web Server, yang meneruskan permintaan ke Accounts API. Accounts API menaruh job ekstraksi ke Queue, lalu Transaction Extraction Service mengambilnya dan memakai Category Service, Budget Service, serta Notification Service. Data disimpan di satu SQL dan satu Object Store.",
+      "order": 37
+    },
+    {
+      "id": "pastebin-step2",
+      "anchor": "diagram-pastebin-step2",
+      "title": "Desain tingkat tinggi Pastebin",
+      "image": {
+        "path": "assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png",
+        "sha256": "64cfcc1b99fa41050fc9c8cc6e59cb028f253c2364ec668f7f4ec97c43563af6",
+        "width": 848,
+        "height": 934
+      },
+      "asset_copy": "assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png",
+      "media_name": "_sdp_id_64cfcc1b99fa41050fc9.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/pastebin/README.md",
+          "translation": "solutions/system_design/pastebin/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Write API",
+          "Read API",
+          "Analytics",
+          "SQL",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal Pastebin: Client memanggil Web Server, yang meneruskan permintaan ke Write API dan Read API. Analytics mengolah log Web Server secara batch, bukan berada di jalur permintaan. Penyimpanan masih berupa satu basis data SQL dan satu Object Store.",
+      "order": 39
+    },
+    {
+      "id": "query-cache-step2",
+      "anchor": "diagram-query-cache-step2",
+      "title": "Desain tingkat tinggi key-value store",
+      "image": {
+        "path": "assets/diagrams/sdp_id_2c037135cc611650a12f.png",
+        "sha256": "2c037135cc611650a12ffc6ad8e1f275e882a9a40871bbc638b242b5664f184d",
+        "width": 490,
+        "height": 812
+      },
+      "asset_copy": "assets/diagrams/sdp_id_2c037135cc611650a12f.png",
+      "media_name": "_sdp_id_2c037135cc611650a12f.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_2c037135cc611650a12f.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/query_cache/README.md",
+          "translation": "solutions/system_design/query_cache/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Query API",
+          "Reverse Index Service",
+          "Document Service",
+          "Memory Cache"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal key-value store: Client memanggil Web Server, yang meneruskan ke Query API. Query API memeriksa Memory Cache lebih dahulu; bila terjadi cache miss, Reverse Index Service mencari dokumen dan Document Service mengembalikan judul serta snippet-nya.",
+      "order": 41
+    },
+    {
+      "id": "sales-rank-step2",
+      "anchor": "diagram-sales-rank-step2",
+      "title": "Desain tingkat tinggi peringkat penjualan",
+      "image": {
+        "path": "assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png",
+        "sha256": "e826f36a2e6f5b10a46c3489f04144553e547d5d5a1e8d149b6321d289d200c0",
+        "width": 692,
+        "height": 864
+      },
+      "asset_copy": "assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png",
+      "media_name": "_sdp_id_e826f36a2e6f5b10a46c.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/sales_rank/README.md",
+          "translation": "solutions/system_design/sales_rank/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Sales API",
+          "Read API",
+          "Sales Rank Service",
+          "SQL",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal fitur peringkat penjualan: Client memanggil Web Server, yang melayani Sales API dan Read API. Sales Rank Service menghitung peringkat; log penjualan mentah disimpan di Object Store, sedangkan hasil peringkat ditulis ke SQL.",
+      "order": 43
+    },
+    {
+      "id": "scaling-aws-step2",
+      "anchor": "diagram-scaling-aws-step2",
+      "title": "Desain awal sistem yang melakukan scaling",
+      "image": {
+        "path": "assets/diagrams/sdp_id_aea041245649a04d0551.png",
+        "sha256": "aea041245649a04d0551760a348504b6ebabd69dbe02063135df436489f5fb89",
+        "width": 494,
+        "height": 354
+      },
+      "asset_copy": "assets/diagrams/sdp_id_aea041245649a04d0551.png",
+      "media_name": "_sdp_id_aea041245649a04d0551.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_aea041245649a04d0551.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/scaling_aws/README.md",
+          "translation": "solutions/system_design/scaling_aws/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "Web Server"
+        ],
+        "translated": []
+      },
+      "caption": "Titik awal latihan scaling AWS: hanya ada Client, DNS, dan satu Web Server. Belum ada database, cache, atau komponen lain; tahap berikutnya menambahkan komponen untuk menangani pengguna yang makin banyak.",
+      "order": 45
+    },
+    {
+      "id": "scaling-aws-stage1",
+      "anchor": "diagram-scaling-aws-stage1",
+      "title": "Scaling tahap satu: pisahkan database dan object store",
+      "image": {
+        "path": "assets/diagrams/sdp_id_fcc27a244313dedf4fab.png",
+        "sha256": "fcc27a244313dedf4fabebc5cdba691a96e64412bace8161f54ed315b78a9d2a",
+        "width": 494,
+        "height": 524
+      },
+      "asset_copy": "assets/diagrams/sdp_id_fcc27a244313dedf4fab.png",
+      "media_name": "_sdp_id_fcc27a244313dedf4fab.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_fcc27a244313dedf4fab.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/scaling_aws/README.md",
+          "translation": "solutions/system_design/scaling_aws/README-id.md",
+          "section_anchor": null,
+          "section_title": "Users+",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "Web Server",
+          "SQL",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Tahap pertama memindahkan penyimpanan keluar dari kotak web server: Web Server memakai SQL dan Object Store yang dikelola terpisah. Setiap komponen masih satu instans, jadi belum ada redundansi.",
+      "order": 46
+    },
+    {
+      "id": "scaling-aws-stage2",
+      "anchor": "diagram-scaling-aws-stage2",
+      "title": "Scaling tahap dua: load balancer, CDN, dan replikasi",
+      "image": {
+        "path": "assets/diagrams/sdp_id_702e9006bda2f01b740f.png",
+        "sha256": "702e9006bda2f01b740f9f2cdeee77059f495e1b380f3558aeffc35631cb45a2",
+        "width": 488,
+        "height": 1098
+      },
+      "asset_copy": "assets/diagrams/sdp_id_702e9006bda2f01b740f.png",
+      "media_name": "_sdp_id_702e9006bda2f01b740f.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_702e9006bda2f01b740f.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/scaling_aws/README.md",
+          "translation": "solutions/system_design/scaling_aws/README-id.md",
+          "section_anchor": null,
+          "section_title": "Users++",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Write API",
+          "Read API",
+          "SQL Write Master-Slave",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Tahap kedua memisahkan jalur baca dan tulis: Load Balancer berada di depan beberapa Web Server, yang memanggil Write API dan Read API. CDN menyajikan konten statis dari Object Store, dan penulisan masuk ke SQL Write Master-Slave.",
+      "order": 47
+    },
+    {
+      "id": "scaling-aws-stage3",
+      "anchor": "diagram-scaling-aws-stage3",
+      "title": "Scaling tahap tiga: cache dan read replica",
+      "image": {
+        "path": "assets/diagrams/sdp_id_67c846a1b3ebb758802e.png",
+        "sha256": "67c846a1b3ebb758802ec58f66baf3160997060810b24b9070860bd519e63b45",
+        "width": 636,
+        "height": 1322
+      },
+      "asset_copy": "assets/diagrams/sdp_id_67c846a1b3ebb758802e.png",
+      "media_name": "_sdp_id_67c846a1b3ebb758802e.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_67c846a1b3ebb758802e.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/scaling_aws/README.md",
+          "translation": "solutions/system_design/scaling_aws/README-id.md",
+          "section_anchor": null,
+          "section_title": "Users+++",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Write API",
+          "Read API",
+          "Memory Cache",
+          "SQL Write Master-Slave",
+          "SQL Read Replicas",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Karena beban didominasi pembacaan, tahap ketiga menambahkan Memory Cache dan SQL Read Replicas. Read API kini dapat mengambil data dari cache atau replica, sehingga master tidak menanggung seluruh lalu lintas baca.",
+      "order": 48
+    },
+    {
+      "id": "scaling-aws-stage4",
+      "anchor": "diagram-scaling-aws-stage4",
+      "title": "Scaling tahap empat: autoscaling",
+      "image": {
+        "path": "assets/diagrams/sdp_id_1ed021d166c31a24f845.png",
+        "sha256": "1ed021d166c31a24f845645733fcd51a1054d674441c9d268aa03155154f892b",
+        "width": 680,
+        "height": 1322
+      },
+      "asset_copy": "assets/diagrams/sdp_id_1ed021d166c31a24f845.png",
+      "media_name": "_sdp_id_1ed021d166c31a24f845.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_1ed021d166c31a24f845.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/scaling_aws/README.md",
+          "translation": "solutions/system_design/scaling_aws/README-id.md",
+          "section_anchor": null,
+          "section_title": "Users++++",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "DNS",
+          "CDN",
+          "Load Balancer",
+          "Web Server",
+          "Write API",
+          "Read API",
+          "Memory Cache",
+          "SQL Write Master-Slave",
+          "SQL Read Replicas",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Tahap keempat menambahkan Autoscaling agar kapasitas mengikuti lonjakan lalu lintas dan turun kembali saat beban berkurang. Autoscaling tidak muncul pada diagram ini; komponen lain sama dengan tahap sebelumnya.",
+      "order": 49
+    },
+    {
+      "id": "social-graph-step2",
+      "anchor": "diagram-social-graph-step2",
+      "title": "Desain tingkat tinggi struktur data jejaring sosial",
+      "image": {
+        "path": "assets/diagrams/sdp_id_b099a33d602e32b624af.png",
+        "sha256": "b099a33d602e32b624afaf51e55b9e095b0ce3abb3c1e663b73aa9fc8884d869",
+        "width": 734,
+        "height": 594
+      },
+      "asset_copy": "assets/diagrams/sdp_id_b099a33d602e32b624af.png",
+      "media_name": "_sdp_id_b099a33d602e32b624af.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_b099a33d602e32b624af.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/social_graph/README.md",
+          "translation": "solutions/system_design/social_graph/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Search API",
+          "User Graph Service",
+          "Lookup Service",
+          "Person Server"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal jejaring sosial: Web Server meneruskan permintaan ke Search API, yang kemudian memanggil User Graph Service. User Graph Service memakai Lookup Service untuk menemukan Person Server yang menyimpan data orang tersebut.",
+      "order": 51
+    },
+    {
+      "id": "twitter-step2",
+      "anchor": "diagram-twitter-step2",
+      "title": "Desain tingkat tinggi Twitter",
+      "image": {
+        "path": "assets/diagrams/sdp_id_f658301956e39993fc16.png",
+        "sha256": "f658301956e39993fc16ae1df8e6e245d5329f8e2575b5ab98695c89b2c5f02e",
+        "width": 1222,
+        "height": 1032
+      },
+      "asset_copy": "assets/diagrams/sdp_id_f658301956e39993fc16.png",
+      "media_name": "_sdp_id_f658301956e39993fc16.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_f658301956e39993fc16.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/twitter/README.md",
+          "translation": "solutions/system_design/twitter/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Read API",
+          "Write API",
+          "Search API",
+          "Tweet Info Service",
+          "Timeline Service",
+          "Fan Out Service",
+          "User Graph Service",
+          "User Info Service",
+          "Search Service",
+          "Notification Service",
+          "Memory Cache",
+          "MySQL",
+          "Object Store"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal Twitter: Client memanggil Web Server, yang melayani Read API, Write API, dan Search API. Layanan pendukungnya adalah Tweet Info Service, Timeline Service, Fan Out Service, User Graph Service, User Info Service, Search Service, dan Notification Service. Data disimpan di MySQL dan Object Store; Memory Cache menampung timeline dan melayani pembacaan.",
+      "order": 53
+    },
+    {
+      "id": "web-crawler-step2",
+      "anchor": "diagram-web-crawler-step2",
+      "title": "Desain tingkat tinggi web crawler",
+      "image": {
+        "path": "assets/diagrams/sdp_id_9daa3a44c81d51bff2fb.png",
+        "sha256": "9daa3a44c81d51bff2fb16bb17d4ab5cffb7d1173714849aea14c4a0e2a1633b",
+        "width": 1014,
+        "height": 912
+      },
+      "asset_copy": "assets/diagrams/sdp_id_9daa3a44c81d51bff2fb.png",
+      "media_name": "_sdp_id_9daa3a44c81d51bff2fb.png",
+      "source_urls": [
+        "../../../assets/diagrams/sdp_id_9daa3a44c81d51bff2fb.png"
+      ],
+      "occurrences": [
+        {
+          "source": "solutions/system_design/web_crawler/README.md",
+          "translation": "solutions/system_design/web_crawler/README-id.md",
+          "section_anchor": "step-2-create-a-high-level-design",
+          "section_title": "Langkah 2: Buat desain tingkat tinggi",
+          "alt": "Imgur",
+          "kind": "markdown"
+        }
+      ],
+      "anki_only": false,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Client",
+          "Web Server",
+          "Query API",
+          "Reverse Index Service",
+          "Document Service",
+          "Queue",
+          "Crawler Service",
+          "NoSQL"
+        ],
+        "translated": []
+      },
+      "caption": "Desain awal web crawler: Client memanggil Web Server, yang melayani Query API. Reverse Index Service dan Document Service menjawab query dari hasil crawl. Crawler Service menyimpan hasil crawl ke NoSQL, lalu menaruh tugas ke Queue untuk Reverse Index Service dan Queue untuk Document Service.",
+      "order": 55
+    },
+    {
+      "id": "p7xhs4z",
+      "anchor": "diagram-p7xhs4z",
+      "title": "Reverse proxy (ilustrasi kartu Anki)",
+      "image": {
+        "path": "assets/diagrams/sdp_id_d4aa6b1e6645403a2788.png",
+        "sha256": "d4aa6b1e6645403a27884f1085dec5fcb13ebc731e557fd7dfd5fc85f324e564",
+        "width": 1290,
+        "height": 968
+      },
+      "asset_copy": "assets/diagrams/sdp_id_d4aa6b1e6645403a2788.png",
+      "media_name": "_sdp_id_d4aa6b1e6645403a2788.png",
+      "source_urls": [
+        "https://camo.githubusercontent.com/a66e9f885b04db69638825c6a98f42e5570a83f3/687474703a2f2f692e696d6775722e636f6d2f7037784853345a2e706e67"
+      ],
+      "occurrences": [],
+      "anki_only": true,
+      "availability": "ok",
+      "labels": {
+        "retained": [
+          "Alice",
+          "Proxy",
+          "Bob"
+        ],
+        "translated": [
+          {
+            "en": "Ask Bob what the current time is",
+            "id": "Tanya Bob jam berapa sekarang"
+          },
+          {
+            "en": "What is the current time",
+            "id": "Jam berapa sekarang"
+          },
+          {
+            "en": "Bob says the time is 7pm",
+            "id": "Bob bilang sekarang jam 7 malam"
+          },
+          {
+            "en": "The time is 7pm",
+            "id": "Sekarang jam 7 malam"
+          }
+        ]
+      },
+      "caption": "Alice meminta waktu saat ini kepada Bob melalui Proxy. Proxy meneruskan pertanyaan \"What is the current time\", menerima jawaban \"The time is 7pm\", lalu menyampaikannya kepada Alice sebagai \"Bob says the time is 7pm\". Ilustrasi ini menegaskan bahwa Client hanya berkomunikasi dengan proxy, bukan langsung dengan server di belakangnya.",
+      "order": 1000000000
+    }
+  ],
+  "review": {
+    "independent_reviewer": null,
+    "human_review": false,
+    "findings": []
+  }
+}

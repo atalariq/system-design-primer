@@ -10,7 +10,11 @@ title: Merancang online chat
 
 Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
 
+<a id="design-an-online-chat"></a>
+
 # Merancang online chat
+
+<a id="constraints-and-assumptions"></a>
 
 ## Batasan dan asumsi
 
@@ -32,6 +36,8 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
         * Mengundang teman ke private chat
         * Mengirim pesan ke private chat
 * Pada tahap awal, tidak perlu memperhatikan scaling
+
+<a id="solution"></a>
 
 ## Solusi
 

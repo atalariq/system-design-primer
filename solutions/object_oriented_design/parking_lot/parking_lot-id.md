@@ -10,7 +10,11 @@ title: Merancang tempat parkir
 
 Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
 
+<a id="design-a-parking-lot"></a>
+
 # Merancang tempat parkir
+
+<a id="constraints-and-assumptions"></a>
 
 ## Batasan dan asumsi
 
@@ -24,6 +28,8 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
     * Bus dapat parkir jika tersedia 5 "large" spot yang berurutan
 * Apakah tempat parkir memiliki beberapa lantai?
     * Ya
+
+<a id="solution"></a>
 
 ## Solusi
 

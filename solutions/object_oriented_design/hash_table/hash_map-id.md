@@ -10,7 +10,11 @@ title: Merancang hash map
 
 Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
 
+<a id="design-a-hash-map"></a>
+
 # Merancang hash map
+
+<a id="constraints-and-assumptions"></a>
 
 ## Batasan dan asumsi
 
@@ -24,6 +28,8 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
     * Asumsikan input valid
 * Dapatkah kita mengasumsikan data ini muat di memory?
     * Ya
+
+<a id="solution"></a>
 
 ## Solusi
 

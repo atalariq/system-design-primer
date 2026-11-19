@@ -1,0 +1,365 @@
+{
+  "policy": "Only img src media endpoints localized for offline accessibility; cited hyperlinks and original packages unchanged. Exact pinned repository bytes where present, otherwise canonical source URL bytes fetched unchanged.",
+  "images": [
+    {
+      "source_url": "https://camo.githubusercontent.com/0a8044552aafe305f21804e136aa3d69e08e958a/687474703a2f2f692e696d6775722e636f6d2f72616f4654584d2e706e67",
+      "decoded_url": "http://i.imgur.com/raoFTXM.png",
+      "local": ".agent-work/translation-release/image-cache/raoFTXM.png",
+      "media_name": "_sdp_id_702e9006bda2f01b740f.png",
+      "sha256": "702e9006bda2f01b740f9f2cdeee77059f495e1b380f3558aeffc35631cb45a2",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_702e9006bda2f01b740f.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/12fea5f9324f74189a9cd983b02239c68615b67e/687474703a2f2f692e696d6775722e636f6d2f563571353776552e706e67",
+      "decoded_url": "http://i.imgur.com/V5q57vU.png",
+      "local": "../system-design-primer/images/V5q57vU.png",
+      "media_name": "_sdp_id_a17f30f093921f143d53.png",
+      "sha256": "a17f30f093921f143d53115fdce50ecf18c6c7888ed7614b110b0b8536521ed3",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_a17f30f093921f143d53.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/13719354da7dcd34cd79ff5f8b6306a67bc18261/687474703a2f2f692e696d6775722e636f6d2f62674c4d4932752e706e67",
+      "decoded_url": "http://i.imgur.com/bgLMI2u.png",
+      "local": "../system-design-primer/images/bgLMI2u.png",
+      "media_name": "_sdp_id_6e2f3dbae2f0a3ccef4c.png",
+      "sha256": "6e2f3dbae2f0a3ccef4c10ac61de24337cefa111a7f7ca481e0b4aaf75e39bfa",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_6e2f3dbae2f0a3ccef4c.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/14f76dab28dfbfa12ea6b02c6bd0ec726fc17306/687474703a2f2f692e696d6775722e636f6d2f6a7255424146372e706e67",
+      "decoded_url": "http://i.imgur.com/jrUBAF7.png",
+      "local": "../system-design-primer/images/jrUBAF7.png",
+      "media_name": "_sdp_id_c3a14a67452816f4eebb.png",
+      "sha256": "c3a14a67452816f4eebb9f506324b3977810887900948a37558d8dac047db287",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_c3a14a67452816f4eebb.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/15a7553727e6da98d0de5e9ca3792f6d2b5e92d4/687474703a2f2f692e696d6775722e636f6d2f586b6d3543587a2e706e67",
+      "decoded_url": "http://i.imgur.com/Xkm5CXz.png",
+      "local": "../system-design-primer/images/Xkm5CXz.png",
+      "media_name": "_sdp_id_f40c78739f67aa3b4c8d.png",
+      "sha256": "f40c78739f67aa3b4c8d22443a5f80a88f3c110d5c811da293c3c458173b4fdb",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_f40c78739f67aa3b4c8d.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/16d78e51c2e2949e23122f4c26afe5886f82a96f/687474703a2f2f692e696d6775722e636f6d2f636443763567372e706e67",
+      "decoded_url": "http://i.imgur.com/cdCv5g7.png",
+      "local": "../system-design-primer/images/cdCv5g7.png",
+      "media_name": "_sdp_id_3ddaad49d0e6f990a850.png",
+      "sha256": "3ddaad49d0e6f990a85005d48d1bac2f7f3a0b669398fe6730f2831310def2eb",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_3ddaad49d0e6f990a850.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/19e81d65d7ced13c58952f72fe1002e0f8c5798c/687474703a2f2f692e696d6775722e636f6d2f42384c444b44372e706e67",
+      "decoded_url": "http://i.imgur.com/B8LDKD7.png",
+      "local": ".agent-work/translation-release/image-cache/B8LDKD7.png",
+      "media_name": "_sdp_id_aea041245649a04d0551.png",
+      "sha256": "aea041245649a04d0551760a348504b6ebabd69dbe02063135df436489f5fb89",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_aea041245649a04d0551.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/1a3d7771c0b0a7816d0533fffeb6eeeb442d9945/687474703a2f2f692e696d6775722e636f6d2f6946344d6b62352e706e67",
+      "decoded_url": "http://i.imgur.com/iF4Mkb5.png",
+      "local": "../system-design-primer/images/iF4Mkb5.png",
+      "media_name": "_sdp_id_ec17fdedbc6778b36b4b.png",
+      "sha256": "ec17fdedbc6778b36b4b6115b90b5cd2161f6ea0958bb34065ae6a9906e9c511",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_ec17fdedbc6778b36b4b.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/1d761d5688d28ce1fb12a0f1c8191bca96eece4c/687474703a2f2f692e696d6775722e636f6d2f354b656f6351732e6a7067",
+      "decoded_url": "http://i.imgur.com/5KeocQs.jpg",
+      "local": "../system-design-primer/images/5KeocQs.jpg",
+      "media_name": "_sdp_id_fbd67a9febe6b55a01fc.jpg",
+      "sha256": "fbd67a9febe6b55a01fc738e63766d24ffe219826804ec49e82d87f832c488d6",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_fbd67a9febe6b55a01fc.jpg"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/1df78be67b749171569a0e11a51aa76b3b678d4f/687474703a2f2f692e696d6775722e636f6d2f775538783549642e706e67",
+      "decoded_url": "http://i.imgur.com/wU8x5Id.png",
+      "local": "../system-design-primer/images/wU8x5Id.png",
+      "media_name": "_sdp_id_a16bc2d5f5fdcc72b887.png",
+      "sha256": "a16bc2d5f5fdcc72b887e8d48e1915abfcbd53c2ad2c48d34f6db3012185cd9d",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_a16bc2d5f5fdcc72b887.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/21caea3d7f67f451630012f657ae59a56709365c/687474703a2f2f692e696d6775722e636f6d2f6838316e39694b2e706e67",
+      "decoded_url": "http://i.imgur.com/h81n9iK.png",
+      "local": "../system-design-primer/images/h81n9iK.png",
+      "media_name": "_sdp_id_6d9d7104fcf2f1a67313.png",
+      "sha256": "6d9d7104fcf2f1a673133040203d84f9a4bf81295d2f46964262b20bf5a6fe8e",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_6d9d7104fcf2f1a67313.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/2b12de3a8a5c67a6bccadee0061bdb3d2c02c9d0/687474703a2f2f692e696d6775722e636f6d2f3358386e6d644c2e706e67",
+      "decoded_url": "http://i.imgur.com/3X8nmdL.png",
+      "local": ".agent-work/translation-release/image-cache/3X8nmdL.png",
+      "media_name": "_sdp_id_1ed021d166c31a24f845.png",
+      "sha256": "1ed021d166c31a24f845645733fcd51a1054d674441c9d268aa03155154f892b",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_1ed021d166c31a24f845.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/2e0371e591b8311e36f5f5fa6ae18711f252b1f8/687474703a2f2f692e696d6775722e636f6d2f424b73426e6d472e706e67",
+      "decoded_url": "http://i.imgur.com/BKsBnmG.png",
+      "local": ".agent-work/translation-release/image-cache/BKsBnmG.png",
+      "media_name": "_sdp_id_64cfcc1b99fa41050fc9.png",
+      "sha256": "64cfcc1b99fa41050fc9c8cc6e59cb028f253c2364ec668f7f4ec97c43563af6",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_64cfcc1b99fa41050fc9.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/379e7661ccfd4303985ca8b90f1ce7e9e664d3ab/687474703a2f2f692e696d6775722e636f6d2f786a64414155762e706e67",
+      "decoded_url": "http://i.imgur.com/xjdAAUv.png",
+      "local": ".agent-work/translation-release/image-cache/xjdAAUv.png",
+      "media_name": "_sdp_id_9daa3a44c81d51bff2fb.png",
+      "sha256": "9daa3a44c81d51bff2fb16bb17d4ab5cffb7d1173714849aea14c4a0e2a1633b",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_9daa3a44c81d51bff2fb.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/45ccce17b66f6089bc014a2c9ed538753df69ed9/687474703a2f2f692e696d6775722e636f6d2f4f5a43784a72302e706e67",
+      "decoded_url": "http://i.imgur.com/OZCxJr0.png",
+      "local": ".agent-work/translation-release/image-cache/OZCxJr0.png",
+      "media_name": "_sdp_id_67c846a1b3ebb758802e.png",
+      "sha256": "67c846a1b3ebb758802ec58f66baf3160997060810b24b9070860bd519e63b45",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_67c846a1b3ebb758802e.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/47eb14c0a2dff2166f8781a6ce8c7f33d4c33da8/687474703a2f2f692e696d6775722e636f6d2f797a44724a74412e6a7067",
+      "decoded_url": "http://i.imgur.com/yzDrJtA.jpg",
+      "local": "../system-design-primer/images/yzDrJtA.jpg",
+      "media_name": "_sdp_id_b424404dc63dfde3481e.jpg",
+      "sha256": "b424404dc63dfde3481e297f114739af5f60d2123fa41f3e474079ed10952e03",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_b424404dc63dfde3481e.jpg"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/49dcb54307763b4f56d61a4a1369826e2e7d52e4/687474703a2f2f692e696d6775722e636f6d2f6b78746a7167452e706e67",
+      "decoded_url": "http://i.imgur.com/kxtjqgE.png",
+      "local": "../system-design-primer/images/kxtjqgE.png",
+      "media_name": "_sdp_id_920751970586291bddd8.png",
+      "sha256": "920751970586291bddd8db82ffb37f40447fd7fd81e4a1b54d1e37e10b14b1c9",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_920751970586291bddd8.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/4aee2d26ebedc20e7fa07a2c30780e332fa29f2c/687474703a2f2f692e696d6775722e636f6d2f346564584730542e706e67",
+      "decoded_url": "http://i.imgur.com/4edXG0T.png",
+      "local": "../system-design-primer/images/4edXG0T.png",
+      "media_name": "_sdp_id_a978d3792ad7088935f8.png",
+      "sha256": "a978d3792ad7088935f8fff137cc38392ee6f547b5e7c06f0bc4e99e0cd6fcc0",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_a978d3792ad7088935f8.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/4dde26cbd75416ff93313d00ac6d7c1e4200064a/687474703a2f2f692e696d6775722e636f6d2f76774d613151752e706e67",
+      "decoded_url": "http://i.imgur.com/vwMa1Qu.png",
+      "local": ".agent-work/translation-release/image-cache/vwMa1Qu.png",
+      "media_name": "_sdp_id_e826f36a2e6f5b10a46c.png",
+      "sha256": "e826f36a2e6f5b10a46c3489f04144553e547d5d5a1e8d149b6321d289d200c0",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_e826f36a2e6f5b10a46c.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/56b870f4d199335ccdbc98b989ef6511ed14f0e2/687474703a2f2f692e696d6775722e636f6d2f3076426330684e2e706e67",
+      "decoded_url": "http://i.imgur.com/0vBc0hN.png",
+      "local": "../system-design-primer/images/0vBc0hN.png",
+      "media_name": "_sdp_id_7f42296d6c314a3c12fa.png",
+      "sha256": "7f42296d6c314a3c12fae2460d004970ff04a4427564ff06937a55a813a51705",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_7f42296d6c314a3c12fa.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/57223dafbceaf008d0fcec518ff40932f504b985/687474703a2f2f692e696d6775722e636f6d2f4b715a336453782e706e67",
+      "decoded_url": "http://i.imgur.com/KqZ3dSx.png",
+      "local": ".agent-work/translation-release/image-cache/KqZ3dSx.png",
+      "media_name": "_sdp_id_2c037135cc611650a12f.png",
+      "sha256": "2c037135cc611650a12ffc6ad8e1f275e882a9a40871bbc638b242b5664f184d",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_2c037135cc611650a12f.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/5862604b102ee97d85f86f89edda44bde85a5b7f/687474703a2f2f692e696d6775722e636f6d2f6b7241484c47672e706e67",
+      "decoded_url": "http://i.imgur.com/krAHLGg.png",
+      "local": "../system-design-primer/images/krAHLGg.png",
+      "media_name": "_sdp_id_58667ada7347b168cdec.png",
+      "sha256": "58667ada7347b168cdec7b0f1a384dcd9a3dc31b4640f5d4e8ae1604eb6010f3",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_58667ada7347b168cdec.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/6a097809b9690236258747d969b1d3e0d93bb8ca/687474703a2f2f692e696d6775722e636f6d2f4339696f47746e2e706e67",
+      "decoded_url": "http://i.imgur.com/C9ioGtn.png",
+      "local": "../system-design-primer/images/C9ioGtn.png",
+      "media_name": "_sdp_id_e2fab6ed9801ad600df8.png",
+      "sha256": "e2fab6ed9801ad600df87083e668f2f67817bd5fddb465234875f8c2ac82f538",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_e2fab6ed9801ad600df8.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/6eb6570a8b6b4e1d52e3d7cc07e7959ea5dac75f/687474703a2f2f692e696d6775722e636f6d2f553371563333652e706e67",
+      "decoded_url": "http://i.imgur.com/U3qV33e.png",
+      "local": "../system-design-primer/images/U3qV33e.png",
+      "media_name": "_sdp_id_19b6a7aa257fcffb7846.png",
+      "sha256": "19b6a7aa257fcffb784601ec0e7b6c2f7b3c5219f42af2ee4e86e80914ee4e26",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_19b6a7aa257fcffb7846.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/75bd95a4871663004787cfb1737704918886121b/687474703a2f2f692e696d6775722e636f6d2f7778587971324a2e706e67",
+      "decoded_url": "http://i.imgur.com/wxXyq2J.png",
+      "local": ".agent-work/translation-release/image-cache/wxXyq2J.png",
+      "media_name": "_sdp_id_b099a33d602e32b624af.png",
+      "sha256": "b099a33d602e32b624afaf51e55b9e095b0ce3abb3c1e663b73aa9fc8884d869",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_b099a33d602e32b624af.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/77f72259e1eb58596b564d1ad823af1853bc60a3/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67",
+      "decoded_url": "http://i.imgur.com/k0t1e.png",
+      "local": ".agent-work/translation-release/image-cache/k0t1e.png",
+      "media_name": "_sdp_id_5516da0a747f6b7b043c.png",
+      "sha256": "5516da0a747f6b7b043cc4c8349815dcf462d748a2f5d1fa35c06637bef075ef",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_5516da0a747f6b7b043c.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/7acedde6aa7853baf2eb4a53f88e2595ebe43756/687474703a2f2f692e696d6775722e636f6d2f51367a32344c612e706e67",
+      "decoded_url": "http://i.imgur.com/Q6z24La.png",
+      "local": "../system-design-primer/images/Q6z24La.png",
+      "media_name": "_sdp_id_c35d7c17f875b8045f12.png",
+      "sha256": "c35d7c17f875b8045f12ee1f2b64db192d2a23e1c25fd53a5582473a3e277219",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_c35d7c17f875b8045f12.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/7f5934e49a678b67f65e5ed53134bc258b007ebb/687474703a2f2f692e696d6775722e636f6d2f4f4e6a4f52716b2e706e67",
+      "decoded_url": "http://i.imgur.com/ONjORqk.png",
+      "local": "../system-design-primer/images/ONjORqk.png",
+      "media_name": "_sdp_id_f8baa030832f403c4b4a.png",
+      "sha256": "f8baa030832f403c4b4a9d91c7b8c404b02a8e0e5c3aa4078d141c0f4ce58ace",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_f8baa030832f403c4b4a.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/821620cf6aa83566f4def561e754e5991480ca8d/687474703a2f2f692e696d6775722e636f6d2f4a6441736476472e6a7067",
+      "decoded_url": "http://i.imgur.com/JdAsdvG.jpg",
+      "local": "../system-design-primer/images/JdAsdvG.jpg",
+      "media_name": "_sdp_id_dca499936e7eb6e8a153.jpg",
+      "sha256": "dca499936e7eb6e8a153f29f54942a8738d6e6b562cc8a5935f8f017251fc447",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_dca499936e7eb6e8a153.jpg"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/823668b07b4bff50574e934273c9244e4e5017d6/687474703a2f2f692e696d6775722e636f6d2f6e3136694f476b2e706e67",
+      "decoded_url": "http://i.imgur.com/n16iOGk.png",
+      "local": "../system-design-primer/images/n16iOGk.png",
+      "media_name": "_sdp_id_8fa7530e6fa08b12dd1c.png",
+      "sha256": "8fa7530e6fa08b12dd1ca13e84fcec1c10db4453aae225231b54eaf57a574de0",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_8fa7530e6fa08b12dd1c.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/853a8603651149c686bf3c504769fc594ff08849/687474703a2f2f692e696d6775722e636f6d2f683954417547492e6a7067",
+      "decoded_url": "http://i.imgur.com/h9TAuGI.jpg",
+      "local": "../system-design-primer/images/h9TAuGI.jpg",
+      "media_name": "_sdp_id_cdfefab29aa677905120.jpg",
+      "sha256": "cdfefab29aa6779051209ac1cb1696b6b2ce5634fd9f09e7f76a5cac34c0cd20",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_cdfefab29aa677905120.jpg"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/8aa9f1a2f050c1422898bb5e82f1f01773334e22/687474703a2f2f692e696d6775722e636f6d2f72675372766a472e706e67",
+      "decoded_url": "http://i.imgur.com/rgSrvjG.png",
+      "local": "../system-design-primer/images/rgSrvjG.png",
+      "media_name": "_sdp_id_af90c715a18871045382.png",
+      "sha256": "af90c715a18871045382df81e6fa9c012e415aa5355c728f17eee259d4571dd4",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_af90c715a18871045382.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/91df3093298a51bf3b70a2e24622f37d5ee19d0f/687474703a2f2f692e696d6775722e636f6d2f7272666a4d58422e706e67",
+      "decoded_url": "http://i.imgur.com/rrfjMXB.png",
+      "local": ".agent-work/translation-release/image-cache/rrfjMXB.png",
+      "media_name": "_sdp_id_fcc27a244313dedf4fab.png",
+      "sha256": "fcc27a244313dedf4fabebc5cdba691a96e64412bace8161f54ed315b78a9d2a",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_fcc27a244313dedf4fab.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/a1129136225c67ce2a92f4b15a7a27653b6257b1/687474703a2f2f692e696d6775722e636f6d2f45386b6c7242682e706e67",
+      "decoded_url": "http://i.imgur.com/E8klrBh.png",
+      "local": ".agent-work/translation-release/image-cache/E8klrBh.png",
+      "media_name": "_sdp_id_93123bfb16cd645cf105.png",
+      "sha256": "93123bfb16cd645cf1057c1b179f4b306402079b2a684f3844ac8061ba8b48ca",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_93123bfb16cd645cf105.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/a56f5600f7ae29dc0c2e436b8e4e4b55c44d6894/687474703a2f2f692e696d6775722e636f6d2f4d7a45785030362e706e67",
+      "decoded_url": "http://i.imgur.com/MzExP06.png",
+      "local": "../system-design-primer/images/MzExP06.png",
+      "media_name": "_sdp_id_b8db8707b6e52e4b89ae.png",
+      "sha256": "b8db8707b6e52e4b89aeb118c3dd3f8c2634d4be3bc0bc60a3d58e8b69146428",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_b8db8707b6e52e4b89ae.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/a66e9f885b04db69638825c6a98f42e5570a83f3/687474703a2f2f692e696d6775722e636f6d2f7037784853345a2e706e67",
+      "decoded_url": "http://i.imgur.com/p7xHS4Z.png",
+      "local": ".agent-work/translation-release/image-cache/p7xHS4Z.png",
+      "media_name": "_sdp_id_d4aa6b1e6645403a2788.png",
+      "sha256": "d4aa6b1e6645403a27884f1085dec5fcb13ebc731e557fd7dfd5fc85f324e564",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_d4aa6b1e6645403a2788.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/a6e2e844765c9d5382d9c9b64ef7693977981646/687474703a2f2f692e696d6775722e636f6d2f775847714735662e706e67",
+      "decoded_url": "http://i.imgur.com/wXGqG5f.png",
+      "local": "../system-design-primer/images/wXGqG5f.png",
+      "media_name": "_sdp_id_41fedb1ed08709f18961.png",
+      "sha256": "41fedb1ed08709f189616a75c900157a101b78ad9ffb4cad316f235abb3a9a30",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_41fedb1ed08709f18961.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/b6439861687b9a0fc62d0149a364082643ebaf86/687474703a2f2f692e696d6775722e636f6d2f346a39396d68652e706e67",
+      "decoded_url": "http://i.imgur.com/4j99mhe.png",
+      "local": "../system-design-primer/images/4j99mhe.png",
+      "media_name": "_sdp_id_0add63466555e5b378d5.png",
+      "sha256": "0add63466555e5b378d54b0a223b010dd35930a0b536b93ceb73dee80cb334e0",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_0add63466555e5b378d5.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/ba21a95852d1cf7bb64c8c4622a79d1d5a20d344/687474703a2f2f692e696d6775722e636f6d2f625778507451412e706e67",
+      "decoded_url": "http://i.imgur.com/bWxPtQA.png",
+      "local": "../system-design-primer/images/bWxPtQA.png",
+      "media_name": "_sdp_id_e7cf3121a4e1da52df5d.png",
+      "sha256": "e7cf3121a4e1da52df5d78cca8ef75a0f6d95d23fef8b3bc9faf90b6d8886c4a",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_e7cf3121a4e1da52df5d.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/bf6508b65e98a7210d9861515833afa0d9434436/687474703a2f2f692e696d6775722e636f6d2f664e636c3635672e706e67",
+      "decoded_url": "http://i.imgur.com/fNcl65g.png",
+      "local": "../system-design-primer/images/fNcl65g.png",
+      "media_name": "_sdp_id_a7e3445cb70756d849a8.png",
+      "sha256": "a7e3445cb70756d849a845c044aea3bff030b748082386331018427cb87a31e8",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_a7e3445cb70756d849a8.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/c01ec137453216bbc188e3a8f16da39ec9131234/687474703a2f2f692e696d6775722e636f6d2f353447597353782e706e67",
+      "decoded_url": "http://i.imgur.com/54GYsSx.png",
+      "local": "../system-design-primer/images/54GYsSx.png",
+      "media_name": "_sdp_id_b975ef346a0935ca296e.png",
+      "sha256": "b975ef346a0935ca296e6efdb06b77f96b0499bab50e6d394105f340789e39fa",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_b975ef346a0935ca296e.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/e45e39c36eebcc4c66e1aecd4e4145112d8e88e3/687474703a2f2f692e696d6775722e636f6d2f6a6a3341354e382e706e67",
+      "decoded_url": "http://i.imgur.com/jj3A5N8.png",
+      "local": "../system-design-primer/images/jj3A5N8.png",
+      "media_name": "_sdp_id_963c16b9d49f788d04bb.png",
+      "sha256": "963c16b9d49f788d04bbe0ed2d74de50e438a47426e37fe9393a416121970686",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_963c16b9d49f788d04bb.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/f7f74718418c9b3d552d1f061cce920d2f50e81c/687474703a2f2f692e696d6775722e636f6d2f3438744541326a2e706e67",
+      "decoded_url": "http://i.imgur.com/48tEA2j.png",
+      "local": ".agent-work/translation-release/image-cache/48tEA2j.png",
+      "media_name": "_sdp_id_f658301956e39993fc16.png",
+      "sha256": "f658301956e39993fc16ae1df8e6e245d5329f8e2575b5ab98695c89b2c5f02e",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_f658301956e39993fc16.png"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/fae27d1291ed38dd120595d692eacd2505cd3a9c/687474703a2f2f692e696d6775722e636f6d2f494f794c6a34692e6a7067",
+      "decoded_url": "http://i.imgur.com/IOyLj4i.jpg",
+      "local": "../system-design-primer/images/IOyLj4i.jpg",
+      "media_name": "_sdp_id_4376ed66c93b2261534f.jpg",
+      "sha256": "4376ed66c93b2261534f41394b0c51bab8a5287fd036160e011368df79b613a6",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_4376ed66c93b2261534f.jpg"
+    },
+    {
+      "source_url": "https://camo.githubusercontent.com/feeb549c5b6e94f65c613635f7166dc26e0c7de7/687474703a2f2f692e696d6775722e636f6d2f7942355359776d2e706e67",
+      "decoded_url": "http://i.imgur.com/yB5SYwm.png",
+      "local": "../system-design-primer/images/yB5SYwm.png",
+      "media_name": "_sdp_id_7ad1157d587eeb590e7a.png",
+      "sha256": "7ad1157d587eeb590e7a7935df3d29d5ac34b28ccc6e1f344b8b359c0abb7515",
+      "asset_path": "resources/flash_cards/id/media/_sdp_id_7ad1157d587eeb590e7a.png"
+    }
+  ]
+}

@@ -10,7 +10,11 @@ title: Merancang deck of cards
 
 Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
 
+<a id="design-a-deck-of-cards"></a>
+
 # Merancang deck of cards
+
+<a id="constraints-and-assumptions"></a>
 
 ## Batasan dan asumsi
 
@@ -20,6 +24,8 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
     * Ya
 * Dapatkah kita mengasumsikan input valid, atau kita harus memvalidasinya?
     * Asumsikan input valid
+
+<a id="solution"></a>
 
 ## Solusi
 

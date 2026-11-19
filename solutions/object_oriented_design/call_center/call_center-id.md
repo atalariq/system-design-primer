@@ -10,7 +10,11 @@ title: Merancang call center
 
 Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
 
+<a id="design-a-call-center"></a>
+
 # Merancang call center
+
+<a id="constraints-and-assumptions"></a>
 
 ## Batasan dan asumsi
 
@@ -30,6 +34,8 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
     * Tidak
 * Dapatkah kita mengasumsikan input valid, atau kita harus memvalidasinya?
     * Asumsikan input valid
+
+<a id="solution"></a>
 
 ## Solusi
 

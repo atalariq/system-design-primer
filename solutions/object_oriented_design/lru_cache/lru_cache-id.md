@@ -10,7 +10,11 @@ title: Merancang LRU cache
 
 Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Informasi sumber dan lisensi tersedia di [GitHub](https://github.com/donnemartin/system-design-primer).
 
+<a id="design-an-lru-cache"></a>
+
 # Merancang LRU cache
+
+<a id="constraints-and-assumptions"></a>
 
 ## Batasan dan asumsi
 
@@ -20,6 +24,8 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
     * Asumsikan input valid
 * Dapatkah kita mengasumsikan data ini muat di memory?
     * Ya
+
+<a id="solution"></a>
 
 ## Solusi
 

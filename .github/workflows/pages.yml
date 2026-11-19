@@ -35,6 +35,10 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Validate pinned sources, rendered Indonesian pages and downloads
+        run: python3 scripts/check-translation.py _site
+      - name: Verify diagram captions across documents, index and packages
+        run: python3 scripts/check-diagram-captions.py
       - name: Upload artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
 
