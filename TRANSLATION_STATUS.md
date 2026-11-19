@@ -50,6 +50,8 @@ python3 scripts/check-diagram-captions.py
 
 Materi asli dan terjemahannya memakai CC BY 4.0. Kode sumber mengikuti `LICENSE.txt` repository asal; berkas sumber tidak diubah. Penulis asli: Donne Martin dan kontributor System Design Primer. Terjemahan dan keterangan diagram dibuat komunitas dengan bantuan AI dan tidak menyiratkan dukungan resmi penulis asli. Keterangan diagram adalah tambahan untuk pembaca Indonesia, bukan bagian dari teks upstream.
 
-## Publikasi
+## Publikasi terverifikasi
 
-Publikasi ke GitHub Pages fork `atalariq/system-design-primer`, branch `id`, belum dilakukan saat berkas ini ditulis. Setelah deployment, bagian ini diperbarui dengan commit, run ID, URL, dan hasil pemeriksaan HTTP.
+Commit `4184554` diterbitkan oleh [workflow GitHub Pages run 44505769141](https://github.com/atalariq/system-design-primer/actions/runs/44505769141) yang berhasil pada build dan deploy. [Situs Indonesia](https://www.atalariq.dev/system-design-primer/) serta 18 halaman lain yang diperiksa mengembalikan HTTP 200 dengan atribut `lang="id"` dan tautan navigasi "Keterangan diagram": beranda, README, CONTRIBUTING, TRANSLATIONS, halaman keterangan diagram (50 anchor), delapan halaman solusi system design, dan enam halaman notebook. README publik memuat 39 caption; seluruh halaman solusi memuat caption sesuai jumlah gambarnya.
+
+Tiga unduhan Anki mengembalikan HTTP 200 dan hash-nya identik dengan artefak repo: `System Design-id.apkg` `86ebca63…`, `System Design Exercises-id.apkg` `586ca471…`, dan `OO Design-id.apkg` `aeae38ac…`. Contoh gambar dari `images/` dan `assets/diagrams/` juga mengembalikan HTTP 200. Bukti lengkap ada di `TRANSLATION-WORK/evidence/system-public-http.json`. Pemeriksaan ini tidak menguji seluruh tautan eksternal. HTTPS diaktifkan dan domain diwarisi dari pengaturan Pages akun; tidak ada perubahan DNS atau repository situs pribadi.
