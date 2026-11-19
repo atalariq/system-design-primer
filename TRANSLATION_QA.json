@@ -1,0 +1,3537 @@
+{
+  "language": "id",
+  "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+  "pages": [
+    {
+      "source": "README.md",
+      "translation": "README-id.md",
+      "source_sha256": "390a8cad315d703c10cfbdf6832c2f320882bd4c3feaf2cea78c820995903cf1",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "eadb2a553808ed7fa6ed7171210308871d7173202bf16b3839814e131b298b13",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/mint/README.md",
+      "translation": "solutions/system_design/mint/README-id.md",
+      "source_sha256": "c3a9267dd059f72e13eb0f11c1fdfa53ca6bc95d4ba3d2c72dec34f683b82768",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "4598df05779b4171cbe38639a74c3c9e1e674d056cf4fa43e800a2fb2a4908f4",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/pastebin/README.md",
+      "translation": "solutions/system_design/pastebin/README-id.md",
+      "source_sha256": "9e77c7997300cc009fb175c5a178bc4cae771046ac4591be5cc8298fc5c34372",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "cb7bc079c92f25931d55e3b0e1e372e0b783ae25aa46f430628a614ccec89877",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/query_cache/README.md",
+      "translation": "solutions/system_design/query_cache/README-id.md",
+      "source_sha256": "1424db62039cc01361e272270e7f5645b7ed733f219b050797bb042f632bc48f",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "34c6132e6da8df6728b3e33e2f66dbbe0840229363b448b7eed03adcff81e9ad",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/sales_rank/README.md",
+      "translation": "solutions/system_design/sales_rank/README-id.md",
+      "source_sha256": "cc0ba10c65f81d39c37478a5a1f9c5837cb81861c58122cc54a8a52bbbec1827",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "2bc811398e6b349e77033e4d67bfb11b68920c2720f7a2da2ec07e09626ff14b",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/scaling_aws/README.md",
+      "translation": "solutions/system_design/scaling_aws/README-id.md",
+      "source_sha256": "be202b534f45b93f7b829e192eeaee8f29e7bc6dc9574bdbd1c12d4dc07ecb4f",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "0cda8f029e7ad8111723a3ff929f3d0ea796125df52923ed4e6a323368232f9e",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/social_graph/README.md",
+      "translation": "solutions/system_design/social_graph/README-id.md",
+      "source_sha256": "f07805ca9ffcdd1570e494148330e3e5e2f8d4c66d827b9238257d0d9dcf2fc8",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "c67dc0a1655a06aa9a199b0ad4c238a85b6781d784d8c59451ff47ae3a51473c",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/twitter/README.md",
+      "translation": "solutions/system_design/twitter/README-id.md",
+      "source_sha256": "ee03a433502b3501811fc49c23d5efc49ad3fbad8adc546e2cef575b337404e1",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "d7b7beefe9c968168ed304658849c5df885b5ec638135a6835ecb8a7fe1ec4d4",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "solutions/system_design/web_crawler/README.md",
+      "translation": "solutions/system_design/web_crawler/README-id.md",
+      "source_sha256": "cdbc3c01be7027cac705ce6da3a232757de399d8d5126cfc7be457670480f96e",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "5937b65d5003d33d66206220e10fb13aa37ab9f370eb8be4775c9fda2a4b420c",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "translation": "CONTRIBUTING-id.md",
+      "source_sha256": "5791e968f4278f2d9a4ebe36e87c1d6de82e38f3810d52d1efd099612ff0cf29",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "6e2b07cc96d7998c759c0cb176bfb2a38db92f6de136868cddc26aece4d4aeac",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    },
+    {
+      "source": "TRANSLATIONS.md",
+      "translation": "TRANSLATIONS-id.md",
+      "source_sha256": "db4bd20f1dd299bd3b60744c35cb1e8e88ce89fe2bcf8db8549379797c79dadd",
+      "status": "independently-ai-reviewed",
+      "human_review": false,
+      "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "translation_sha256": "974845126f70a4dd908322e6e7372a27a18a806cbcb4134a2d9bcfdc28e638c3",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+    }
+  ],
+  "document_chunks": 89,
+  "independent_reviewers": [
+    "Codexengineering_review",
+    "Codexroot"
+  ],
+  "human_review": false,
+  "native_validation": "native-import-template-render-offline-media-pass: Anki 26.09.3, 56 Inggris + 56 Indonesia dalam satu collection, impor ulang idempoten, 112 render tanpa error templat, 45/45 gambar decode, struktur HTML dan blok kode identik kecuali caption dan img src; lihat resources/flash_cards/id/native-qa/SUMMARY.json",
+  "routing": {
+    "changes": [
+      {
+        "file": "README-id.md",
+        "source": "README.md",
+        "target": "README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "TRANSLATIONS.md",
+        "target": "TRANSLATIONS-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "CONTRIBUTING.md",
+        "target": "CONTRIBUTING-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/pastebin/README.md",
+        "target": "solutions/system_design/pastebin/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/pastebin/README.md",
+        "target": "solutions/system_design/pastebin/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/pastebin/README.md",
+        "target": "solutions/system_design/pastebin/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/pastebin/README.md",
+        "target": "solutions/system_design/pastebin/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/twitter/README.md",
+        "target": "solutions/system_design/twitter/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/web_crawler/README.md",
+        "target": "solutions/system_design/web_crawler/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/mint/README.md",
+        "target": "solutions/system_design/mint/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/social_graph/README.md",
+        "target": "solutions/system_design/social_graph/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/query_cache/README.md",
+        "target": "solutions/system_design/query_cache/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/sales_rank/README.md",
+        "target": "solutions/system_design/sales_rank/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/scaling_aws/README.md",
+        "target": "solutions/system_design/scaling_aws/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/pastebin/README.md",
+        "target": "solutions/system_design/pastebin/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/twitter/README.md",
+        "target": "solutions/system_design/twitter/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/web_crawler/README.md",
+        "target": "solutions/system_design/web_crawler/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/mint/README.md",
+        "target": "solutions/system_design/mint/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/social_graph/README.md",
+        "target": "solutions/system_design/social_graph/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/query_cache/README.md",
+        "target": "solutions/system_design/query_cache/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/sales_rank/README.md",
+        "target": "solutions/system_design/sales_rank/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/system_design/scaling_aws/README.md",
+        "target": "solutions/system_design/scaling_aws/README-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/object_oriented_design/hash_table/hash_map.ipynb",
+        "target": "solutions/object_oriented_design/hash_table/hash_map-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/object_oriented_design/lru_cache/lru_cache.ipynb",
+        "target": "solutions/object_oriented_design/lru_cache/lru_cache-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/object_oriented_design/call_center/call_center.ipynb",
+        "target": "solutions/object_oriented_design/call_center/call_center-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb",
+        "target": "solutions/object_oriented_design/deck_of_cards/deck_of_cards-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/object_oriented_design/parking_lot/parking_lot.ipynb",
+        "target": "solutions/object_oriented_design/parking_lot/parking_lot-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "solutions/object_oriented_design/online_chat/online_chat.ipynb",
+        "target": "solutions/object_oriented_design/online_chat/online_chat-id.md"
+      },
+      {
+        "file": "README-id.md",
+        "source": "https://camo.githubusercontent.com/77f72259e1eb58596b564d1ad823af1853bc60a3/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67",
+        "target": "assets/diagrams/sdp_id_5516da0a747f6b7b043c.png"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "http://i.imgur.com/E8klrBh.png",
+        "target": "../../../assets/diagrams/sdp_id_93123bfb16cd645cf105.png"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#use-good-indices",
+        "target": "../../../README-id.md#use-good-indices"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#asynchronism",
+        "target": "../../../README-id.md#asynchronism"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#use-good-indices",
+        "target": "../../../README-id.md#use-good-indices"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#use-good-indices",
+        "target": "../../../README-id.md#use-good-indices"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "http://i.imgur.com/V5q57vU.png",
+        "target": "../../../assets/diagrams/sdp_id_a17f30f093921f143d53.png"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#content-delivery-network",
+        "target": "../../../README-id.md#content-delivery-network"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#fail-over",
+        "target": "../../../README-id.md#fail-over"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#asynchronism",
+        "target": "../../../README-id.md#asynchronism"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#when-to-update-the-cache",
+        "target": "../../../README-id.md#when-to-update-the-cache"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/mint/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "http://i.imgur.com/BKsBnmG.png",
+        "target": "../../../assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#use-good-indices",
+        "target": "../../../README-id.md#use-good-indices"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "http://i.imgur.com/4edXG0T.png",
+        "target": "../../../assets/diagrams/sdp_id_a978d3792ad7088935f8.png"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#content-delivery-network",
+        "target": "../../../README-id.md#content-delivery-network"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#fail-over",
+        "target": "../../../README-id.md#fail-over"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/pastebin/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "http://i.imgur.com/KqZ3dSx.png",
+        "target": "../../../assets/diagrams/sdp_id_2c037135cc611650a12f.png"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#when-to-update-the-cache",
+        "target": "../../../README-id.md#when-to-update-the-cache"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "http://i.imgur.com/4j99mhe.png",
+        "target": "../../../assets/diagrams/sdp_id_0add63466555e5b378d5.png"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#under-development",
+        "target": "../../../README-id.md#under-development"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/query_cache/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "http://i.imgur.com/vwMa1Qu.png",
+        "target": "../../../assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#use-good-indices",
+        "target": "../../../README-id.md#use-good-indices"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "http://i.imgur.com/MzExP06.png",
+        "target": "../../../assets/diagrams/sdp_id_b8db8707b6e52e4b89ae.png"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#content-delivery-network",
+        "target": "../../../README-id.md#content-delivery-network"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#fail-over",
+        "target": "../../../README-id.md#fail-over"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/sales_rank/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "http://i.imgur.com/B8LDKD7.png",
+        "target": "../../../assets/diagrams/sdp_id_aea041245649a04d0551.png"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "http://i.imgur.com/rrfjMXB.png",
+        "target": "../../../assets/diagrams/sdp_id_fcc27a244313dedf4fab.png"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "http://i.imgur.com/raoFTXM.png",
+        "target": "../../../assets/diagrams/sdp_id_702e9006bda2f01b740f.png"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#active-active",
+        "target": "../../../README-id.md#active-active"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#active-passive",
+        "target": "../../../README-id.md#active-passive"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#content-delivery-network",
+        "target": "../../../README-id.md#content-delivery-network"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "http://i.imgur.com/OZCxJr0.png",
+        "target": "../../../assets/diagrams/sdp_id_67c846a1b3ebb758802e.png"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "http://i.imgur.com/3X8nmdL.png",
+        "target": "../../../assets/diagrams/sdp_id_1ed021d166c31a24f845.png"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "http://i.imgur.com/jj3A5N8.png",
+        "target": "../../../assets/diagrams/sdp_id_963c16b9d49f788d04bb.png"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#nosql",
+        "target": "../../../README-id.md#nosql"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#asynchronism",
+        "target": "../../../README-id.md#asynchronism"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/scaling_aws/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "http://i.imgur.com/wxXyq2J.png",
+        "target": "../../../assets/diagrams/sdp_id_b099a33d602e32b624af.png"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "http://i.imgur.com/cdCv5g7.png",
+        "target": "../../../assets/diagrams/sdp_id_3ddaad49d0e6f990a850.png"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/social_graph/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "http://i.imgur.com/48tEA2j.png",
+        "target": "../../../assets/diagrams/sdp_id_f658301956e39993fc16.png"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#under-development",
+        "target": "../../../README-id.md#under-development"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "http://i.imgur.com/jrUBAF7.png",
+        "target": "../../../assets/diagrams/sdp_id_c3a14a67452816f4eebb.png"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#content-delivery-network",
+        "target": "../../../README-id.md#content-delivery-network"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#relational-database-management-system-rdbms",
+        "target": "../../../README-id.md#relational-database-management-system-rdbms"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#fail-over",
+        "target": "../../../README-id.md#fail-over"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/twitter/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "http://i.imgur.com/xjdAAUv.png",
+        "target": "../../../assets/diagrams/sdp_id_9daa3a44c81d51bff2fb.png"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "http://i.imgur.com/bWxPtQA.png",
+        "target": "../../../assets/diagrams/sdp_id_e7cf3121a4e1da52df5d.png"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "../scaling_aws/README.md",
+        "target": "../scaling_aws/README-id.md"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#index-of-system-design-topics",
+        "target": "../../../README-id.md#index-of-system-design-topics"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#domain-name-system",
+        "target": "../../../README-id.md#domain-name-system"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#load-balancer",
+        "target": "../../../README-id.md#load-balancer"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#horizontal-scaling",
+        "target": "../../../README-id.md#horizontal-scaling"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#reverse-proxy-web-server",
+        "target": "../../../README-id.md#reverse-proxy-web-server"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-layer",
+        "target": "../../../README-id.md#application-layer"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache",
+        "target": "../../../README-id.md#cache"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#nosql",
+        "target": "../../../README-id.md#nosql"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#consistency-patterns",
+        "target": "../../../README-id.md#consistency-patterns"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#availability-patterns",
+        "target": "../../../README-id.md#availability-patterns"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#user-datagram-protocol-udp",
+        "target": "../../../README-id.md#user-datagram-protocol-udp"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#master-slave-replication",
+        "target": "../../../README-id.md#master-slave-replication"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#federation",
+        "target": "../../../README-id.md#federation"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sharding",
+        "target": "../../../README-id.md#sharding"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#denormalization",
+        "target": "../../../README-id.md#denormalization"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-tuning",
+        "target": "../../../README-id.md#sql-tuning"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#key-value-store",
+        "target": "../../../README-id.md#key-value-store"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#document-store",
+        "target": "../../../README-id.md#document-store"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#wide-column-store",
+        "target": "../../../README-id.md#wide-column-store"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#graph-database",
+        "target": "../../../README-id.md#graph-database"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#sql-or-nosql",
+        "target": "../../../README-id.md#sql-or-nosql"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#client-caching",
+        "target": "../../../README-id.md#client-caching"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cdn-caching",
+        "target": "../../../README-id.md#cdn-caching"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#web-server-caching",
+        "target": "../../../README-id.md#web-server-caching"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#database-caching",
+        "target": "../../../README-id.md#database-caching"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#application-caching",
+        "target": "../../../README-id.md#application-caching"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-database-query-level",
+        "target": "../../../README-id.md#caching-at-the-database-query-level"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#caching-at-the-object-level",
+        "target": "../../../README-id.md#caching-at-the-object-level"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#cache-aside",
+        "target": "../../../README-id.md#cache-aside"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-through",
+        "target": "../../../README-id.md#write-through"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#write-behind-write-back",
+        "target": "../../../README-id.md#write-behind-write-back"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#refresh-ahead",
+        "target": "../../../README-id.md#refresh-ahead"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#message-queues",
+        "target": "../../../README-id.md#message-queues"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#task-queues",
+        "target": "../../../README-id.md#task-queues"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#back-pressure",
+        "target": "../../../README-id.md#back-pressure"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#microservices",
+        "target": "../../../README-id.md#microservices"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#representational-state-transfer-rest",
+        "target": "../../../README-id.md#representational-state-transfer-rest"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#remote-procedure-call-rpc",
+        "target": "../../../README-id.md#remote-procedure-call-rpc"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#service-discovery",
+        "target": "../../../README-id.md#service-discovery"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#security",
+        "target": "../../../README-id.md#security"
+      },
+      {
+        "file": "solutions/system_design/web_crawler/README-id.md",
+        "source": "https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know",
+        "target": "../../../README-id.md#latency-numbers-every-programmer-should-know"
+      },
+      {
+        "file": "CONTRIBUTING-id.md",
+        "source": "TRANSLATIONS.md",
+        "target": "TRANSLATIONS-id.md"
+      },
+      {
+        "file": "CONTRIBUTING-id.md",
+        "source": "TRANSLATIONS.md",
+        "target": "TRANSLATIONS-id.md"
+      },
+      {
+        "file": "CONTRIBUTING-id.md",
+        "source": "TRANSLATIONS.md",
+        "target": "TRANSLATIONS-id.md"
+      },
+      {
+        "file": "CONTRIBUTING-id.md",
+        "source": "TRANSLATIONS.md",
+        "target": "TRANSLATIONS-id.md"
+      },
+      {
+        "file": "TRANSLATIONS-id.md",
+        "source": "CONTRIBUTING.md",
+        "target": "CONTRIBUTING-id.md"
+      },
+      {
+        "file": "TRANSLATIONS-id.md",
+        "source": "CONTRIBUTING.md",
+        "target": "CONTRIBUTING-id.md"
+      },
+      {
+        "file": "TRANSLATIONS-id.md",
+        "source": "CONTRIBUTING.md",
+        "target": "CONTRIBUTING-id.md"
+      },
+      {
+        "file": "TRANSLATIONS-id.md",
+        "source": "CONTRIBUTING.md",
+        "target": "CONTRIBUTING-id.md"
+      }
+    ],
+    "policy": "Only course-local navigation, localized downloads, and documented image endpoints remapped; external citations and source code preserved."
+  },
+  "validation": {
+    "source_and_translation_code_nodes": "all17document/notebookreader pairs identical multisets before routing",
+    "source_heading_ids": "nativeKramdownGFMoriginalIDs restored before translatedheadings",
+    "source_documents": 17,
+    "local_routing_changes": 460,
+    "native_html": "PASS lokal: 17 pasangan sumber/render, 189 node kode, 427 anchor sumber, 939 URL lokal, 6 identitas notebook, 3 unduhan Anki (scripts/check-translation.py)",
+    "diagram_captions": "PASS: 59 referensi, 50 gambar, 45 media Anki, 9 dokumen, halaman indeks sinkron (scripts/check-diagram-captions.py)"
+  },
+  "native_source_expectations": [
+    {
+      "source": "README.md",
+      "source_sha256": "390a8cad315d703c10cfbdf6832c2f320882bd4c3feaf2cea78c820995903cf1",
+      "translation": "README-id.md",
+      "html": "README-id.html",
+      "source_heading_ids": [
+        "999-availability---three-9s",
+        "9999-availability---four-9s",
+        "active-active",
+        "active-passive",
+        "additional-system-design-interview-questions",
+        "anki-flashcards",
+        "ap---availability-and-partition-tolerance",
+        "appendix",
+        "application-caching",
+        "application-layer",
+        "asynchronism",
+        "availability-in-numbers",
+        "availability-in-parallel-vs-in-sequence",
+        "availability-patterns",
+        "availability-vs-consistency",
+        "avoid-expensive-joins",
+        "back-of-the-envelope-calculations",
+        "back-pressure",
+        "cache",
+        "cache-aside",
+        "caching-at-the-database-query-level",
+        "caching-at-the-object-level",
+        "cap-theorem",
+        "cdn-caching",
+        "client-caching",
+        "coding-resource-interactive-coding-challenges",
+        "communication",
+        "company-architectures",
+        "company-engineering-blogs",
+        "consistency-patterns",
+        "contact-info",
+        "content-delivery-network",
+        "contributing",
+        "cp---consistency-and-partition-tolerance",
+        "credits",
+        "database",
+        "database-caching",
+        "denormalization",
+        "design-a-key-value-store-for-a-search-engine",
+        "design-a-system-that-scales-to-millions-of-users-on-aws",
+        "design-a-web-crawler",
+        "design-amazons-sales-ranking-by-category-feature",
+        "design-mintcom",
+        "design-pastebincom-or-bitly",
+        "design-the-data-structures-for-a-social-network",
+        "design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+        "disadvantages-application-layer",
+        "disadvantages-asynchronism",
+        "disadvantages-cache",
+        "disadvantages-cache-aside",
+        "disadvantages-cdn",
+        "disadvantages-denormalization",
+        "disadvantages-dns",
+        "disadvantages-failover",
+        "disadvantages-federation",
+        "disadvantages-horizontal-scaling",
+        "disadvantages-load-balancer",
+        "disadvantages-master-master-replication",
+        "disadvantages-master-slave-replication",
+        "disadvantages-refresh-ahead",
+        "disadvantages-replication",
+        "disadvantages-rest",
+        "disadvantages-reverse-proxy",
+        "disadvantages-rpc",
+        "disadvantages-sharding",
+        "disadvantages-write-behind",
+        "disadvantages-write-through",
+        "document-store",
+        "domain-name-system",
+        "eventual-consistency",
+        "fail-over",
+        "federation",
+        "graph-database",
+        "horizontal-scaling",
+        "how-to-approach-a-system-design-interview-question",
+        "hypertext-transfer-protocol-http",
+        "in-parallel",
+        "in-sequence",
+        "index-of-system-design-topics",
+        "key-value-store",
+        "latency-numbers-every-programmer-should-know",
+        "latency-numbers-visualized",
+        "latency-vs-throughput",
+        "layer-4-load-balancing",
+        "layer-7-load-balancing",
+        "learn-from-the-open-source-community",
+        "learn-how-to-design-large-scale-systems",
+        "license",
+        "load-balancer",
+        "load-balancer-vs-reverse-proxy",
+        "master-master-replication",
+        "master-slave-and-master-master",
+        "master-slave-replication",
+        "message-queues",
+        "microservices",
+        "motivation",
+        "next-steps",
+        "nosql",
+        "object-oriented-design-interview-questions-with-solutions",
+        "partition-tables",
+        "performance-vs-scalability",
+        "powers-of-two-table",
+        "prep-for-the-system-design-interview",
+        "pull-cdns",
+        "push-cdns",
+        "real-world-architectures",
+        "refresh-ahead",
+        "relational-database-management-system-rdbms",
+        "remote-procedure-call-rpc",
+        "replication",
+        "representational-state-transfer-rest",
+        "reverse-proxy-web-server",
+        "rpc-and-rest-calls-comparison",
+        "security",
+        "service-discovery",
+        "sharding",
+        "sources-and-further-reading",
+        "sources-and-further-reading-1",
+        "sources-and-further-reading-10",
+        "sources-and-further-reading-11",
+        "sources-and-further-reading-12",
+        "sources-and-further-reading-13",
+        "sources-and-further-reading-14",
+        "sources-and-further-reading-15",
+        "sources-and-further-reading-2",
+        "sources-and-further-reading-3",
+        "sources-and-further-reading-4",
+        "sources-and-further-reading-5",
+        "sources-and-further-reading-6",
+        "sources-and-further-reading-7",
+        "sources-and-further-reading-8",
+        "sources-and-further-reading-9",
+        "sources-and-further-reading-denormalization",
+        "sources-and-further-reading-document-store",
+        "sources-and-further-reading-federation",
+        "sources-and-further-reading-graph",
+        "sources-and-further-reading-http",
+        "sources-and-further-reading-key-value-store",
+        "sources-and-further-reading-nosql",
+        "sources-and-further-reading-replication",
+        "sources-and-further-reading-rest-and-rpc",
+        "sources-and-further-reading-sharding",
+        "sources-and-further-reading-sql-or-nosql",
+        "sources-and-further-reading-sql-tuning",
+        "sources-and-further-reading-tcp-and-udp",
+        "sources-and-further-reading-wide-column-store",
+        "sql-or-nosql",
+        "sql-tuning",
+        "step-1-outline-use-cases-constraints-and-assumptions",
+        "step-1-review-the-scalability-video-lecture",
+        "step-2-create-a-high-level-design",
+        "step-2-review-the-scalability-article",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "strong-consistency",
+        "study-guide",
+        "system-design-interview-questions-with-solutions",
+        "system-design-topics-start-here",
+        "task-queues",
+        "the-system-design-primer",
+        "tighten-up-the-schema",
+        "transmission-control-protocol-tcp",
+        "tune-the-query-cache",
+        "under-development",
+        "use-good-indices",
+        "user-datagram-protocol-udp",
+        "weak-consistency",
+        "web-server-caching",
+        "when-to-update-the-cache",
+        "wide-column-store",
+        "write-behind-write-back",
+        "write-through"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h2",
+        "h2",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h2",
+        "h3",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h4",
+        "h6",
+        "h6",
+        "h2",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h4",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h5",
+        "h5",
+        "h4",
+        "h5",
+        "h5",
+        "h4",
+        "h5",
+        "h5",
+        "h4",
+        "h5",
+        "h6",
+        "h4",
+        "h5",
+        "h5",
+        "h5",
+        "h5",
+        "h5",
+        "h5",
+        "h3",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h4",
+        "h3",
+        "h5",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h4",
+        "h5",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h2",
+        "h3",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h4",
+        "h2",
+        "h2",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 35,
+      "source_code_sha256": "ae0e998b94ad8c9dd6698ea906fe251f3b9b9b3fad6fb79ebc3f20fd5282fe3b"
+    },
+    {
+      "source": "solutions/system_design/mint/README.md",
+      "source_sha256": "c3a9267dd059f72e13eb0f11c1fdfa53ca6bc95d4ba3d2c72dec34f683b82768",
+      "translation": "solutions/system_design/mint/README-id.md",
+      "html": "solutions/system_design/mint/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "category-service",
+        "communications",
+        "constraints-and-assumptions",
+        "design-mintcom",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "out-of-scope",
+        "security",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-service-extracts-transactions-from-the-account",
+        "use-case-service-recommends-a-budget",
+        "use-case-user-connects-to-a-financial-account",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h4",
+        "h3",
+        "h2",
+        "h2",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 34,
+      "source_code_sha256": "adcab31277396247da63575912b0ed8dfda7e15079da24829ea5b78a04d6b9f5"
+    },
+    {
+      "source": "solutions/system_design/pastebin/README.md",
+      "source_sha256": "9e77c7997300cc009fb175c5a178bc4cae771046ac4591be5cc8298fc5c34372",
+      "translation": "solutions/system_design/pastebin/README-id.md",
+      "html": "solutions/system_design/pastebin/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-pastebincom-or-bitly",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "out-of-scope",
+        "security",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-service-deletes-expired-pastes",
+        "use-case-service-tracks-analytics-of-pages",
+        "use-case-user-enters-a-block-of-text-and-gets-a-randomly-generated-link",
+        "use-case-user-enters-a-pastes-url-and-views-the-contents",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h2",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 19,
+      "source_code_sha256": "9f13502bcd234d91cd9b6538da2ecc22181e1ccdb94382f43d2e1bfeb8c55500"
+    },
+    {
+      "source": "solutions/system_design/query_cache/README.md",
+      "source_sha256": "1424db62039cc01361e272270e7f5645b7ed733f219b050797bb042f632bc48f",
+      "translation": "solutions/system_design/query_cache/README-id.md",
+      "html": "solutions/system_design/query_cache/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "cache-implementation",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-a-key-value-cache-to-save-the-results-of-the-most-recent-web-server-queries",
+        "expanding-the-memory-cache-to-many-machines",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "security",
+        "sql-scaling-patterns",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-user-sends-a-request-resulting-in-a-cache-hit",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "when-to-update-the-cache"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h3",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 8,
+      "source_code_sha256": "65cee5817483a252bfcd358fe03b13d75aa52ce336be4c0e42872eec24e47096"
+    },
+    {
+      "source": "solutions/system_design/sales_rank/README.md",
+      "source_sha256": "cc0ba10c65f81d39c37478a5a1f9c5837cb81861c58122cc54a8a52bbbec1827",
+      "translation": "solutions/system_design/sales_rank/README-id.md",
+      "html": "solutions/system_design/sales_rank/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-amazons-sales-rank-by-category-feature",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "out-of-scope",
+        "security",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-service-calculates-the-past-weeks-most-popular-products-by-category",
+        "use-case-user-views-the-past-weeks-most-popular-products-by-category",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-case"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h2",
+        "h2",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 22,
+      "source_code_sha256": "105456f430c4b18eede4e3fc48409be9adf9d820bda247ea49f87b1e9550abc1"
+    },
+    {
+      "source": "solutions/system_design/scaling_aws/README.md",
+      "source_sha256": "be202b534f45b93f7b829e192eeaee8f29e7bc6dc9574bdbd1c12d4dc07ecb4f",
+      "translation": "solutions/system_design/scaling_aws/README-id.md",
+      "html": "solutions/system_design/scaling_aws/README-id.html",
+      "source_heading_ids": [
+        "add-autoscaling",
+        "add-mysql-read-replicas",
+        "additional-talking-points",
+        "assign-a-public-static-ip",
+        "assumptions",
+        "assumptions-1",
+        "assumptions-2",
+        "assumptions-3",
+        "assumptions-4",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-a-system-that-scales-to-millions-of-users-on-aws",
+        "goals",
+        "goals-1",
+        "goals-2",
+        "goals-3",
+        "goals-4",
+        "goals-5",
+        "latency-numbers",
+        "move-the-mysql-database-to-a-separate-box",
+        "nosql",
+        "ongoing",
+        "secure-the-system",
+        "secure-the-web-server",
+        "security",
+        "sql-scaling-patterns",
+        "start-with-a-single-box",
+        "start-with-sql-consider-nosql",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "store-static-content-separately",
+        "use-a-dns",
+        "use-case-user-makes-a-read-or-write-request",
+        "use-cases",
+        "users",
+        "users-1",
+        "users-2",
+        "users-3",
+        "users-4",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h4",
+        "h4",
+        "h4",
+        "h4",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h4",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 0,
+      "source_code_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "solutions/system_design/social_graph/README.md",
+      "source_sha256": "f07805ca9ffcdd1570e494148330e3e5e2f8d4c66d827b9238257d0d9dcf2fc8",
+      "translation": "solutions/system_design/social_graph/README-id.md",
+      "html": "solutions/system_design/social_graph/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-the-data-structures-for-a-social-network",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "security",
+        "sql-scaling-patterns",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-user-searches-for-someone-and-sees-the-shortest-path-to-the-searched-person",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h2",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 13,
+      "source_code_sha256": "a2b1789f3b7c29dffc2317a8b8ba800edff418c06b4d24903a738aff42cab402"
+    },
+    {
+      "source": "solutions/system_design/twitter/README.md",
+      "source_sha256": "ee03a433502b3501811fc49c23d5efc49ad3fbad8adc546e2cef575b337404e1",
+      "translation": "solutions/system_design/twitter/README-id.md",
+      "html": "solutions/system_design/twitter/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-the-twitter-timeline-and-search",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "out-of-scope",
+        "security",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-user-posts-a-tweet",
+        "use-case-user-searches-keywords",
+        "use-case-user-views-the-home-timeline",
+        "use-case-user-views-the-user-timeline",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h2",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 10,
+      "source_code_sha256": "345dcf4e13de9b22eca94c8b119a32cdc3702765d2a9497d136564c36c194bfd"
+    },
+    {
+      "source": "solutions/system_design/web_crawler/README.md",
+      "source_sha256": "cdbc3c01be7027cac705ce6da3a232757de399d8d5126cfc7be457670480f96e",
+      "translation": "solutions/system_design/web_crawler/README-id.md",
+      "html": "solutions/system_design/web_crawler/README-id.html",
+      "source_heading_ids": [
+        "additional-talking-points",
+        "asynchronism-and-microservices",
+        "caching",
+        "calculate-usage",
+        "communications",
+        "constraints-and-assumptions",
+        "design-a-web-crawler",
+        "determining-when-to-update-the-crawl-results",
+        "handling-duplicates",
+        "latency-numbers",
+        "nosql",
+        "ongoing",
+        "out-of-scope",
+        "security",
+        "sql-scaling-patterns",
+        "state-assumptions",
+        "step-1-outline-use-cases-and-constraints",
+        "step-2-create-a-high-level-design",
+        "step-3-design-core-components",
+        "step-4-scale-the-design",
+        "use-case-service-crawls-a-list-of-urls",
+        "use-case-user-inputs-a-search-term-and-sees-a-list-of-relevant-pages-with-titles-and-snippets",
+        "use-cases",
+        "well-scope-the-problem-to-handle-only-the-following-use-cases"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h4",
+        "h3",
+        "h4",
+        "h4",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h2",
+        "h3",
+        "h4",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 22,
+      "source_code_sha256": "9ad6aa458541aa59afcc2abd759a3af334b29c4b6cab5e89a8489489b760a500"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "source_sha256": "5791e968f4278f2d9a4ebe36e87c1d6de82e38f3810d52d1efd099612ff0cf29",
+      "translation": "CONTRIBUTING-id.md",
+      "html": "CONTRIBUTING-id.html",
+      "source_heading_ids": [
+        "adding-translations-to-new-languages",
+        "bug-reports",
+        "changes-to-translations",
+        "contributing",
+        "github-pull-requests-docs",
+        "pull-requests",
+        "translation-template-credits",
+        "translations"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3"
+      ],
+      "source_code_nodes": 12,
+      "source_code_sha256": "ca4d4662ea5be739d099cc905fec70cdc65d0cd46837cf1ceb1955df947fddb3"
+    },
+    {
+      "source": "TRANSLATIONS.md",
+      "source_sha256": "db4bd20f1dd299bd3b60744c35cb1e8e88ce89fe2bcf8db8549379797c79dadd",
+      "translation": "TRANSLATIONS-id.md",
+      "html": "TRANSLATIONS-id.html",
+      "source_heading_ids": [
+        "-arabic",
+        "-bengali",
+        "-brazilian-portuguese",
+        "-french",
+        "-german",
+        "-greek",
+        "-hebrew",
+        "-italian",
+        "-japanese",
+        "-korean",
+        "-persian",
+        "-russian",
+        "-simplified-chinese",
+        "-spanish",
+        "-thai",
+        "-traditional-chinese",
+        "-turkish",
+        "-ukrainian",
+        "-vietnamese",
+        "contributing",
+        "in-progress",
+        "live",
+        "not-started",
+        "stalled",
+        "translation-statuses",
+        "translations"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h2",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h3",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "aa3111ea5b76f6e2bbc51c78d688efd53ffe09a483957d15b60704d86499a8e1"
+    },
+    {
+      "source": "solutions/object_oriented_design/call_center/call_center.ipynb",
+      "source_sha256": "63868054cca6d3327b77c743720f29ad45f927b5d1c870d98336dee7dd59a437",
+      "translation": "solutions/object_oriented_design/call_center/call_center-id.md",
+      "html": "solutions/object_oriented_design/call_center/call_center-id.html",
+      "source_heading_ids": [
+        "constraints-and-assumptions",
+        "design-a-call-center",
+        "solution"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "da7c46f9c99c314e72b9586be64e059977d4dc26c33d37b57ee50d3d45bbcc56"
+    },
+    {
+      "source": "solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb",
+      "source_sha256": "7811560f5be0fee28e6dc65cd74934b65e8ebc72968e4f01ffbccabdf43718db",
+      "translation": "solutions/object_oriented_design/deck_of_cards/deck_of_cards-id.md",
+      "html": "solutions/object_oriented_design/deck_of_cards/deck_of_cards-id.html",
+      "source_heading_ids": [
+        "constraints-and-assumptions",
+        "design-a-deck-of-cards",
+        "solution"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "e42fd91517e2cf252f048116aec5679192384038950f4f281a26d09e3c4eebc0"
+    },
+    {
+      "source": "solutions/object_oriented_design/hash_table/hash_map.ipynb",
+      "source_sha256": "f0940496c720b3489c307aac6a8d0f044e73b94915e35acee287183b3c8be8d7",
+      "translation": "solutions/object_oriented_design/hash_table/hash_map-id.md",
+      "html": "solutions/object_oriented_design/hash_table/hash_map-id.html",
+      "source_heading_ids": [
+        "constraints-and-assumptions",
+        "design-a-hash-map",
+        "solution"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "4a05e260447ba0b0e77309db17487feafbfdd5b8c50ad9e711ec0116b35fb9e8"
+    },
+    {
+      "source": "solutions/object_oriented_design/lru_cache/lru_cache.ipynb",
+      "source_sha256": "2b0b2f76ebdc7cfcb5e48e522db6627daacb556ffe39566978cb6caa3f08a5a8",
+      "translation": "solutions/object_oriented_design/lru_cache/lru_cache-id.md",
+      "html": "solutions/object_oriented_design/lru_cache/lru_cache-id.html",
+      "source_heading_ids": [
+        "constraints-and-assumptions",
+        "design-an-lru-cache",
+        "solution"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "cee915298745c3830229acd378fdd3322bb2128bc43f814dd89afa019f86ebb0"
+    },
+    {
+      "source": "solutions/object_oriented_design/online_chat/online_chat.ipynb",
+      "source_sha256": "498497ff64e00bb22117e4e468ef13df13da5fb8bd215447bb73a0f0bffd894f",
+      "translation": "solutions/object_oriented_design/online_chat/online_chat-id.md",
+      "html": "solutions/object_oriented_design/online_chat/online_chat-id.html",
+      "source_heading_ids": [
+        "constraints-and-assumptions",
+        "design-an-online-chat",
+        "solution"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "8e4cb42081b309d0091184c13336f62aea65e2ee5a58020a90e4ff29a0ca59c8"
+    },
+    {
+      "source": "solutions/object_oriented_design/parking_lot/parking_lot.ipynb",
+      "source_sha256": "f8a38f493fa001b2d36d212f6e6913e6c9fff401d75a8e44549604cde4ca8bd9",
+      "translation": "solutions/object_oriented_design/parking_lot/parking_lot-id.md",
+      "html": "solutions/object_oriented_design/parking_lot/parking_lot-id.html",
+      "source_heading_ids": [
+        "constraints-and-assumptions",
+        "design-a-parking-lot",
+        "solution"
+      ],
+      "source_heading_levels": [
+        "h1",
+        "h2",
+        "h2"
+      ],
+      "source_code_nodes": 2,
+      "source_code_sha256": "82f389cc2e79a87b40b334c445da53f3886f7b676e5770318257669e7f8a79a8"
+    }
+  ],
+  "diagram_captions": {
+    "data": "resources/flash_cards/id/diagram-captions.json",
+    "data_sha256": "e522ab7075ac51ae3387af9aa52f55205d1c50dd424102fe36676fbe351ff9d6",
+    "page": "id/diagram-labels.md",
+    "page_sha256": "831b3c1d36cdfe4848c2690804871425ee5b1dcb172ef4a79f25af2733ab1acd",
+    "references": 59,
+    "urls": 57,
+    "images": 50,
+    "anki_media": 45,
+    "documents_with_captions": 9,
+    "policy": "Gambar sumber tidak diubah. Keterangan Indonesia menyertai gambar di dokumen, halaman indeks, dan kartu Anki. Label teknis dipertahankan dalam bahasa Inggris; teks penjelas diterjemahkan.",
+    "review": {
+      "evidence": "/home/atalariq/TRANSLATION-WORK/evidence/system-diagram-captions-review.json",
+      "reviewers": [
+        "independent subagent (general), model deepseek-v4.1-flash",
+        "independent subagent (general), model deepseek-v4.1-flash",
+        "independent subagent (general), model deepseek-v4.1-flash"
+      ],
+      "reviewed_images": 50,
+      "findings": {
+        "total": 51,
+        "blocker": 5,
+        "minor": 27,
+        "nit": 19
+      },
+      "human_review": false,
+      "resolution": "Seluruh temuan blocker dan minor diterapkan; dokumen, halaman indeks, dan paket Anki dibangun ulang lalu diperiksa ulang."
+    },
+    "native_qa": "resources/flash_cards/id/native-qa/SUMMARY.json"
+  },
+  "attribution": {
+    "source_repository": "https://github.com/donnemartin/system-design-primer",
+    "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+    "original_author": "Donne Martin dan kontributor",
+    "documents_license": "CC BY 4.0",
+    "code_license": "Mengikuti LICENSE.txt repository asal; berkas sumber Inggris tidak diubah",
+    "translation": "Terjemahan komunitas dengan bantuan AI; bukan review manusia",
+    "endorsement": "Tidak menyiratkan dukungan resmi penulis asli",
+    "captions": "Keterangan diagram adalah tambahan untuk pembaca Indonesia, bukan bagian dari teks upstream"
+  },
+  "native_validation_engine": "Anki 26.09.3 native backend (Python 3.14)"
+}

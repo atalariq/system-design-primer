@@ -1,0 +1,5 @@
+{
+  "version": "2026-11-18.1",
+  "modified_epoch": 1795020825,
+  "maintenance": "Increase modified_epoch for each corrected release so native Anki import updates existing localized notes. Locale-specific IDs and GUIDs remain stable."
+}
