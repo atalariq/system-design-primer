@@ -9,8 +9,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "eadb2a553808ed7fa6ed7171210308871d7173202bf16b3839814e131b298b13",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "bbbac409a9ce106c14f031cc8e9f4486ede0d22e2f9b58289242f406cdced3eb",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/mint/README.md",
@@ -19,8 +25,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "4598df05779b4171cbe38639a74c3c9e1e674d056cf4fa43e800a2fb2a4908f4",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "bed520a7a2904c26ed4bc658e3557906e939f8f53f236042598c5dd15ff33a37",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/pastebin/README.md",
@@ -29,8 +41,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "cb7bc079c92f25931d55e3b0e1e372e0b783ae25aa46f430628a614ccec89877",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "7029ad0c0d449237786383e61cb95b037d437b3dc892a85bcf3202710ee8a18c",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/query_cache/README.md",
@@ -39,8 +57,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "34c6132e6da8df6728b3e33e2f66dbbe0840229363b448b7eed03adcff81e9ad",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "d234aa8d66ecddb6836629f611618c9866e82bce69757bee38ee8d0c15143153",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/sales_rank/README.md",
@@ -49,8 +73,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "2bc811398e6b349e77033e4d67bfb11b68920c2720f7a2da2ec07e09626ff14b",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "08c39396aae9d155da2ef1c0130750cd1483fce36241341998be94022d3bbf63",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/scaling_aws/README.md",
@@ -59,8 +89,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "0cda8f029e7ad8111723a3ff929f3d0ea796125df52923ed4e6a323368232f9e",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "7547b44c59debe9dae163e9933aeff7d8d9cca910f96106f1bd8549dd279a03a",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/social_graph/README.md",
@@ -69,8 +105,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "c67dc0a1655a06aa9a199b0ad4c238a85b6781d784d8c59451ff47ae3a51473c",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "37aac95d446907d507ac4770c822eabdfc7d034074505fd82156f7ea06308579",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/twitter/README.md",
@@ -79,8 +121,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "d7b7beefe9c968168ed304658849c5df885b5ec638135a6835ecb8a7fe1ec4d4",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "113f417499668dca3c8ee740741f644deda936e3b4566dbf51512849f349fa09",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "solutions/system_design/web_crawler/README.md",
@@ -89,8 +137,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "5937b65d5003d33d66206220e10fb13aa37ab9f370eb8be4775c9fda2a4b420c",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "4c568fed364afc29f373af9f682d7244a32a0cc5f0dfdedecfd82abae27757cc",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "CONTRIBUTING.md",
@@ -99,8 +153,14 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "6e2b07cc96d7998c759c0cb176bfb2a38db92f6de136868cddc26aece4d4aeac",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "fc020944f7b8687a0999c54e668944fcf106ade4ed2e1abab7bda5916776d1c3",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     },
     {
       "source": "TRANSLATIONS.md",
@@ -109,17 +169,24 @@
       "status": "independently-ai-reviewed",
       "human_review": false,
       "source_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-      "translation_sha256": "974845126f70a4dd908322e6e7372a27a18a806cbcb4134a2d9bcfdc28e638c3",
-      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md"
+      "translation_sha256": "e5f3b71baa93d305963f3de1588fa670596b9ff37adedf92a6f9e1bb47fe3462",
+      "caption_addendum": "Keterangan diagram Indonesia ditambahkan setelah review; lihat id/diagram-labels.md",
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+        "human_review": false
+      }
     }
   ],
   "document_chunks": 89,
   "independent_reviewers": [
     "Codexengineering_review",
-    "Codexroot"
+    "Codexroot",
+    "Claude agent (2026-12-27 revision)"
   ],
   "human_review": false,
-  "native_validation": "native-import-template-render-offline-media-pass: Anki 26.09.3, 56 Inggris + 56 Indonesia dalam satu collection, impor ulang idempoten, 112 render tanpa error templat, 45/45 gambar decode, struktur HTML dan blok kode identik kecuali caption dan img src; lihat resources/flash_cards/id/native-qa/SUMMARY.json",
+  "native_validation": "native-import-template-render-offline-media-pass: Anki 26.09.4, 56 Inggris + 56 Indonesia dalam satu collection, impor ulang idempoten, 224 render tanpa error templat, 45/45 gambar decode, struktur HTML dan blok kode identik kecuali caption dan img src; lihat resources/flash_cards/id/native-qa/SUMMARY.json",
   "routing": {
     "changes": [
       {

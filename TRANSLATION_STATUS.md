@@ -1,12 +1,24 @@
 # Status terjemahan Indonesia
 
-Diperiksa pada 2026-11-19. Acuan sumber: `ae9bbd7b02d90b9866215de185217d33f39ab733` (System Design Primer, Donne Martin dan kontributor). Berkas sumber Inggris dan berkas latihan asli tetap byte-identik; `TRANSLATION_QA.json` menyimpan hash tiap sumber.
+Diperiksa pada 2026-12-27. Acuan sumber: `ae9bbd7b02d90b9866215de185217d33f39ab733` (System Design Primer, Donne Martin dan kontributor). Berkas sumber Inggris dan berkas latihan asli tetap byte-identik; `TRANSLATION_QA.json` menyimpan hash tiap sumber.
 
 ## Cakupan
 
 Sebelas dokumen Markdown memiliki padanan lengkap: `README-id.md`, `CONTRIBUTING-id.md`, `TRANSLATIONS-id.md`, serta delapan `README-id.md` di `solutions/system_design/`. Sebanyak 89 potongan sumber diterjemahkan, digabung kembali, dan ditinjau oleh dua reviewer AI terpisah. Enam notebook object-oriented design menerjemahkan 24 sel prosa; sel kode, output, dan metadata notebook asli tidak berubah.
 
 Terjemahan memakai ragam Indonesia semi-formal dengan sapaan "Anda" dan mempertahankan istilah teknis Inggris. Kode, komentar kode, literal, anchor sumber, atribusi, dan lisensi dipertahankan. Tautan pemilih bahasa Inggris pada README Indonesia diarahkan ke README sumber resmi pada commit yang dipatok.
+
+## Revisi bahasa 2026-12-27
+
+Sumber masih sama dengan upstream. Delapan halaman solusi ditulis ulang dengan Claude Code; README, notebook, dan kartu Anki dirapikan. Istilah diseragamkan: pembacaan/penulisan, asinkron/sinkron, entri, tabel, objek, dan "kita" untuk peserta wawancara. Agen Claude terpisah membaca semua pasangan teks dan mencatat 245 temuan, tidak ada yang berat; koreksinya sudah diterapkan. Ini review AI, bukan manusia.
+
+Kekeliruan sumber yang dibiarkan mengikuti aslinya:
+
+- Kartu Mint menulis 2.000 request baca per detik; README Mint menulis 200.
+- Satu kartu Twitter menulis "15 billion tweets delivered on fanout per month"; README menulis 15 miliar tweet per bulan dan 150 miliar pengiriman lewat fan-out.
+- `INT` disebut memuat bilangan sampai 2^32; itu hanya berlaku untuk `UNSIGNED INT`.
+- GraphQL disebut sebagai solusi khusus graph; GraphQL adalah bahasa query untuk API.
+- Langkah RPC menyebut server stub membongkar "results"; yang dibongkar adalah argumennya.
 
 ## Keterangan diagram
 
@@ -21,19 +33,19 @@ Tiga subagent AI independen memeriksa seluruh 50 gambar terhadap keterangan, lab
 
 ## Kartu Anki
 
-Tiga deck Indonesia dibangun ulang dari paket asli. GUID, ID deck/model/note, templat, CSS, kode, dan media asli dipertahankan; prosa yang terlihat diterjemahkan dan keterangan diagram ditambahkan sebagai elemen terdokumentasi. QA native memakai Anki 26.09.3 dengan collection bersih: 56 catatan Inggris dan 56 catatan Indonesia hidup berdampingan, impor ulang tidak mengubah apa pun, 112 render pertanyaan/jawaban tanpa error templat, dan 45 dari 45 gambar media decode di browser. Struktur HTML dan blok kode identik dengan sumber kecuali caption dan `img src` yang dilokalkan.
+Tiga deck Indonesia dibangun ulang dari paket asli. GUID, ID deck/model/note, templat, CSS, kode, dan media asli dipertahankan; prosa yang terlihat diterjemahkan dan keterangan diagram ditambahkan sebagai elemen terdokumentasi. QA native memakai Anki 26.09.4 dengan collection bersih: 56 catatan Inggris dan 56 catatan Indonesia hidup berdampingan, impor ulang tidak mengubah apa pun, 224 render pertanyaan/jawaban (112 kartu) tanpa error templat, dan 45 dari 45 gambar media decode di browser. Struktur HTML dan blok kode identik dengan sumber kecuali caption dan `img src` yang dilokalkan.
 
 SHA-256 paket:
 
-- `System Design-id.apkg` — `86ebca6386cd3b19631d41855805bb9c0af0cb5cf159f26da694cb62abd5b9d2`
-- `System Design Exercises-id.apkg` — `586ca471c7f804aed3eca357e0237c51bafb6a479b74ae031410bb977254b4d1`
-- `OO Design-id.apkg` — `aeae38ac4cc53f03950056bc26c688e987ee0a351b77ca743e5cb19a247abd6b`
+- `System Design-id.apkg` — `6d53c815e1e137919b4194083cc74ea30b0d512479ca7befe98ecbc23920a7c6`
+- `System Design Exercises-id.apkg` — `b726b5056215ec7243b3c2cbf74d04874d97413273345c81abb9b7de8b00c70a`
+- `OO Design-id.apkg` — `4c58a73a56c8d08aec30f40b400394c35a0fcf771c5c33c612e0ef6481fd61b9`
 
 Tautan unduhan Indonesia tersedia di bagian Anki pada README Indonesia, di samping tautan paket upstream. Ringkasan QA native ada di `resources/flash_cards/id/native-qa/SUMMARY.json`.
 
 ## Validasi
 
-- Build Jekyll memakai Ruby dan plugin dari Nix; hasil build lokal lulus `python3 scripts/check-translation.py`: 17 pasangan sumber/render, 189 node kode, 427 anchor sumber, 939 URL lokal, 6 identitas notebook, dan 3 unduhan Anki.
+- Build Jekyll memakai Ruby dan plugin dari Nix; hasil build lokal lulus `python3 scripts/check-translation.py`: 17 pasangan sumber/render, 189 node kode, 427 anchor sumber, 940 URL lokal, 6 identitas notebook, dan 3 unduhan Anki.
 - `python3 scripts/check-diagram-captions.py` memeriksa konsistensi JSON, 59 caption di 9 dokumen, halaman indeks, dan 45 caption di dalam paket Anki.
 - Pemeriksaan browser: navigasi "Keterangan diagram" muncul di halaman Indonesia, caption terbaca di bawah gambar, halaman indeks memuat 50 entri dan 14 tabel terjemahan, dan tautan unduhan mengembalikan berkas dengan hash yang sama.
 - Yang tidak diklaim: tidak ada review manusia, tidak semua tautan eksternal diuji, dan gambar tetap berbahasa Inggris karena gambar tidak disunting.

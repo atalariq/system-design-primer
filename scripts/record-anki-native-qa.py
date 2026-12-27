@@ -34,7 +34,7 @@ data['native_import_validation'] = {
     'engine': summary['native_engine'],
     'reviewer': summary['reviewer'],
     'human_review': False,
-    'evidence': str(summary_path),
+    'evidence': str(summary_path.relative_to(ROOT)),
     'checks': {
         'original_notes': summary['original_notes'],
         'localized_notes': summary['localized_notes'],

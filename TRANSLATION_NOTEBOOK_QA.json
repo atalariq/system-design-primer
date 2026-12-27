@@ -13,6 +13,13 @@
       "date": "2026-11-18",
       "result": "all24 prose pairs passed; code/output equality verified",
       "human_review": false
+    },
+    "revision": {
+      "date": "2026-12-27",
+      "engine": "Claude Code (Opus 5.6)",
+      "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+      "human_review": false,
+      "result": "prose cells revised; code and outputs identical"
     }
   },
   {
@@ -29,6 +36,13 @@
       "date": "2026-11-18",
       "result": "all24 prose pairs passed; code/output equality verified",
       "human_review": false
+    },
+    "revision": {
+      "date": "2026-12-27",
+      "engine": "Claude Code (Opus 5.6)",
+      "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+      "human_review": false,
+      "result": "prose cells revised; code and outputs identical"
     }
   },
   {
@@ -45,6 +59,13 @@
       "date": "2026-11-18",
       "result": "all24 prose pairs passed; code/output equality verified",
       "human_review": false
+    },
+    "revision": {
+      "date": "2026-12-27",
+      "engine": "Claude Code (Opus 5.6)",
+      "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+      "human_review": false,
+      "result": "prose cells revised; code and outputs identical"
     }
   },
   {
@@ -61,6 +82,13 @@
       "date": "2026-11-18",
       "result": "all24 prose pairs passed; code/output equality verified",
       "human_review": false
+    },
+    "revision": {
+      "date": "2026-12-27",
+      "engine": "Claude Code (Opus 5.6)",
+      "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+      "human_review": false,
+      "result": "prose cells revised; code and outputs identical"
     }
   },
   {
@@ -77,6 +105,13 @@
       "date": "2026-11-18",
       "result": "all24 prose pairs passed; code/output equality verified",
       "human_review": false
+    },
+    "revision": {
+      "date": "2026-12-27",
+      "engine": "Claude Code (Opus 5.6)",
+      "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+      "human_review": false,
+      "result": "prose cells revised; code and outputs identical"
     }
   },
   {
@@ -93,6 +128,13 @@
       "date": "2026-11-18",
       "result": "all24 prose pairs passed; code/output equality verified",
       "human_review": false
+    },
+    "revision": {
+      "date": "2026-12-27",
+      "engine": "Claude Code (Opus 5.6)",
+      "independent_review": "separate Claude agent read every source/translation pair; findings applied",
+      "human_review": false,
+      "result": "prose cells revised; code and outputs identical"
     }
   }
 ]
