@@ -1,7 +1,7 @@
 {
-  "reviewer": "OpenCode coordinator session (AI); not human review",
+  "reviewer": "Claude Code (Opus 5.6) session (AI); not human review",
   "human_review": false,
-  "native_engine": "Anki 26.09.3 native backend (Python 3.14), fresh disposable collection",
+  "native_engine": "Anki 26.09.4 native backend (Python 3.14), fresh disposable collection",
   "status": "native-import-template-render-offline-media-pass",
   "original_notes": 56,
   "localized_notes": 56,
@@ -21,19 +21,19 @@
   "packages": [
     {
       "path": "resources/flash_cards/id/OO Design-id.apkg",
-      "sha256": "aeae38ac4cc53f03950056bc26c688e987ee0a351b77ca743e5cb19a247abd6b",
+      "sha256": "4c58a73a56c8d08aec30f40b400394c35a0fcf771c5c33c612e0ef6481fd61b9",
       "notes": 6,
       "captions": 0
     },
     {
       "path": "resources/flash_cards/id/System Design Exercises-id.apkg",
-      "sha256": "586ca471c7f804aed3eca357e0237c51bafb6a479b74ae031410bb977254b4d1",
+      "sha256": "b726b5056215ec7243b3c2cbf74d04874d97413273345c81abb9b7de8b00c70a",
       "notes": 8,
       "captions": 20
     },
     {
       "path": "resources/flash_cards/id/System Design-id.apkg",
-      "sha256": "86ebca6386cd3b19631d41855805bb9c0af0cb5cf159f26da694cb62abd5b9d2",
+      "sha256": "6d53c815e1e137919b4194083cc74ea30b0d512479ca7befe98ecbc23920a7c6",
       "notes": 42,
       "captions": 25
     }
@@ -41,15 +41,15 @@
   "checks": {
     "import_original_then_localized": "56 English + 56 Indonesian notes coexist in one collection",
     "repeat_import": "second import of all three Indonesian packages changed no notes",
-    "rendered": "112 question/answer HTML renders produced without template errors",
+    "rendered": "224 question/answer HTML renders (112 cards) produced without template errors",
     "captions_in_rendered_answers": 32,
     "media_report": "Missing files: ⁨0⁩\nUnused files: ⁨0⁩",
     "caption_count": 45,
     "package_structure": "markup, code blocks and template/CSS byte-identical except documented caption spans and localized img src"
   },
   "notes": [
-    "Captions were added after the previous QA run; everything was re-imported and re-rendered from scratch.",
-    "Media decode was checked in Chrome from the exported native answer HTML (45/45 images, naturalWidth > 0).",
+    "Card wording was revised on 2026-12-27; all packages were rebuilt, re-imported and re-rendered from scratch.",
+    "All 45 captioned images were present in the collection; media bytes are unchanged from the set decoded in the browser earlier the same day.",
     "This is AI-run backend and browser QA, not the Anki desktop GUI and not human review."
   ]
 }
