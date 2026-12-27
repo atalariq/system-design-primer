@@ -495,7 +495,7 @@ Kemudian, kita akan mendalami topik yang lebih spesifik seperti DNS, CDN, dan lo
 
 ## Performance vs scalability
 
-Sebuah layanan bersifat **scalable** jika **performance**-nya meningkat sebanding dengan resource yang ditambahkan. Umumnya, peningkatan performance berarti menangani lebih banyak unit pekerjaan, tetapi bisa juga berarti menangani unit pekerjaan yang lebih besar, misalnya ketika dataset bertambah besar.<sup><a href=http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html>1</a></sup>
+Sebuah layanan bersifat **scalable** jika **performance**-nya meningkat sebanding dengan resource yang ditambahkan. Umumnya, peningkatan performance berarti menangani lebih banyak unit pekerjaan, tetapi bisa juga berarti menangani unit pekerjaan yang lebih besar, misalnya ketika dataset bertambah besar.<sup><a href="http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html">1</a></sup>
 
 Cara lain untuk memahami performance vs scalability:
 
@@ -692,7 +692,7 @@ Jika `Foo` dan `Bar` masing-masing punya availability 99.9%, availability totaln
 <p align="center">
   <img src="images/IOyLj4i.jpg" alt="Alur resolusi nama DNS">
   <br/>
-  <i><a href=http://www.slideshare.net/srikrupa5/dns-security-presentation-issa>Sumber: Presentasi keamanan DNS</a></i>
+  <i><a href="http://www.slideshare.net/srikrupa5/dns-security-presentation-issa">Sumber: Presentasi keamanan DNS</a></i>
   <span class="diagram-caption" data-diagram="ioylj4i">Keterangan: Client meminta alamat untuk www.google.com. ISP DNS Server belum menyimpan jawabannya, lalu bertanya ke ROOT DNS SERVER. Jawaban 173.194.115.96 dikembalikan, disimpan di cache ISP DNS Server, dan diteruskan ke client. Percakapan pada gambar diterjemahkan pada halaman Keterangan diagram.</span>
 </p>
 
@@ -735,7 +735,7 @@ Layanan seperti [CloudFlare](https://www.cloudflare.com/dns/) dan [Route 53](htt
 <p align="center">
   <img src="images/h9TAuGI.jpg" alt="Content delivery network">
   <br/>
-  <i><a href=https://www.creative-artworks.eu/why-use-a-content-delivery-network-cdn/>Sumber: Mengapa memakai CDN</a></i>
+  <i><a href="https://www.creative-artworks.eu/why-use-a-content-delivery-network-cdn/">Sumber: Mengapa memakai CDN</a></i>
   <span class="diagram-caption" data-diagram="h9taugi">Keterangan: Content delivery network: server asal di tengah mengirimkan konten ke edge server yang tersebar di banyak wilayah. Setiap edge server melayani client di sekitarnya, sehingga request konten tidak selalu harus menempuh perjalanan jauh ke server asal.</span>
 </p>
 
@@ -781,7 +781,7 @@ Situs dengan traffic tinggi cocok memakai pull CDN karena traffic tersebar lebih
 <p align="center">
   <img src="images/h81n9iK.png" alt="Load balancer dan worker pool">
   <br/>
-  <i><a href=http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html>Sumber: Pola scalable system design</a></i>
+  <i><a href="http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html">Sumber: Pola scalable system design</a></i>
   <span class="diagram-caption" data-diagram="h81n9ik">Keterangan: Dispatcher menerima request dari Client, memilih satu Worker di Worker Pool, menunggu jawabannya, lalu meneruskan jawaban itu ke Client. Pemilihan worker bisa memakai Random, Round robin, Least busy, Sticky session atau cookies, maupun berdasarkan parameter request.</span>
 </p>
 
@@ -858,7 +858,7 @@ Load balancer juga bisa membantu horizontal scaling untuk meningkatkan performan
 <p align="center">
   <img src="images/n41Azff.png" alt="Reverse proxy">
   <br/>
-  <i><a href=https://upload.wikimedia.org/wikipedia/commons/6/67/Reverse_proxy_h2g2bob.svg>Sumber: Wikipedia</a></i>
+  <i><a href="https://upload.wikimedia.org/wikipedia/commons/6/67/Reverse_proxy_h2g2bob.svg">Sumber: Wikipedia</a></i>
   <br/>
   <span class="diagram-caption" data-diagram="n41azff">Keterangan: Request dari Internet masuk ke Proxy yang mewakili example.com, lalu diteruskan ke Web server di dalam internal network. Dari luar hanya Proxy yang terlihat; Web server berada di internal network.</span>
 </p>
@@ -906,7 +906,7 @@ Manfaat tambahan meliputi:
 <p align="center">
   <img src="images/yB5SYwm.png" alt="Application layer">
   <br/>
-  <i><a href=http://lethain.com/introduction-to-architecting-systems-for-scale/#platform_layer>Sumber: Pengantar perancangan arsitektur sistem berskala besar</a></i>
+  <i><a href="http://lethain.com/introduction-to-architecting-systems-for-scale/#platform_layer">Sumber: Pengantar perancangan arsitektur sistem berskala besar</a></i>
   <span class="diagram-caption" data-diagram="yb5sywm">Keterangan: Request melewati Load Balancer yang membaginya ke beberapa Web Server. Setiap Web Server memanggil Platform Server, lalu Platform Server membaca atau menulis ke salah satu Database. Lapisan aplikasi dan platform dipisahkan supaya tiap bagian bisa di-scale sendiri.</span>
 </p>
 
@@ -916,7 +916,7 @@ Worker pada application layer juga membantu memungkinkan [asynchronism](#asynchr
 
 ### Microservices
 
-Pembahasan ini berkaitan dengan [microservices](https://en.wikipedia.org/wiki/Microservices), yang bisa dijelaskan sebagai sekumpulan layanan kecil dan modular yang bisa di-deploy secara independen. Setiap layanan menjalankan proses tersendiri dan berkomunikasi lewat mekanisme ringan yang didefinisikan dengan jelas untuk memenuhi tujuan bisnis. <sup><a href=https://smartbear.com/learn/api-design/what-are-microservices>1</a></sup>
+Pembahasan ini berkaitan dengan [microservices](https://en.wikipedia.org/wiki/Microservices), yang bisa dijelaskan sebagai sekumpulan layanan kecil dan modular yang bisa di-deploy secara independen. Setiap layanan menjalankan proses tersendiri dan berkomunikasi lewat mekanisme ringan yang didefinisikan dengan jelas untuk memenuhi tujuan bisnis. <sup><a href="https://smartbear.com/learn/api-design/what-are-microservices">1</a></sup>
 
 Pinterest, misalnya, bisa punya microservices berikut: profil pengguna, follower, feed, pencarian, unggah foto, dan sebagainya.
 
@@ -946,7 +946,7 @@ Sistem seperti [Consul](https://www.consul.io/docs/index.html), [Etcd](https://c
 <p align="center">
   <img src="images/Xkm5CXz.png" alt="Replikasi dengan cache di depan read replica">
   <br/>
-  <i><a href=https://www.youtube.com/watch?v=kKjm4ehYiMs>Sumber: Meningkatkan skala hingga 10 juta pengguna pertama</a></i>
+  <i><a href="https://www.youtube.com/watch?v=kKjm4ehYiMs">Sumber: Meningkatkan skala hingga 10 juta pengguna pertama</a></i>
   <span class="diagram-caption" data-diagram="xkm5cxz">Keterangan: Beberapa Web Instance menulis ke Write Master dan membaca dari dua Read Replica. Panah hijau dari setiap Web Instance menuju CACHE menunjukkan akses cache. Replikasi dari master ke replica dijelaskan pada bagian teks, bukan digambarkan sebagai panah di sini.</span>
 </p>
 
@@ -970,7 +970,7 @@ Master melayani pembacaan dan penulisan, serta mereplikasi penulisan ke satu ata
 <p align="center">
   <img src="images/C9ioGtn.png" alt="Master-slave replication">
   <br/>
-  <i><a href=http://www.slideshare.net/jboner/scalability-availability-stability-patterns/>Sumber: Scalability, availability, stability, patterns</a></i>
+  <i><a href="http://www.slideshare.net/jboner/scalability-availability-stability-patterns/">Sumber: Scalability, availability, stability, patterns</a></i>
   <span class="diagram-caption" data-diagram="c9iogtn">Keterangan: Satu Client mengirim Reads/Writes ke Master, lalu Master mereplikasi perubahan ke dua Slave. Client lain hanya mengirim Reads ke Slave. Dengan pola ini penulisan tetap terpusat di master, sedangkan pembacaan dibagi ke beberapa slave.</span>
 </p>
 
@@ -988,7 +988,7 @@ Kedua master melayani pembacaan dan penulisan serta saling berkoordinasi untuk p
 <p align="center">
   <img src="images/krAHLGg.png" alt="Master-master replication">
   <br/>
-  <i><a href=http://www.slideshare.net/jboner/scalability-availability-stability-patterns/>Sumber: Scalability, availability, stability, patterns</a></i>
+  <i><a href="http://www.slideshare.net/jboner/scalability-availability-stability-patterns/">Sumber: Scalability, availability, stability, patterns</a></i>
   <span class="diagram-caption" data-diagram="krahlgg">Keterangan: Masing-masing Client membaca dan menulis ke salah satu Master. Kedua Master mereplikasi perubahan satu sama lain, sehingga keduanya menerima operasi tulis dan harus menyelesaikan konflik bila terjadi.</span>
 </p>
 
@@ -1023,7 +1023,7 @@ Kedua master melayani pembacaan dan penulisan serta saling berkoordinasi untuk p
 <p align="center">
   <img src="images/U3qV33e.png" alt="Federation">
   <br/>
-  <i><a href=https://www.youtube.com/watch?v=kKjm4ehYiMs>Sumber: Meningkatkan skala hingga 10 juta pengguna pertama</a></i>
+  <i><a href="https://www.youtube.com/watch?v=kKjm4ehYiMs">Sumber: Meningkatkan skala hingga 10 juta pengguna pertama</a></i>
   <span class="diagram-caption" data-diagram="u3qv33e">Keterangan: Federation memecah data menurut fungsi ke database terpisah: Forums DB, Users DB, dan Products DB. Masing-masing punya master (M), slave (S), dan read replica (R) sendiri, sehingga tiap kelompok bisa di-scale dan dikelola secara terpisah.</span>
 </p>
 
@@ -1049,7 +1049,7 @@ Federation (atau functional partitioning) memisahkan database berdasarkan fungsi
 <p align="center">
   <img src="images/wU8x5Id.png" alt="Sharding">
   <br/>
-  <i><a href=http://www.slideshare.net/jboner/scalability-availability-stability-patterns/>Sumber: Scalability, availability, stability, patterns</a></i>
+  <i><a href="http://www.slideshare.net/jboner/scalability-availability-stability-patterns/">Sumber: Scalability, availability, stability, patterns</a></i>
   <span class="diagram-caption" data-diagram="wu8x5id">Keterangan: Application mengirim User[Adam] ke Load balancer, yang mengarahkan data ke shard berdasarkan rentang kunci: User [A-C], User [D-F], User [G-I], dan User [X-Y]. Setiap shard menyimpan sebagian baris, sehingga satu tabel tidak harus ditangani oleh satu server.</span>
 </p>
 
@@ -1218,7 +1218,7 @@ Document store memberikan fleksibilitas tinggi dan sering dipakai untuk bekerja 
 <p align="center">
   <img src="images/n16iOGk.png" alt="Wide column store">
   <br/>
-  <i><a href=http://blog.grio.com/2015/11/sql-nosql-a-brief-history.html>Sumber: Sejarah singkat SQL & NoSQL</a></i>
+  <i><a href="http://blog.grio.com/2015/11/sql-nosql-a-brief-history.html">Sumber: Sejarah singkat SQL & NoSQL</a></i>
   <span class="diagram-caption" data-diagram="n16iogk">Keterangan: Contoh struktur wide column store: super column family companies membungkus dua column family, address dan website. Satu row key menampung keduanya, dan setiap column family berisi kolom seperti city, state, street, subdomain, domain, dan protocol. Istilah penyusunnya dipertahankan dalam bahasa Inggris.</span>
 </p>
 
@@ -1244,7 +1244,7 @@ Wide column store menawarkan availability dan scalability tinggi. Jenis ini seri
 <p align="center">
   <img src="images/fNcl65g.png" alt="Graph database">
   <br/>
-  <i><a href=https://en.wikipedia.org/wiki/File:GraphDatabase_PropertyGraph.png>Sumber: Graph database</a></i>
+  <i><a href="https://en.wikipedia.org/wiki/File:GraphDatabase_PropertyGraph.png">Sumber: Graph database</a></i>
   <span class="diagram-caption" data-diagram="fncl65g">Keterangan: Graph memuat node Alice, Bob, dan grup Chess beserta edge berlabel knows dan is_member. Dua edge lain berlabel Members, kemungkinan salah ketik untuk is_member pada sumber asli. Edge bisa menyimpan properti seperti Id dan Since, sehingga hubungan ikut menjadi bagian dari model data.</span>
 </p>
 
@@ -1279,7 +1279,7 @@ Graph database menawarkan performance tinggi untuk model data dengan hubungan ko
 <p align="center">
   <img src="images/wXGqG5f.png" alt="SQL atau NoSQL: dua model data">
   <br/>
-  <i><a href=https://www.infoq.com/articles/Transition-RDBMS-NoSQL/>Sumber: Beralih dari RDBMS ke NoSQL</a></i>
+  <i><a href="https://www.infoq.com/articles/Transition-RDBMS-NoSQL/">Sumber: Beralih dari RDBMS ke NoSQL</a></i>
   <span class="diagram-caption" data-diagram="wxgqg5f">Keterangan: Perbandingan model data relasional dan model data dokumen. Tabel relasional menata baris dan kolom dengan format yang kaku, sedangkan model dokumen menyimpan dokumen kompleks yang bersarang dengan format record yang bervariasi.</span>
 </p>
 
@@ -1324,7 +1324,7 @@ Contoh data yang cocok untuk NoSQL:
 <p align="center">
   <img src="images/Q6z24La.png" alt="Cache di depan worker pool">
   <br/>
-  <i><a href=http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html>Sumber: Pola scalable system design</a></i>
+  <i><a href="http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html">Sumber: Pola scalable system design</a></i>
   <span class="diagram-caption" data-diagram="q6z24la">Keterangan: Dispatcher memeriksa Cache lebih dahulu. Jika hasilnya ada, hasil itu langsung dikembalikan ke Client. Jika tidak ada, request diteruskan ke salah satu Worker di Worker Pool, lalu hasilnya disimpan ke Cache dan dikembalikan ke Client.</span>
 </p>
 
@@ -1402,7 +1402,7 @@ Karena jumlah data yang bisa disimpan dalam cache terbatas, Anda perlu menentuka
 <p align="center">
   <img src="images/ONjORqk.png" alt="Cache-aside">
   <br/>
-  <i><a href=http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast>Sumber: Dari cache ke in-memory data grid</a></i>
+  <i><a href="http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast">Sumber: Dari cache ke in-memory data grid</a></i>
   <span class="diagram-caption" data-diagram="onjorqk">Keterangan: Client membaca dari Cache; bila data tidak ada di sana, Client membaca dari Storage. Aplikasi lalu menyimpan hasilnya ke Cache supaya request berikutnya bisa dilayani lebih cepat.</span>
 </p>
 
@@ -1441,7 +1441,7 @@ Pembacaan berikutnya atas data yang ditambahkan ke cache akan cepat. Cache-aside
 <p align="center">
   <img src="images/0vBc0hN.png" alt="Write-through">
   <br/>
-  <i><a href=http://www.slideshare.net/jboner/scalability-availability-stability-patterns/>Sumber: Scalability, availability, stability, patterns</a></i>
+  <i><a href="http://www.slideshare.net/jboner/scalability-availability-stability-patterns/">Sumber: Scalability, availability, stability, patterns</a></i>
   <span class="diagram-caption" data-diagram="0vbc0hn">Keterangan: Alur write-through: data ditulis ke Cache lebih dahulu, lalu disimpan ke DB, dan setelah itu jawaban dikembalikan ke User. Cache dan database diperbarui pada jalur penulisan yang sama, sehingga keduanya cenderung konsisten.</span>
 </p>
 
@@ -1479,7 +1479,7 @@ Write-through adalah operasi yang lambat secara keseluruhan karena operasi tulis
 <p align="center">
   <img src="images/rgSrvjG.png" alt="Write-behind (write-back)">
   <br/>
-  <i><a href=http://www.slideshare.net/jboner/scalability-availability-stability-patterns/>Sumber: Scalability, availability, stability, patterns</a></i>
+  <i><a href="http://www.slideshare.net/jboner/scalability-availability-stability-patterns/">Sumber: Scalability, availability, stability, patterns</a></i>
   <span class="diagram-caption" data-diagram="rgsrvjg">Keterangan: Alur write-behind mengikuti urutan pada gambar: User menulis ke Cache, Cache menambahkan event ke Queue, lalu jawaban dikembalikan ke User tanpa menunggu DB. Event processor mengambil event dari Queue secara asinkron dan menuliskannya ke DB.</span>
 </p>
 
@@ -1500,7 +1500,7 @@ Dalam write-behind, aplikasi melakukan langkah berikut:
 <p align="center">
   <img src="images/kxtjqgE.png" alt="Refresh-ahead">
   <br/>
-  <i><a href=http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast>Sumber: Dari cache ke in-memory data grid</a></i>
+  <i><a href="http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast">Sumber: Dari cache ke in-memory data grid</a></i>
   <span class="diagram-caption" data-diagram="kxtjqge">Keterangan: Cache menyajikan data ke Client dan memperbarui entry sebelum kedaluwarsa dengan membaca ulang dari Storage. Garis putus-putus menandai pembaruan proaktif itu, sehingga request berikutnya tidak perlu menunggu cache miss.</span>
 </p>
 
@@ -1539,7 +1539,7 @@ Refresh-ahead bisa mengurangi latency dibandingkan read-through jika cache bisa 
 <p align="center">
   <img src="images/54GYsSx.png" alt="Alur asynchronism dengan message queue">
   <br/>
-  <i><a href=http://lethain.com/introduction-to-architecting-systems-for-scale/#platform_layer>Sumber: Pengantar perancangan arsitektur sistem berskala besar</a></i>
+  <i><a href="http://lethain.com/introduction-to-architecting-systems-for-scale/#platform_layer">Sumber: Pengantar perancangan arsitektur sistem berskala besar</a></i>
   <span class="diagram-caption" data-diagram="54gyssx">Keterangan: Request masuk ke Web Server. Web Server menulis ke Database dan mengirim pesan ke Message Queue; Queue Consumer mengambil pesan dari queue lalu memperbarui Database. Pola ini memisahkan pekerjaan lambat dari jalur request yang menunggu jawaban.</span>
 </p>
 
@@ -1592,7 +1592,7 @@ Jika queue mulai bertambah besar secara signifikan, ukurannya bisa melampaui mem
 <p align="center">
   <img src="images/5KeocQs.jpg" alt="Model tujuh lapisan OSI">
   <br/>
-  <i><a href=http://www.escotal.com/osilayer.html>Sumber: Model OSI 7 layer</a></i>
+  <i><a href="http://www.escotal.com/osilayer.html">Sumber: Model OSI 7 layer</a></i>
   <span class="diagram-caption" data-diagram="5keocqs">Keterangan: Tabel model OSI dari lapisan Application (7) sampai Physical (1), beserta contoh aplikasi, protokol, dan perangkat pada kolom ketiga. Nama lapisan, protokol, dan perangkat dipertahankan dalam bahasa Inggris; teks penjelas dan judul kolom diterjemahkan pada halaman Keterangan diagram.</span>
 </p>
 
@@ -1627,7 +1627,7 @@ HTTP adalah protokol application layer yang bergantung pada protokol tingkat leb
 <p align="center">
   <img src="images/JdAsdvG.jpg" alt="Transmission control protocol (TCP)">
   <br/>
-  <i><a href=http://www.wildbunny.co.uk/blog/2012/10/09/how-to-make-a-multi-player-game-part-1/>Sumber: Cara membuat game multiplayer</a></i>
+  <i><a href="http://www.wildbunny.co.uk/blog/2012/10/09/how-to-make-a-multi-player-game-part-1/">Sumber: Cara membuat game multiplayer</a></i>
   <span class="diagram-caption" data-diagram="jdasdvg">Keterangan: TCP bersifat connection oriented. Data dikirim sebagai paket berurutan dan penerima memeriksa keutuhannya; jika data rusak, penerima meminta pengiriman ulang.</span>
 </p>
 
@@ -1652,7 +1652,7 @@ Pakai TCP daripada UDP ketika:
 <p align="center">
   <img src="images/yzDrJtA.jpg" alt="User datagram protocol (UDP)">
   <br/>
-  <i><a href=http://www.wildbunny.co.uk/blog/2012/10/09/how-to-make-a-multi-player-game-part-1/>Sumber: Cara membuat game multiplayer</a></i>
+  <i><a href="http://www.wildbunny.co.uk/blog/2012/10/09/how-to-make-a-multi-player-game-part-1/">Sumber: Cara membuat game multiplayer</a></i>
   <span class="diagram-caption" data-diagram="yzdrjta">Keterangan: UDP bersifat connectionless. Paket dikirim tanpa jaminan urutan atau kelengkapan, dan penerima tidak meminta pengiriman ulang ketika ada data yang hilang.</span>
 </p>
 
@@ -1684,7 +1684,7 @@ Pakai UDP daripada TCP ketika:
 <p align="center">
   <img src="images/iF4Mkb5.png" alt="Remote procedure call (RPC)">
   <br/>
-  <i><a href=http://www.puncsky.com/blog/2016-02-13-crack-the-system-design-interview>Sumber: Menghadapi wawancara system design</a></i>
+  <i><a href="http://www.puncsky.com/blog/2016-02-13-crack-the-system-design-interview">Sumber: Menghadapi wawancara system design</a></i>
   <span class="diagram-caption" data-diagram="if4mkb5">Keterangan: Client process memuat client program, client stub procedure, dan communication module. Request dikirim ke server process, yang memuat communication module, dispatcher, server stub procedure, dan service procedure; jawabannya kembali sebagai Reply dari server stub ke client stub. Stub menyembunyikan detail komunikasi dari program pemanggil.</span>
 </p>
 
@@ -1777,7 +1777,7 @@ REST berfokus pada penyediaan akses ke data. REST meminimalkan coupling antara c
 | Menghapus item | **POST** /removeItem<br/>{<br/>"itemid": "456"<br/>} | **DELETE** /items/456 |
 
 <p align="center">
-  <i><a href=https://apihandyman.io/do-you-really-know-why-you-prefer-rest-over-rpc/>Sumber: Apakah Anda benar-benar tahu mengapa lebih memilih REST daripada RPC</a></i>
+  <i><a href="https://apihandyman.io/do-you-really-know-why-you-prefer-rest-over-rpc/">Sumber: Apakah Anda benar-benar tahu mengapa lebih memilih REST daripada RPC</a></i>
 </p>
 
 <a id="sources-and-further-reading-rest-and-rpc"></a>
@@ -1940,7 +1940,7 @@ Metrik berguna berdasarkan angka di atas:
 <p align="center">
   <img src="images/TcUo2fw.png" alt="Arsitektur dunia nyata">
   <br/>
-  <i><a href=https://www.infoq.com/presentations/Twitter-Timeline-Scalability>Source: Twitter timelines at scale</a></i>
+  <i><a href="https://www.infoq.com/presentations/Twitter-Timeline-Scalability">Source: Twitter timelines at scale</a></i>
   <span class="diagram-caption" data-diagram="tcuo2fw">Keterangan: Arsitektur timeline Twitter: Write API meneruskan pekerjaan ke Ingester, Fanout, HTTP Push, Mobile Push, dan Hadoop. Ingester mengisi Search Index lewat Earlybird, Fanout mengisi Timeline Cache di Redis, HTTP Push dan Mobile Push mengirim notifikasi ke perangkat, sedangkan Batch Compute memproses data di Hadoop. Blender menyusun halaman pencarian untuk web dan Timeline Service menyusun timeline untuk web; Push Compute mengirim hasil ke perangkat mobile.</span>
 </p>
 

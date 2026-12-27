@@ -62,7 +62,11 @@ python3 scripts/check-diagram-captions.py
 
 Materi asli dan terjemahannya memakai CC BY 4.0. Kode sumber mengikuti `LICENSE.txt` repository asal; berkas sumber tidak diubah. Penulis asli: Donne Martin dan kontributor System Design Primer. Terjemahan dan keterangan diagram dibuat komunitas dengan bantuan AI dan tidak menyiratkan dukungan resmi penulis asli. Keterangan diagram adalah tambahan untuk pembaca Indonesia, bukan bagian dari teks upstream.
 
-## Publikasi terverifikasi
+## Publikasi terverifikasi 2026-12-27
+
+Commit `3d77b25` diterbitkan oleh workflow GitHub Pages yang berhasil. Ketiga unduhan Anki di situs publik memiliki hash yang sama dengan artefak repo di atas. Setelah itu, atribut `href` tanpa tanda kutip pada 35 tautan sumber gambar dan catatan kaki diperbaiki; sebelumnya kramdown menampilkannya sebagai teks mentah dan membuat README melebar di layar sempit.
+
+## Publikasi terverifikasi 2026-11-19
 
 Commit `4184554` diterbitkan oleh [workflow GitHub Pages run 44505769141](https://github.com/atalariq/system-design-primer/actions/runs/44505769141) yang berhasil pada build dan deploy. [Situs Indonesia](https://www.atalariq.dev/system-design-primer/) serta 18 halaman lain yang diperiksa mengembalikan HTTP 200 dengan atribut `lang="id"` dan tautan navigasi "Keterangan diagram": beranda, README, CONTRIBUTING, TRANSLATIONS, halaman keterangan diagram (50 anchor), delapan halaman solusi system design, dan enam halaman notebook. README publik memuat 39 caption; seluruh halaman solusi memuat caption sesuai jumlah gambarnya.
 

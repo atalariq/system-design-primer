@@ -314,7 +314,7 @@ Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi ma
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-Beberapa pencarian sangat populer, sedangkan yang lain hanya dijalankan sekali. Query populer bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi waktu respons dan mencegah **Reverse Index Service** serta **Document Service** kelebihan beban. **Memory Cache** juga berguna untuk menghadapi traffic yang tidak merata dan lonjakan traffic. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Beberapa pencarian sangat populer, sedangkan yang lain hanya dijalankan sekali. Query populer bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi waktu respons dan mencegah **Reverse Index Service** serta **Document Service** kelebihan beban. **Memory Cache** juga berguna untuk menghadapi traffic yang tidak merata dan lonjakan traffic. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 
 Berikut beberapa optimasi lain untuk **Crawling Service**:
 

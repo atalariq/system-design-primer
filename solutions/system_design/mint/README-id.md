@@ -137,7 +137,7 @@ PRIMARY KEY(id)
 FOREIGN KEY(user_id) REFERENCES users(id)
 ```
 
-Kita akan membuat [index](../../../README-id.md#use-good-indices) pada `id`, `user_id `, dan `created_at` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Kita akan membuat [index](../../../README-id.md#use-good-indices) pada `id`, `user_id `, dan `created_at` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 
 Kita akan memakai [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
 

@@ -130,7 +130,7 @@ Panduan konversi praktis:
 
 Kita bisa menyimpan tweet milik pengguna sendiri di [relational database](../../../README-id.md#relational-database-management-system-rdbms) untuk mengisi user timeline (aktivitas pengguna itu sendiri). Sebaiknya kita membahas [use case dan trade-off antara SQL dan NoSQL](../../../README-id.md#sql-or-nosql).
 
-Mengirimkan tweet dan menyusun home timeline (aktivitas orang yang diikuti pengguna) lebih rumit. Fan-out tweet ke semua follower (60 ribu pengiriman tweet per detik) akan membebani [relational database](../../../README-id.md#relational-database-management-system-rdbms) tradisional secara berlebihan. Kemungkinan besar kita perlu memilih data store dengan penulisan cepat seperti **NoSQL database** atau **Memory Cache**. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Mengirimkan tweet dan menyusun home timeline (aktivitas orang yang diikuti pengguna) lebih rumit. Fan-out tweet ke semua follower (60 ribu pengiriman tweet per detik) akan membebani [relational database](../../../README-id.md#relational-database-management-system-rdbms) tradisional secara berlebihan. Kemungkinan besar kita perlu memilih data store dengan penulisan cepat seperti **NoSQL database** atau **Memory Cache**. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 
 Kita bisa menyimpan media seperti foto atau video di **Object Store**.
 

@@ -143,7 +143,7 @@ paste_path varchar(255) NOT NULL
 PRIMARY KEY(shortlink)
 ```
 
-Menjadikan kolom `shortlink` sebagai primary key akan membuat [index](../../../README-id.md#use-good-indices) yang dipakai database untuk menjamin keunikan. Kita akan membuat index tambahan pada `created_at` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Menjadikan kolom `shortlink` sebagai primary key akan membuat [index](../../../README-id.md#use-good-indices) yang dipakai database untuk menjamin keunikan. Kita akan membuat index tambahan pada `created_at` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 
 Untuk membuat url unik, kita bisa:
 

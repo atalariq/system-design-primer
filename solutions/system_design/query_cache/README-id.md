@@ -91,7 +91,7 @@ Panduan konversi praktis:
 
 ### Use case: Pengguna mengirim request yang menghasilkan cache hit
 
-Query populer bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi latency baca dan mencegah **Reverse Index Service** serta **Document Service** kelebihan beban. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Query populer bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi latency baca dan mencegah **Reverse Index Service** serta **Document Service** kelebihan beban. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 
 Karena kapasitas cache terbatas, kita akan memakai pendekatan least recently used (LRU) untuk membuang entri lama.
 

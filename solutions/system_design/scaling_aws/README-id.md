@@ -299,7 +299,7 @@ Sejauh ini masalah itu bisa diatasi dengan **Vertical Scaling**. Sayangnya, cara
         * Sebelum menerapkan **Memory Cache**, coba dulu konfigurasikan cache **MySQL Database** untuk melihat apakah itu cukup mengatasi bottleneck
     * Data sesi dari **Web Server**
         * **Web Server** menjadi stateless, sehingga **Autoscaling** dimungkinkan
-    * Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+    * Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 * Tambahkan [**MySQL Read Replica**](../../../README-id.md#master-slave-replication) untuk mengurangi beban di write master
 * Tambahkan lebih banyak **Web Server** dan **Application Server** untuk meningkatkan responsivitas
 

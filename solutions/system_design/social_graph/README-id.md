@@ -299,7 +299,7 @@ Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi ma
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-Untuk memenuhi constraint *rata-rata* 400 request baca per detik (lebih tinggi pada jam puncak), data orang bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi waktu respons dan traffic ke layanan downstream. Ini terutama berguna untuk orang yang melakukan beberapa pencarian berturut-turut dan orang yang punya banyak koneksi. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Untuk memenuhi constraint *rata-rata* 400 request baca per detik (lebih tinggi pada jam puncak), data orang bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi waktu respons dan traffic ke layanan downstream. Ini terutama berguna untuk orang yang melakukan beberapa pencarian berturut-turut dan orang yang punya banyak koneksi. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href="https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know">1</a></sup>
 
 Berikut optimasi lebih lanjut:
 
