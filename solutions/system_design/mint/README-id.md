@@ -8,7 +8,7 @@ title: "Rancang Mint.com"
 
 # Rancang Mint.com
 
-*Catatan: Dokumen ini menautkan langsung ke area relevan yang ada di [topik system design](../../../README-id.md#index-of-system-design-topics) untuk menghindari duplikasi. Rujuk konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatif.*
+*Catatan: Dokumen ini langsung menautkan ke bagian terkait di [topik system design](../../../README-id.md#index-of-system-design-topics) supaya tidak ada pengulangan. Baca konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatifnya.*
 <a id="step-1-outline-use-cases-and-constraints"></a>
 
 ## Langkah 1: Uraikan use case dan constraint
@@ -17,7 +17,7 @@ title: "Rancang Mint.com"
 > Ajukan pertanyaan untuk memperjelas use case dan constraint.
 > Bahas asumsi.
 
-Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisikan beberapa use case dan constraint.
+Karena tidak ada pewawancara yang bisa menjawab pertanyaan klarifikasi, kita tentukan sendiri beberapa use case dan constraint.
 
 <a id="use-cases"></a>
 
@@ -25,19 +25,19 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="well-scope-the-problem-to-handle-only-the-following-use-cases"></a>
 
-#### Kami membatasi masalah hanya untuk menangani use case berikut
+#### Batasi masalah hanya pada use case berikut
 
-* **Pengguna** menghubungkan ke akun keuangan
+* **Pengguna** menghubungkan akun keuangan
 * **Layanan** mengekstrak transaksi dari akun
     * Memperbarui setiap hari
     * Mengategorikan transaksi
-        * Memungkinkan pengguna menimpa kategori secara manual
-        * Tidak ada pengategorian ulang otomatis
+        * Memungkinkan pengguna mengganti kategori secara manual
+        * Tidak ada kategorisasi ulang otomatis
     * Menganalisis pengeluaran bulanan, per kategori
 * **Layanan** merekomendasikan anggaran
     * Memungkinkan pengguna menetapkan anggaran secara manual
-    * Mengirim notifikasi saat mendekati atau melampaui anggaran
-* **Layanan** memiliki high availability
+    * Mengirim notifikasi saat pengeluaran mendekati atau melampaui anggaran
+* **Layanan** punya high availability
 
 <a id="out-of-scope"></a>
 
@@ -51,11 +51,11 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="state-assumptions"></a>
 
-#### Nyatakan asumsi
+#### Tetapkan asumsi
 
-* Traffic tidak terdistribusi secara merata
-* Pembaruan akun otomatis setiap hari hanya berlaku untuk pengguna yang aktif dalam 30 hari terakhir
-* Menambah atau menghapus akun keuangan relatif jarang terjadi
+* Traffic tidak tersebar merata
+* Pembaruan akun otomatis setiap hari hanya berlaku untuk pengguna yang aktif selama 30 hari terakhir
+* Penambahan atau penghapusan akun keuangan relatif jarang
 * Notifikasi anggaran tidak perlu instan
 * 10 juta pengguna
     * 10 kategori anggaran per pengguna = 100 juta item anggaran
@@ -63,32 +63,32 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
         * Housing = $1,000
         * Food = $200
         * Gas = $100
-    * Seller digunakan untuk menentukan kategori transaksi
-        * 50.000 seller
+    * Penjual dipakai untuk menentukan kategori transaksi
+        * 50.000 penjual
 * 30 juta akun keuangan
 * 5 miliar transaksi per bulan
 * 500 juta request baca per bulan
-* Rasio tulis:baca 10:1
-    * Write-heavy, pengguna melakukan transaksi setiap hari, tetapi sedikit yang mengunjungi situs setiap hari
+* Rasio tulis banding baca 10:1
+    * Didominasi penulisan: pengguna bertransaksi setiap hari, tetapi hanya sedikit yang membuka situs setiap hari
 
 <a id="calculate-usage"></a>
 
-#### Hitung penggunaan
+#### Hitung pemakaian
 
-**Klarifikasi dengan pewawancara Anda apakah Anda sebaiknya menjalankan perhitungan penggunaan back-of-the-envelope.**
+**Tanyakan kepada pewawancara apakah Anda perlu membuat perkiraan kasar (back-of-the-envelope) untuk pemakaian.**
 
 * Ukuran per transaksi:
-    * `user_id` - 8 bytes
-    * `created_at` - 5 bytes
-    * `seller` - 32 bytes
-    * `amount` - 5 bytes
-    * Total: ~50 bytes
+    * `user_id` - 8 byte
+    * `created_at` - 5 byte
+    * `seller` - 32 byte
+    * `amount` - 5 byte
+    * Total: ~50 byte
 * 250 GB konten transaksi baru per bulan
-    * 50 bytes per transaksi * 5 miliar transaksi per bulan
+    * 50 byte per transaksi * 5 miliar transaksi per bulan
     * 9 TB konten transaksi baru dalam 3 tahun
-    * Asumsikan sebagian besar merupakan transaksi baru, bukan pembaruan transaksi yang sudah ada
-* 2.000 transaksi per detik secara rata-rata
-* 200 request baca per detik secara rata-rata
+    * Anggap sebagian besar adalah transaksi baru, bukan pembaruan transaksi yang sudah ada
+* Rata-rata 2.000 transaksi per detik
+* Rata-rata 200 request baca per detik
 
 Panduan konversi praktis:
 
@@ -100,30 +100,30 @@ Panduan konversi praktis:
 
 ## Langkah 2: Buat desain tingkat tinggi
 
-> Uraikan desain tingkat tinggi dengan semua komponen penting.
+> Buat garis besar desain tingkat tinggi dengan semua komponen penting.
 
 ![Desain tingkat tinggi Mint.com](../../../assets/diagrams/sdp_id_93123bfb16cd645cf105.png)
 
-<span class="diagram-caption" data-diagram="mint-step2">Keterangan: Desain awal Mint.com: Client memanggil Web Server, yang meneruskan permintaan ke Accounts API. Accounts API menaruh job ekstraksi ke Queue, lalu Transaction Extraction Service mengambilnya dan memakai Category Service, Budget Service, serta Notification Service. Data disimpan di satu SQL dan satu Object Store.</span>
+<span class="diagram-caption" data-diagram="mint-step2">Keterangan: Desain awal Mint.com: Client memanggil Web Server, yang meneruskan request ke Accounts API. Accounts API menaruh job ekstraksi ke Queue, lalu Transaction Extraction Service mengambilnya dan memakai Category Service, Budget Service, serta Notification Service. Data disimpan di satu SQL dan satu Object Store.</span>
 <a id="step-3-design-core-components"></a>
 
 ## Langkah 3: Rancang komponen inti
 
-> Telusuri detail setiap komponen inti.
+> Bahas detail setiap komponen inti.
 
 <a id="use-case-user-connects-to-a-financial-account"></a>
 
-### Use case: Pengguna menghubungkan ke akun keuangan
+### Use case: Pengguna menghubungkan akun keuangan
 
-Kami dapat menyimpan info tentang 10 juta pengguna di [relational database](../../../README-id.md#relational-database-management-system-rdbms). Kita sebaiknya membahas [use case dan trade-off antara memilih SQL atau NoSQL](../../../README-id.md#sql-or-nosql).
+Kita bisa menyimpan info 10 juta pengguna di [relational database](../../../README-id.md#relational-database-management-system-rdbms). Sebaiknya kita membahas [use case dan trade-off antara SQL dan NoSQL](../../../README-id.md#sql-or-nosql).
 
 * **Client** mengirim request ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
 * **Web Server** meneruskan request ke server **Accounts API**
 * Server **Accounts API** memperbarui tabel `accounts` di **SQL Database** dengan info akun yang baru dimasukkan
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
-Tabel `accounts` bisa memiliki struktur berikut:
+Struktur tabel `accounts` bisa seperti berikut:
 
 ```
 id int NOT NULL AUTO_INCREMENT
@@ -137,9 +137,9 @@ PRIMARY KEY(id)
 FOREIGN KEY(user_id) REFERENCES users(id)
 ```
 
-Kami akan membuat [index](../../../README-id.md#use-good-indices) pada `id`, `user_id `, dan `created_at` untuk mempercepat lookup (waktu logaritmik alih-alih memindai seluruh tabel) dan untuk menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori membutuhkan sekitar 250 mikrodetik, sedangkan membaca dari SSD membutuhkan 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Kita akan membuat [index](../../../README-id.md#use-good-indices) pada `id`, `user_id `, dan `created_at` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
-Kami akan menggunakan [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
+Kita akan memakai [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
 
 ```
 $ curl -X POST --data '{ "user_id": "foo", "account_url": "bar", \
@@ -147,37 +147,37 @@ $ curl -X POST --data '{ "user_id": "foo", "account_url": "bar", \
     https://mint.com/api/v1/account
 ```
 
-Untuk komunikasi internal, kami dapat menggunakan [Remote Procedure Calls](../../../README-id.md#remote-procedure-call-rpc).
+Untuk komunikasi internal, kita bisa memakai [Remote Procedure Call](../../../README-id.md#remote-procedure-call-rpc).
 
-Berikutnya, layanan mengekstrak transaksi dari akun.
+Selanjutnya, layanan mengekstrak transaksi dari akun itu.
 
 <a id="use-case-service-extracts-transactions-from-the-account"></a>
 
 ### Use case: Layanan mengekstrak transaksi dari akun
 
-Kami ingin mengekstrak informasi dari akun dalam kasus-kasus berikut:
+Kita perlu mengekstrak informasi dari akun dalam kasus berikut:
 
 * Pengguna pertama kali menautkan akun
-* Pengguna menyegarkan akun secara manual
-* Secara otomatis setiap hari untuk pengguna yang aktif dalam 30 hari terakhir
+* Pengguna memperbarui akun secara manual
+* Secara otomatis setiap hari untuk pengguna yang aktif selama 30 hari terakhir
 
-Alur data:
+Aliran data:
 
 * **Client** mengirim request ke **Web Server**
 * **Web Server** meneruskan request ke server **Accounts API**
-* Server **Accounts API** menempatkan job di **Queue** seperti [Amazon SQS](https://aws.amazon.com/sqs/) atau [RabbitMQ](https://www.rabbitmq.com/)
-    * Ekstraksi transaksi bisa memakan waktu, kami mungkin ingin melakukannya [secara asinkron dengan queue](../../../README-id.md#asynchronism), meskipun ini menambah kompleksitas
+* Server **Accounts API** menaruh job di **Queue** seperti [Amazon SQS](https://aws.amazon.com/sqs/) atau [RabbitMQ](https://www.rabbitmq.com/)
+    * Ekstraksi transaksi bisa memakan waktu, jadi kemungkinan besar kita ingin melakukannya [secara asinkron dengan queue](../../../README-id.md#asynchronism), meskipun ini menambah kompleksitas
 * **Transaction Extraction Service** melakukan hal berikut:
-    * Menarik dari **Queue** dan mengekstrak transaksi untuk akun tertentu dari institusi keuangan, menyimpan hasilnya sebagai file log mentah di **Object Store**
-    * Menggunakan **Category Service** untuk mengategorikan setiap transaksi
-    * Menggunakan **Budget Service** untuk menghitung agregat pengeluaran bulanan per kategori
-        * **Budget Service** menggunakan **Notification Service** untuk memberi tahu pengguna jika mereka mendekati atau telah melampaui anggaran
-    * Memperbarui tabel `transactions` di **SQL Database** dengan transaksi yang telah dikategorikan
-    * Memperbarui tabel `monthly_spending` di **SQL Database** dengan agregat pengeluaran bulanan per kategori
-    * Memberi tahu pengguna bahwa transaksi telah selesai melalui **Notification Service**:
-        * Menggunakan **Queue** (tidak digambarkan) untuk mengirim notifikasi secara asinkron
+    * Mengambil job dari **Queue** dan mengekstrak transaksi akun itu dari lembaga keuangan, lalu menyimpan hasilnya sebagai berkas log mentah di **Object Store**
+    * Memakai **Category Service** untuk mengategorikan setiap transaksi
+    * Memakai **Budget Service** untuk menghitung total pengeluaran bulanan per kategori
+        * **Budget Service** memakai **Notification Service** untuk memberi tahu pengguna jika pengeluaran mereka mendekati atau sudah melampaui anggaran
+    * Memperbarui tabel `transactions` di **SQL Database** dengan transaksi yang sudah dikategorikan
+    * Memperbarui tabel `monthly_spending` di **SQL Database** dengan total pengeluaran bulanan per kategori
+    * Memberi tahu pengguna lewat **Notification Service** bahwa pemrosesan transaksi sudah selesai:
+        * Memakai **Queue** (tidak digambarkan) untuk mengirim notifikasi secara asinkron
 
-Tabel `transactions` bisa memiliki struktur berikut:
+Struktur tabel `transactions` bisa seperti berikut:
 
 ```
 id int NOT NULL AUTO_INCREMENT
@@ -189,9 +189,9 @@ PRIMARY KEY(id)
 FOREIGN KEY(user_id) REFERENCES users(id)
 ```
 
-Kami akan membuat [index](../../../README-id.md#use-good-indices) pada `id`, `user_id `, dan `created_at`.
+Kita akan membuat [index](../../../README-id.md#use-good-indices) pada `id`, `user_id `, dan `created_at`.
 
-Tabel `monthly_spending` bisa memiliki struktur berikut:
+Struktur tabel `monthly_spending` bisa seperti berikut:
 
 ```
 id int NOT NULL AUTO_INCREMENT
@@ -203,13 +203,13 @@ PRIMARY KEY(id)
 FOREIGN KEY(user_id) REFERENCES users(id)
 ```
 
-Kami akan membuat [index](../../../README-id.md#use-good-indices) pada `id` dan `user_id `.
+Kita akan membuat [index](../../../README-id.md#use-good-indices) pada `id` dan `user_id `.
 
 #### Category service
 
-Untuk **Category Service**, kami dapat mengisi kamus seller-ke-kategori dengan seller paling populer. Jika kami memperkirakan 50.000 seller dan memperkirakan setiap entri memakan kurang dari 255 bytes, kamus tersebut hanya akan memakan sekitar 12 MB memori.
+Untuk **Category Service**, kita bisa mengisi dictionary penjual-ke-kategori dengan penjual yang paling populer. Jika diperkirakan ada 50.000 penjual dan setiap entri memerlukan kurang dari 255 byte, dictionary itu hanya memerlukan sekitar 12 MB memori.
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
 ```python
 class DefaultCategories(Enum):
@@ -226,7 +226,7 @@ seller_category_map['Target'] = DefaultCategories.SHOPPING
 ...
 ```
 
-Untuk seller yang awalnya tidak diisi dalam map, kami dapat menggunakan upaya crowdsourcing dengan mengevaluasi penimpaan kategori manual yang diberikan pengguna kami. Kami dapat menggunakan heap untuk lookup cepat penimpaan manual teratas per seller dalam waktu O(1).
+Untuk penjual yang awalnya tidak ada di map, kita bisa memakai crowdsourcing dengan mengevaluasi penggantian kategori manual dari pengguna. Kita bisa memakai heap untuk mencari penggantian manual teratas per penjual dengan cepat dalam waktu O(1).
 
 ```python
 class Categorizer(object):
@@ -261,7 +261,7 @@ class Transaction(object):
 
 ### Use case: Layanan merekomendasikan anggaran
 
-Sebagai awal, kami dapat menggunakan template anggaran generik yang mengalokasikan jumlah per kategori berdasarkan tingkat pendapatan. Dengan pendekatan ini, kami tidak perlu menyimpan 100 juta item anggaran yang diidentifikasi dalam constraint, hanya item yang ditimpa pengguna. Jika pengguna menimpa kategori anggaran, kami dapat menyimpan penimpaan tersebut di `TABLE budget_overrides`.
+Sebagai awal, kita bisa memakai templat anggaran umum yang mengalokasikan jumlah per kategori berdasarkan tingkat pendapatan. Dengan pendekatan ini, kita tidak perlu menyimpan 100 juta item anggaran yang disebutkan di constraint, tetapi hanya yang diganti pengguna. Jika pengguna mengganti kategori anggaran, penggantian itu bisa kita simpan di `TABLE budget_overrides`.
 
 ```python
 class Budget(object):
@@ -283,20 +283,20 @@ class Budget(object):
         self.categories_to_budget_map[category] = amount
 ```
 
-Untuk **Budget Service**, kami berpotensi menjalankan query SQL pada tabel `transactions` untuk menghasilkan tabel agregat `monthly_spending`. Tabel `monthly_spending` kemungkinan memiliki jauh lebih sedikit baris daripada total 5 miliar transaksi, karena pengguna biasanya memiliki banyak transaksi per bulan.
+Untuk **Budget Service**, kita bisa menjalankan query SQL pada tabel `transactions` untuk membuat tabel agregat `monthly_spending`. Tabel `monthly_spending` kemungkinan punya jauh lebih sedikit baris daripada total 5 miliar transaksi, karena pengguna biasanya punya banyak transaksi per bulan.
 
-Sebagai alternatif, kami dapat menjalankan job **MapReduce** pada file transaksi mentah untuk:
+Sebagai alternatif, kita bisa menjalankan job **MapReduce** pada berkas transaksi mentah untuk:
 
 * Mengategorikan setiap transaksi
-* Menghasilkan agregat pengeluaran bulanan per kategori
+* Menghitung total pengeluaran bulanan per kategori
 
-Menjalankan analisis pada file transaksi dapat secara signifikan mengurangi beban pada database.
+Menjalankan analisis pada berkas transaksi bisa mengurangi beban database secara signifikan.
 
-Kami dapat memanggil **Budget Service** untuk menjalankan ulang analisis jika pengguna memperbarui suatu kategori.
+Kita bisa memanggil **Budget Service** untuk menjalankan ulang analisis jika pengguna memperbarui kategori.
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
-Contoh format file log, dipisahkan tab:
+Contoh format berkas log, dipisahkan tab:
 
 ```
 user_id   timestamp   seller  amount
@@ -357,21 +357,21 @@ class SpendingByCategory(MRJob):
 
 ## Langkah 4: Lakukan scaling pada desain
 
-> Identifikasi dan tangani bottleneck, dengan mempertimbangkan constraint.
+> Temukan dan atasi bottleneck berdasarkan constraint yang ada.
 
 ![Desain akhir Mint.com](../../../assets/diagrams/sdp_id_a17f30f093921f143d53.png)
 
 <span class="diagram-caption" data-diagram="v5q57vu">Keterangan: Desain akhir Mint.com: Web Server memanggil Accounts API dan Read API. Accounts API menaruh job ke Queue yang diambil Transaction Extraction Service; layanan itu memakai Category Service dan Budget Service, sedangkan Budget Service memakai Notification Service untuk memberi tahu pengguna. Data tersimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store, dengan Memory Cache di jalur baca.</span>
 
-**Penting: Jangan langsung melompat ke desain final dari desain awal!**
+**Penting: Jangan langsung melompat dari desain awal ke desain akhir!**
 
-Nyatakan bahwa Anda akan 1) **Benchmark/Load Test**, 2) **Profile** untuk mencari bottleneck, 3) menangani bottleneck sambil mengevaluasi alternatif dan trade-off, dan 4) mengulanginya. Lihat [Merancang sistem yang melakukan scaling ke jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
+Jelaskan bahwa Anda akan 1) melakukan **Benchmark/Load Test**, 2) melakukan **Profiling** untuk menemukan bottleneck, 3) mengatasi bottleneck sambil mengevaluasi alternatif dan trade-off, lalu 4) mengulanginya. Lihat [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
 
-Penting untuk membahas bottleneck apa yang mungkin Anda temui dengan desain awal dan bagaimana Anda mungkin menangani masing-masingnya. Misalnya, masalah apa yang ditangani dengan menambahkan **Load Balancer** dengan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** untuk masing-masing?
+Penting untuk membahas bottleneck yang mungkin muncul di desain awal dan cara mengatasinya satu per satu. Misalnya, masalah apa yang teratasi dengan menambahkan **Load Balancer** dan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** masing-masing?
 
-Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani masalah scalability. Load balancer internal tidak ditampilkan untuk mengurangi kerumitan.
+Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi masalah scalability. Load balancer internal tidak ditampilkan supaya diagram tetap sederhana.
 
-*Untuk menghindari pengulangan pembahasan*, rujuk [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatif:
+*Supaya pembahasan tidak berulang*, baca [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatifnya:
 
 * [DNS](../../../README-id.md#domain-name-system)
 * [CDN](../../../README-id.md#content-delivery-network)
@@ -387,41 +387,41 @@ Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-Kami akan menambahkan use case tambahan: **Pengguna** mengakses ringkasan dan transaksi.
+Kita tambahkan satu use case lagi: **Pengguna** mengakses ringkasan dan transaksi.
 
-Sesi pengguna, statistik agregat per kategori, dan transaksi terbaru dapat ditempatkan di **Memory Cache** seperti Redis atau Memcached.
+Sesi pengguna, statistik agregat per kategori, dan transaksi terbaru bisa ditaruh di **Memory Cache** seperti Redis atau Memcached.
 
 * **Client** mengirim request baca ke **Web Server**
 * **Web Server** meneruskan request ke server **Read API**
-    * Konten statis dapat disajikan dari **Object Store** seperti S3, yang di-cache di **CDN**
+    * Konten statis bisa disajikan dari **Object Store** seperti S3, yang di-cache di **CDN**
 * Server **Read API** melakukan hal berikut:
-    * Memeriksa **Memory Cache** untuk konten tersebut
-        * Jika url ada di **Memory Cache**, kembalikan konten yang di-cache
+    * Mencari konten di **Memory Cache**
+        * Jika url ada di **Memory Cache**, mengembalikan isi yang tersimpan di cache
         * Jika tidak
-            * Jika url ada di **SQL Database**, ambil kontennya
-                * Perbarui **Memory Cache** dengan konten tersebut
+            * Jika url ada di **SQL Database**, mengambil isinya
+                * Memperbarui **Memory Cache** dengan isi itu
 
-Rujuk [Kapan memperbarui cache](../../../README-id.md#when-to-update-the-cache) untuk trade-off dan alternatif. Pendekatan di atas menjelaskan [cache-aside](../../../README-id.md#cache-aside).
+Baca [Kapan cache diperbarui](../../../README-id.md#when-to-update-the-cache) untuk trade-off dan alternatifnya. Pendekatan di atas adalah [cache-aside](../../../README-id.md#cache-aside).
 
-Alih-alih menyimpan tabel agregat `monthly_spending` di **SQL Database**, kami dapat membuat **Analytics Database** terpisah menggunakan solusi data warehousing seperti Amazon Redshift atau Google BigQuery.
+Daripada menyimpan tabel agregat `monthly_spending` di **SQL Database**, kita bisa membuat **Analytics Database** terpisah dengan solusi data warehouse seperti Amazon Redshift atau Google BigQuery.
 
-Kami mungkin hanya ingin menyimpan data `transactions` selama satu bulan di database, sementara sisanya disimpan di data warehouse atau di **Object Store**. **Object Store** seperti Amazon S3 dapat dengan nyaman menangani constraint 250 GB konten baru per bulan.
+Kita mungkin hanya ingin menyimpan data `transactions` satu bulan di database, dan menyimpan sisanya di data warehouse atau **Object Store**. **Object Store** seperti Amazon S3 bisa menangani constraint 250 GB konten baru per bulan dengan mudah.
 
-Untuk menangani 200 request baca *rata-rata* per detik (lebih tinggi pada puncak), traffic untuk konten populer sebaiknya ditangani oleh **Memory Cache** alih-alih database. **Memory Cache** juga berguna untuk menangani traffic yang tidak terdistribusi merata dan lonjakan traffic. **SQL Read Replica** sebaiknya dapat menangani cache miss, selama replica tidak terbebani oleh replikasi write.
+Untuk menangani *rata-rata* 200 request baca per detik (lebih tinggi pada jam puncak), traffic konten populer sebaiknya dilayani **Memory Cache**, bukan database. **Memory Cache** juga berguna untuk menghadapi traffic yang tidak merata dan lonjakan traffic. **SQL Read Replica** seharusnya bisa menangani cache miss, selama replica tidak kewalahan mereplikasi penulisan.
 
-2.000 write transaksi *rata-rata* per detik (lebih tinggi pada puncak) mungkin sulit bagi satu **SQL Write Master-Slave**. Kami mungkin perlu menerapkan pola SQL scaling tambahan:
+*Rata-rata* 2.000 penulisan transaksi per detik (lebih tinggi pada jam puncak) mungkin berat untuk satu **SQL Write Master-Slave**. Kita mungkin perlu menerapkan pola SQL scaling tambahan:
 
 * [Federation](../../../README-id.md#federation)
 * [Sharding](../../../README-id.md#sharding)
 * [Denormalization](../../../README-id.md#denormalization)
 * [SQL Tuning](../../../README-id.md#sql-tuning)
 
-Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
+Sebaiknya kita juga mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
 <a id="additional-talking-points"></a>
 
 ## Poin pembahasan tambahan
 
-> Topik tambahan untuk ditelusuri, tergantung ruang lingkup masalah dan waktu yang tersisa.
+> Topik tambahan yang bisa didalami, tergantung cakupan masalah dan waktu yang tersisa.
 
 #### NoSQL
 
@@ -433,16 +433,16 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Caching
 
-* Di mana melakukan cache
+* Di mana cache dipasang
     * [Client caching](../../../README-id.md#client-caching)
     * [CDN caching](../../../README-id.md#cdn-caching)
     * [Web server caching](../../../README-id.md#web-server-caching)
     * [Database caching](../../../README-id.md#database-caching)
     * [Application caching](../../../README-id.md#application-caching)
-* Apa yang di-cache
+* Apa yang disimpan di cache
     * [Caching pada level query database](../../../README-id.md#caching-at-the-database-query-level)
     * [Caching pada level objek](../../../README-id.md#caching-at-the-object-level)
-* Kapan memperbarui cache
+* Kapan cache diperbarui
     * [Cache-aside](../../../README-id.md#cache-aside)
     * [Write-through](../../../README-id.md#write-through)
     * [Write-behind (write-back)](../../../README-id.md#write-behind-write-back)
@@ -470,17 +470,17 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Keamanan
 
-Rujuk [bagian keamanan](../../../README-id.md#security).
+Baca [bagian keamanan](../../../README-id.md#security).
 
 <a id="latency-numbers"></a>
 
 ### Angka latency
 
-Lihat [Angka latency yang harus diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
+Lihat [angka latency yang perlu diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
 
 <a id="ongoing"></a>
 
-### Berkelanjutan
+### Langkah berkelanjutan
 
-* Terus lakukan benchmarking dan monitoring sistem Anda untuk menangani bottleneck saat muncul
+* Terus lakukan benchmark dan pantau sistem untuk mengatasi bottleneck yang muncul
 * Scaling adalah proses iteratif

@@ -8,7 +8,7 @@ title: "Rancang struktur data untuk jejaring sosial"
 
 # Rancang struktur data untuk jejaring sosial
 
-*Catatan: Dokumen ini menautkan langsung ke area relevan yang ada di [topik system design](../../../README-id.md#index-of-system-design-topics) untuk menghindari duplikasi. Rujuk konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatif.*
+*Catatan: Dokumen ini langsung menautkan ke bagian terkait di [topik system design](../../../README-id.md#index-of-system-design-topics) supaya tidak ada pengulangan. Baca konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatifnya.*
 <a id="step-1-outline-use-cases-and-constraints"></a>
 
 ## Langkah 1: Uraikan use case dan constraint
@@ -17,7 +17,7 @@ title: "Rancang struktur data untuk jejaring sosial"
 > Ajukan pertanyaan untuk memperjelas use case dan constraint.
 > Bahas asumsi.
 
-Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisikan beberapa use case dan constraint.
+Karena tidak ada pewawancara yang bisa menjawab pertanyaan klarifikasi, kita tentukan sendiri beberapa use case dan constraint.
 
 <a id="use-cases"></a>
 
@@ -25,10 +25,10 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="well-scope-the-problem-to-handle-only-the-following-use-cases"></a>
 
-#### Kami membatasi masalah hanya untuk menangani use case berikut
+#### Batasi masalah hanya pada use case berikut
 
 * **Pengguna** mencari seseorang dan melihat jalur terpendek ke orang yang dicari
-* **Layanan** memiliki high availability
+* **Layanan** punya high availability
 
 <a id="constraints-and-assumptions"></a>
 
@@ -36,23 +36,23 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="state-assumptions"></a>
 
-#### Nyatakan asumsi
+#### Tetapkan asumsi
 
-* Traffic tidak terdistribusi secara merata
-    * Beberapa pencarian lebih populer daripada yang lain, sementara yang lain hanya dijalankan sekali
+* Traffic tidak tersebar merata
+    * Beberapa pencarian lebih populer daripada yang lain, sedangkan sebagian hanya dijalankan sekali
 * Data graph tidak akan muat di satu mesin
-* Edge graph tidak berbobot
+* Edge pada graph tidak berbobot
 * 100 juta pengguna
 * Rata-rata 50 teman per pengguna
 * 1 miliar pencarian teman per bulan
 
-Latih penggunaan sistem yang lebih tradisional - jangan gunakan solusi khusus graph seperti [GraphQL](http://graphql.org/) atau graph database seperti [Neo4j](https://neo4j.com/)
+Berlatihlah dengan sistem yang lebih tradisional - jangan memakai solusi khusus graph seperti [GraphQL](http://graphql.org/) atau graph database seperti [Neo4j](https://neo4j.com/)
 
 <a id="calculate-usage"></a>
 
-#### Hitung penggunaan
+#### Hitung pemakaian
 
-**Klarifikasi dengan pewawancara Anda apakah Anda sebaiknya menjalankan perhitungan penggunaan back-of-the-envelope.**
+**Tanyakan kepada pewawancara apakah Anda perlu membuat perkiraan kasar (back-of-the-envelope) untuk pemakaian.**
 
 * 5 miliar relasi pertemanan
     * 100 juta pengguna * rata-rata 50 teman per pengguna
@@ -68,24 +68,24 @@ Panduan konversi praktis:
 
 ## Langkah 2: Buat desain tingkat tinggi
 
-> Uraikan desain tingkat tinggi dengan semua komponen penting.
+> Buat garis besar desain tingkat tinggi dengan semua komponen penting.
 
 ![Desain tingkat tinggi struktur data jejaring sosial](../../../assets/diagrams/sdp_id_b099a33d602e32b624af.png)
 
-<span class="diagram-caption" data-diagram="social-graph-step2">Keterangan: Desain awal jejaring sosial: Web Server meneruskan permintaan ke Search API, yang kemudian memanggil User Graph Service. User Graph Service memakai Lookup Service untuk menemukan Person Server yang menyimpan data orang tersebut.</span>
+<span class="diagram-caption" data-diagram="social-graph-step2">Keterangan: Desain awal jejaring sosial: Web Server meneruskan request ke Search API, yang kemudian memanggil User Graph Service. User Graph Service memakai Lookup Service untuk menemukan Person Server yang menyimpan data orang tersebut.</span>
 <a id="step-3-design-core-components"></a>
 
 ## Langkah 3: Rancang komponen inti
 
-> Telusuri detail setiap komponen inti.
+> Bahas detail setiap komponen inti.
 
 <a id="use-case-user-searches-for-someone-and-sees-the-shortest-path-to-the-searched-person"></a>
 
 ### Use case: Pengguna mencari seseorang dan melihat jalur terpendek ke orang yang dicari
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
-Tanpa constraint jutaan pengguna (vertex) dan miliaran relasi pertemanan (edge), kami dapat menyelesaikan tugas jalur terpendek tanpa bobot ini dengan pendekatan BFS umum:
+Tanpa constraint berupa jutaan pengguna (vertex) dan miliaran hubungan pertemanan (edge), kita bisa menyelesaikan masalah jalur terpendek tanpa bobot ini dengan pendekatan BFS umum:
 
 ```python
 class Graph(Graph):
@@ -124,21 +124,21 @@ class Graph(Graph):
         return None
 ```
 
-Kami tidak akan dapat memuat semua pengguna di mesin yang sama, kami perlu melakukan [shard](../../../README-id.md#sharding) pengguna ke beberapa **Person Server** dan mengaksesnya dengan **Lookup Service**.
+Semua pengguna tidak akan muat di mesin yang sama, jadi kita perlu men-[shard](../../../README-id.md#sharding) pengguna ke beberapa **Person Server** dan mengaksesnya lewat **Lookup Service**.
 
 * **Client** mengirim request ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
 * **Web Server** meneruskan request ke server **Search API**
 * Server **Search API** meneruskan request ke **User Graph Service**
 * **User Graph Service** melakukan hal berikut:
-    * Menggunakan **Lookup Service** untuk menemukan **Person Server** tempat info pengguna saat ini disimpan
-    * Menemukan **Person Server** yang sesuai untuk mengambil daftar `friend_ids` pengguna saat ini
-    * Menjalankan pencarian BFS menggunakan pengguna saat ini sebagai `source` dan `friend_ids` pengguna saat ini sebagai id untuk setiap `adjacent_node`
-    * Untuk mendapatkan `adjacent_node` dari id tertentu:
-        * **User Graph Service** akan *kembali* perlu berkomunikasi dengan **Lookup Service** untuk menentukan **Person Server** mana yang menyimpan `adjacent_node` yang cocok dengan id tersebut (potensi optimasi)
+    * Memakai **Lookup Service** untuk mencari **Person Server** tempat info pengguna saat ini disimpan
+    * Menghubungi **Person Server** yang sesuai untuk mengambil daftar `friend_ids` pengguna saat ini
+    * Menjalankan pencarian BFS dengan pengguna saat ini sebagai `source` dan `friend_ids` miliknya sebagai id untuk setiap `adjacent_node`
+    * Untuk memperoleh `adjacent_node` dari id tertentu:
+        * **User Graph Service** perlu *kembali* berkomunikasi dengan **Lookup Service** untuk menentukan **Person Server** mana yang menyimpan `adjacent_node` dengan id itu (ini berpotensi dioptimalkan)
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang sebaiknya Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang sebaiknya Anda tulis**.
 
-**Catatan**: Penanganan error dikecualikan di bawah ini demi kesederhanaan. Tanyakan apakah Anda sebaiknya menulis penanganan error yang tepat.
+**Catatan**: Penanganan error tidak disertakan di bawah ini demi kesederhanaan. Tanyakan apakah Anda perlu menulis penanganan error yang layak.
 
 Implementasi **Lookup Service**:
 
@@ -243,7 +243,7 @@ class UserGraphService(object):
         return None
 ```
 
-Kami akan menggunakan [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
+Kita akan memakai [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
 
 ```
 $ curl https://social.com/api/v1/friend_search?person_id=1234
@@ -269,26 +269,26 @@ Respons:
 },
 ```
 
-Untuk komunikasi internal, kami dapat menggunakan [Remote Procedure Calls](../../../README-id.md#remote-procedure-call-rpc).
+Untuk komunikasi internal, kita bisa memakai [Remote Procedure Call](../../../README-id.md#remote-procedure-call-rpc).
 <a id="step-4-scale-the-design"></a>
 
 ## Langkah 4: Lakukan scaling pada desain
 
-> Identifikasi dan tangani bottleneck, dengan mempertimbangkan constraint.
+> Temukan dan atasi bottleneck berdasarkan constraint yang ada.
 
 ![Desain struktur data jejaring sosial](../../../assets/diagrams/sdp_id_3ddaad49d0e6f990a850.png)
 
-<span class="diagram-caption" data-diagram="cdcv5g7">Keterangan: Query API menerima permintaan dari Web Server dan memanggil User Graph Service. Layanan graf itu memakai Lookup Service untuk menemukan orang, Person Server untuk mengambil data orang, dan Memory Cache untuk mempercepat pembacaan hubungan.</span>
+<span class="diagram-caption" data-diagram="cdcv5g7">Keterangan: Query API menerima request dari Web Server dan memanggil User Graph Service. Layanan graph itu memakai Lookup Service untuk menemukan orang, Person Server untuk mengambil data orang, dan Memory Cache untuk mempercepat pembacaan hubungan.</span>
 
-**Penting: Jangan langsung melompat ke desain final dari desain awal!**
+**Penting: Jangan langsung melompat dari desain awal ke desain akhir!**
 
-Nyatakan bahwa Anda akan 1) **Benchmark/Load Test**, 2) **Profile** untuk mencari bottleneck, 3) menangani bottleneck sambil mengevaluasi alternatif dan trade-off, dan 4) mengulanginya. Lihat [Merancang sistem yang melakukan scaling ke jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
+Jelaskan bahwa Anda akan 1) melakukan **Benchmark/Load Test**, 2) melakukan **Profiling** untuk menemukan bottleneck, 3) mengatasi bottleneck sambil mengevaluasi alternatif dan trade-off, lalu 4) mengulanginya. Lihat [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
 
-Penting untuk membahas bottleneck apa yang mungkin Anda temui dengan desain awal dan bagaimana Anda mungkin menangani masing-masingnya. Misalnya, masalah apa yang ditangani dengan menambahkan **Load Balancer** dengan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** untuk masing-masing?
+Penting untuk membahas bottleneck yang mungkin muncul di desain awal dan cara mengatasinya satu per satu. Misalnya, masalah apa yang teratasi dengan menambahkan **Load Balancer** dan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** masing-masing?
 
-Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani masalah scalability. Load balancer internal tidak ditampilkan untuk mengurangi kerumitan.
+Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi masalah scalability. Load balancer internal tidak ditampilkan supaya diagram tetap sederhana.
 
-*Untuk menghindari pengulangan pembahasan*, rujuk [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatif:
+*Supaya pembahasan tidak berulang*, baca [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatifnya:
 
 * [DNS](../../../README-id.md#domain-name-system)
 * [Load balancer](../../../README-id.md#load-balancer)
@@ -299,23 +299,23 @@ Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-Untuk menangani constraint 400 request baca *rata-rata* per detik (lebih tinggi pada puncak), data orang dapat disajikan dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi waktu respons dan mengurangi traffic ke layanan hilir. Ini bisa sangat berguna bagi orang yang melakukan beberapa pencarian berturut-turut dan bagi orang yang memiliki banyak koneksi. Membaca 1 MB secara berurutan dari memori membutuhkan sekitar 250 mikrodetik, sedangkan membaca dari SSD membutuhkan 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Untuk memenuhi constraint *rata-rata* 400 request baca per detik (lebih tinggi pada jam puncak), data orang bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi waktu respons dan traffic ke layanan downstream. Ini terutama berguna untuk orang yang melakukan beberapa pencarian berturut-turut dan orang yang punya banyak koneksi. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
-Berikut beberapa optimasi lebih lanjut:
+Berikut optimasi lebih lanjut:
 
-* Simpan traversal BFS lengkap atau sebagian untuk mempercepat lookup berikutnya di **Memory Cache**
-* Hitung secara batch saat offline lalu simpan traversal BFS lengkap atau sebagian untuk mempercepat lookup berikutnya di **NoSQL Database**
-* Kurangi perpindahan antarmesin dengan menggabungkan lookup teman yang di-host pada **Person Server** yang sama
-    * [Shard](../../../README-id.md#sharding) **Person Server** berdasarkan lokasi untuk lebih meningkatkan hal ini, karena teman umumnya tinggal lebih dekat satu sama lain
-* Lakukan dua pencarian BFS pada saat yang sama, satu mulai dari sumber, dan satu dari tujuan, lalu gabungkan kedua jalur
-* Mulai pencarian BFS dari orang dengan banyak teman, karena mereka lebih mungkin mengurangi jumlah [derajat pemisahan](https://en.wikipedia.org/wiki/Six_degrees_of_separation) antara pengguna saat ini dan target pencarian
-* Tetapkan batas berdasarkan waktu atau jumlah hop sebelum menanyakan pengguna apakah mereka ingin melanjutkan pencarian, karena pencarian bisa memakan waktu cukup lama dalam beberapa kasus
-* Gunakan **Graph Database** seperti [Neo4j](https://neo4j.com/) atau bahasa query khusus graph seperti [GraphQL](http://graphql.org/) (jika tidak ada constraint yang mencegah penggunaan **Graph Database**)
+* Simpan traversal BFS lengkap atau sebagian di **Memory Cache** untuk mempercepat lookup berikutnya
+* Lakukan komputasi batch secara offline, lalu simpan traversal BFS lengkap atau sebagian di **NoSQL Database** untuk mempercepat lookup berikutnya
+* Kurangi perpindahan antarmesin dengan menggabungkan lookup teman yang berada di **Person Server** yang sama
+    * Lakukan [shard](../../../README-id.md#sharding) pada **Person Server** berdasarkan lokasi untuk peningkatan lebih lanjut, karena teman umumnya tinggal berdekatan
+* Lakukan dua pencarian BFS sekaligus, satu dari sumber dan satu dari tujuan, lalu gabungkan kedua jalurnya
+* Mulai pencarian BFS dari orang yang punya banyak teman, karena lebih mungkin mengurangi jumlah [degrees of separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) antara pengguna saat ini dan orang yang dicari
+* Tetapkan batas berdasarkan waktu atau jumlah hop sebelum menanyakan apakah pengguna ingin melanjutkan pencarian, karena dalam beberapa kasus pencarian bisa memakan waktu cukup lama
+* Pakai **Graph Database** seperti [Neo4j](https://neo4j.com/) atau bahasa query khusus graph seperti [GraphQL](http://graphql.org/) (jika tidak ada constraint yang melarang pemakaian **Graph Database**)
 <a id="additional-talking-points"></a>
 
 ## Poin pembahasan tambahan
 
-> Topik tambahan untuk ditelusuri, tergantung ruang lingkup masalah dan waktu yang tersisa.
+> Topik tambahan yang bisa didalami, tergantung cakupan masalah dan waktu yang tersisa.
 
 <a id="sql-scaling-patterns"></a>
 
@@ -337,16 +337,16 @@ Berikut beberapa optimasi lebih lanjut:
 
 ### Caching
 
-* Di mana melakukan cache
+* Di mana cache dipasang
     * [Client caching](../../../README-id.md#client-caching)
     * [CDN caching](../../../README-id.md#cdn-caching)
     * [Web server caching](../../../README-id.md#web-server-caching)
     * [Database caching](../../../README-id.md#database-caching)
     * [Application caching](../../../README-id.md#application-caching)
-* Apa yang di-cache
+* Apa yang disimpan di cache
     * [Caching pada level query database](../../../README-id.md#caching-at-the-database-query-level)
     * [Caching pada level objek](../../../README-id.md#caching-at-the-object-level)
-* Kapan memperbarui cache
+* Kapan cache diperbarui
     * [Cache-aside](../../../README-id.md#cache-aside)
     * [Write-through](../../../README-id.md#write-through)
     * [Write-behind (write-back)](../../../README-id.md#write-behind-write-back)
@@ -374,17 +374,17 @@ Berikut beberapa optimasi lebih lanjut:
 
 ### Keamanan
 
-Rujuk [bagian keamanan](../../../README-id.md#security).
+Baca [bagian keamanan](../../../README-id.md#security).
 
 <a id="latency-numbers"></a>
 
 ### Angka latency
 
-Lihat [Angka latency yang harus diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
+Lihat [angka latency yang perlu diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
 
 <a id="ongoing"></a>
 
-### Berkelanjutan
+### Langkah berkelanjutan
 
-* Terus lakukan benchmarking dan monitoring sistem Anda untuk menangani bottleneck saat muncul
+* Terus lakukan benchmark dan pantau sistem untuk mengatasi bottleneck yang muncul
 * Scaling adalah proses iteratif

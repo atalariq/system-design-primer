@@ -8,9 +8,9 @@ title: "Rancang timeline dan pencarian Twitter"
 
 # Rancang timeline dan pencarian Twitter
 
-*Catatan: Dokumen ini menautkan langsung ke area relevan yang ada di [topik system design](../../../README-id.md#index-of-system-design-topics) untuk menghindari duplikasi. Rujuk konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatif.*
+*Catatan: Dokumen ini langsung menautkan ke bagian terkait di [topik system design](../../../README-id.md#index-of-system-design-topics) supaya tidak ada pengulangan. Baca konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatifnya.*
 
-**Rancang feed Facebook** dan **Rancang pencarian Facebook** adalah pertanyaan serupa.
+**Rancang feed Facebook** dan **Rancang pencarian Facebook** adalah pertanyaan yang serupa.
 <a id="step-1-outline-use-cases-and-constraints"></a>
 
 ## Langkah 1: Uraikan use case dan constraint
@@ -19,7 +19,7 @@ title: "Rancang timeline dan pencarian Twitter"
 > Ajukan pertanyaan untuk memperjelas use case dan constraint.
 > Bahas asumsi.
 
-Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisikan beberapa use case dan constraint.
+Karena tidak ada pewawancara yang bisa menjawab pertanyaan klarifikasi, kita tentukan sendiri beberapa use case dan constraint.
 
 <a id="use-cases"></a>
 
@@ -27,23 +27,23 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="well-scope-the-problem-to-handle-only-the-following-use-cases"></a>
 
-#### Kami membatasi masalah hanya untuk menangani use case berikut
+#### Batasi masalah hanya pada use case berikut
 
 * **Pengguna** memposting tweet
-    * **Layanan** mendorong tweet ke follower, mengirim push notification dan email
-* **Pengguna** melihat user timeline (aktivitas dari pengguna)
-* **Pengguna** melihat home timeline (aktivitas dari orang yang diikuti pengguna)
+    * **Layanan** mengirimkan tweet ke follower, disertai push notification dan email
+* **Pengguna** melihat user timeline (aktivitas pengguna itu sendiri)
+* **Pengguna** melihat home timeline (aktivitas orang yang diikuti pengguna)
 * **Pengguna** mencari kata kunci
-* **Layanan** memiliki high availability
+* **Layanan** punya high availability
 
 <a id="out-of-scope"></a>
 
 #### Di luar cakupan
 
-* **Layanan** mendorong tweet ke Twitter Firehose dan stream lainnya
+* **Layanan** mengirimkan tweet ke Twitter Firehose dan stream lainnya
 * **Layanan** menyaring tweet berdasarkan pengaturan visibilitas pengguna
-    * Sembunyikan @reply jika pengguna juga tidak mengikuti orang yang dibalas
-    * Hormati pengaturan 'sembunyikan retweet'
+    * Sembunyikan @reply jika pengguna tidak juga mengikuti orang yang dibalas
+    * Patuhi pengaturan 'hide retweets'
 * Analytics
 
 <a id="constraints-and-assumptions"></a>
@@ -52,43 +52,43 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="state-assumptions"></a>
 
-#### Nyatakan asumsi
+#### Tetapkan asumsi
 
 Umum
 
-* Traffic tidak terdistribusi secara merata
-* Memposting tweet seharusnya cepat
-    * Fan out tweet ke semua follower Anda seharusnya cepat, kecuali Anda memiliki jutaan follower
+* Traffic tidak tersebar merata
+* Memposting tweet harus cepat
+    * Fan-out tweet ke semua follower harus cepat, kecuali jika follower Anda jutaan
 * 100 juta pengguna aktif
 * 500 juta tweet per hari atau 15 miliar tweet per bulan
-    * Setiap tweet rata-rata melakukan fanout ke 10 pengiriman
-    * 5 miliar total tweet yang dikirim melalui fanout per hari
-    * 150 miliar tweet yang dikirim melalui fanout per bulan
+    * Rata-rata setiap tweet di-fan-out ke 10 penerima
+    * Total 5 miliar pengiriman tweet lewat fan-out per hari
+    * 150 miliar pengiriman tweet lewat fan-out per bulan
 * 250 miliar request baca per bulan
 * 10 miliar pencarian per bulan
 
 Timeline
 
-* Melihat timeline seharusnya cepat
-* Twitter lebih read-heavy daripada write-heavy
-    * Optimalkan untuk pembacaan tweet yang cepat
-* Ingesting tweet bersifat write-heavy
+* Melihat timeline harus cepat
+* Twitter lebih banyak dibaca daripada ditulis
+    * Optimalkan supaya tweet bisa dibaca dengan cepat
+* Penerimaan tweet didominasi penulisan
 
 Pencarian
 
-* Mencari seharusnya cepat
-* Pencarian bersifat read-heavy
+* Pencarian harus cepat
+* Pencarian didominasi pembacaan
 
 <a id="calculate-usage"></a>
 
-#### Hitung penggunaan
+#### Hitung pemakaian
 
-**Klarifikasi dengan pewawancara Anda apakah Anda sebaiknya menjalankan perhitungan penggunaan back-of-the-envelope.**
+**Tanyakan kepada pewawancara apakah Anda perlu membuat perkiraan kasar (back-of-the-envelope) untuk pemakaian.**
 
 * Ukuran per tweet:
-    * `tweet_id` - 8 bytes
-    * `user_id` - 32 bytes
-    * `text` - 140 bytes
+    * `tweet_id` - 8 byte
+    * `user_id` - 32 byte
+    * `text` - 140 byte
     * `media` - rata-rata 10 KB
     * Total: ~10 KB
 * 150 TB konten tweet baru per bulan
@@ -98,8 +98,8 @@ Pencarian
     * 250 miliar request baca per bulan * (400 request per detik / 1 miliar request per bulan)
 * 6.000 tweet per detik
     * 15 miliar tweet per bulan * (400 request per detik / 1 miliar request per bulan)
-* 60 ribu tweet yang dikirim melalui fanout per detik
-    * 150 miliar tweet yang dikirim melalui fanout per bulan * (400 request per detik / 1 miliar request per bulan)
+* 60 ribu pengiriman tweet lewat fan-out per detik
+    * 150 miliar pengiriman tweet lewat fan-out per bulan * (400 request per detik / 1 miliar request per bulan)
 * 4.000 request pencarian per detik
     * 10 miliar pencarian per bulan * (400 request per detik / 1 miliar request per bulan)
 
@@ -113,7 +113,7 @@ Panduan konversi praktis:
 
 ## Langkah 2: Buat desain tingkat tinggi
 
-> Uraikan desain tingkat tinggi dengan semua komponen penting.
+> Buat garis besar desain tingkat tinggi dengan semua komponen penting.
 
 ![Desain tingkat tinggi Twitter](../../../assets/diagrams/sdp_id_f658301956e39993fc16.png)
 
@@ -122,33 +122,33 @@ Panduan konversi praktis:
 
 ## Langkah 3: Rancang komponen inti
 
-> Telusuri detail setiap komponen inti.
+> Bahas detail setiap komponen inti.
 
 <a id="use-case-user-posts-a-tweet"></a>
 
 ### Use case: Pengguna memposting tweet
 
-Kami dapat menyimpan tweet pengguna sendiri untuk mengisi user timeline (aktivitas dari pengguna) di [relational database](../../../README-id.md#relational-database-management-system-rdbms). Kita sebaiknya membahas [use case dan trade-off antara memilih SQL atau NoSQL](../../../README-id.md#sql-or-nosql).
+Kita bisa menyimpan tweet milik pengguna sendiri di [relational database](../../../README-id.md#relational-database-management-system-rdbms) untuk mengisi user timeline (aktivitas pengguna itu sendiri). Sebaiknya kita membahas [use case dan trade-off antara SQL dan NoSQL](../../../README-id.md#sql-or-nosql).
 
-Mengirim tweet dan membangun home timeline (aktivitas dari orang yang diikuti pengguna) lebih rumit. Fan out tweet ke semua follower (60 ribu tweet yang dikirim melalui fanout per detik) akan membebani [relational database](../../../README-id.md#relational-database-management-system-rdbms) tradisional. Kami kemungkinan ingin memilih data store dengan write cepat seperti **NoSQL database** atau **Memory Cache**. Membaca 1 MB secara berurutan dari memori membutuhkan sekitar 250 mikrodetik, sedangkan membaca dari SSD membutuhkan 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Mengirimkan tweet dan menyusun home timeline (aktivitas orang yang diikuti pengguna) lebih rumit. Fan-out tweet ke semua follower (60 ribu pengiriman tweet per detik) akan membebani [relational database](../../../README-id.md#relational-database-management-system-rdbms) tradisional secara berlebihan. Kemungkinan besar kita perlu memilih data store dengan penulisan cepat seperti **NoSQL database** atau **Memory Cache**. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
-Kami dapat menyimpan media seperti foto atau video di **Object Store**.
+Kita bisa menyimpan media seperti foto atau video di **Object Store**.
 
 * **Client** memposting tweet ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
 * **Web Server** meneruskan request ke server **Write API**
 * **Write API** menyimpan tweet di timeline pengguna pada **SQL database**
 * **Write API** menghubungi **Fan Out Service**, yang melakukan hal berikut:
-    * Meng-query **User Graph Service** untuk menemukan follower pengguna yang tersimpan di **Memory Cache**
-    * Menyimpan tweet di *home timeline follower pengguna* di **Memory Cache**
-        * Operasi O(n): 1.000 follower = 1.000 lookup dan insert
-    * Menyimpan tweet di **Search Index Service** agar pencarian cepat
+    * Meminta daftar follower pengguna, yang disimpan di **Memory Cache**, kepada **User Graph Service**
+    * Menyimpan tweet di *home timeline milik follower pengguna* di **Memory Cache**
+        * Operasi O(n): 1.000 follower = 1.000 lookup dan penyisipan
+    * Menyimpan tweet di **Search Index Service** supaya bisa dicari dengan cepat
     * Menyimpan media di **Object Store**
-    * Menggunakan **Notification Service** untuk mengirim push notification ke follower:
-        * Menggunakan **Queue** (tidak digambarkan) untuk mengirim notifikasi secara asinkron
+    * Memakai **Notification Service** untuk mengirim push notification ke follower:
+        * Memakai **Queue** (tidak digambarkan) untuk mengirim notifikasi secara asinkron
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
-Jika **Memory Cache** kami adalah Redis, kami dapat menggunakan Redis list native dengan struktur berikut:
+Jika **Memory Cache** kita adalah Redis, kita bisa memakai Redis list bawaan dengan struktur berikut:
 
 ```
            tweet n+2                   tweet n+1                   tweet n
@@ -156,9 +156,9 @@ Jika **Memory Cache** kami adalah Redis, kami dapat menggunakan Redis list nativ
 | tweet_id  user_id  meta   | tweet_id  user_id  meta   | tweet_id  user_id  meta   |
 ```
 
-Tweet baru akan ditempatkan di **Memory Cache**, yang mengisi home timeline pengguna (aktivitas dari orang yang diikuti pengguna).
+Tweet baru akan ditaruh di **Memory Cache**, yang mengisi home timeline pengguna (aktivitas orang yang diikuti pengguna).
 
-Kami akan menggunakan [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
+Kita akan memakai [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
 
 ```
 $ curl -X POST --data '{ "user_id": "123", "auth_token": "ABC123", \
@@ -178,18 +178,18 @@ Respons:
 }
 ```
 
-Untuk komunikasi internal, kami dapat menggunakan [Remote Procedure Calls](../../../README-id.md#remote-procedure-call-rpc).
+Untuk komunikasi internal, kita bisa memakai [Remote Procedure Call](../../../README-id.md#remote-procedure-call-rpc).
 
 <a id="use-case-user-views-the-home-timeline"></a>
 
 ### Use case: Pengguna melihat home timeline
 
-* **Client** memposting request home timeline ke **Web Server**
+* **Client** mengirim request home timeline ke **Web Server**
 * **Web Server** meneruskan request ke server **Read API**
 * Server **Read API** menghubungi **Timeline Service**, yang melakukan hal berikut:
-    * Mendapatkan data timeline yang tersimpan di **Memory Cache**, berisi tweet id dan user id - O(1)
-    * Meng-query **Tweet Info Service** dengan [multiget](http://redis.io/commands/mget) untuk memperoleh info tambahan tentang tweet id - O(n)
-    * Meng-query **User Info Service** dengan multiget untuk memperoleh info tambahan tentang user id - O(n)
+    * Mengambil data timeline yang tersimpan di **Memory Cache**, berisi id tweet dan id pengguna - O(1)
+    * Mengirim query ke **Tweet Info Service** dengan [multiget](http://redis.io/commands/mget) untuk memperoleh info tambahan tentang id tweet - O(n)
+    * Mengirim query ke **User Info Service** dengan multiget untuk memperoleh info tambahan tentang id pengguna - O(n)
 
 REST API:
 
@@ -221,11 +221,11 @@ Respons:
 
 ### Use case: Pengguna melihat user timeline
 
-* **Client** memposting request user timeline ke **Web Server**
+* **Client** mengirim request user timeline ke **Web Server**
 * **Web Server** meneruskan request ke server **Read API**
 * **Read API** mengambil user timeline dari **SQL Database**
 
-REST API-nya akan serupa dengan home timeline, hanya saja semua tweet berasal dari pengguna itu sendiri, bukan dari orang yang diikuti pengguna.
+REST API-nya mirip dengan home timeline, hanya saja semua tweet berasal dari pengguna itu sendiri, bukan dari orang yang diikutinya.
 
 <a id="use-case-user-searches-keywords"></a>
 
@@ -234,15 +234,15 @@ REST API-nya akan serupa dengan home timeline, hanya saja semua tweet berasal da
 * **Client** mengirim request pencarian ke **Web Server**
 * **Web Server** meneruskan request ke server **Search API**
 * **Search API** menghubungi **Search Service**, yang melakukan hal berikut:
-    * Mengurai/tokenize query input, menentukan apa yang perlu dicari
+    * Melakukan parsing/tokenisasi pada query input untuk menentukan apa yang perlu dicari
         * Menghapus markup
-        * Memecah teks menjadi term
+        * Memecah teks menjadi beberapa istilah
         * Memperbaiki typo
         * Menormalisasi kapitalisasi
-        * Mengonversi query agar menggunakan operasi boolean
-    * Meng-query **Search Cluster** (yaitu [Lucene](https://lucene.apache.org/)) untuk hasilnya:
-        * [Scatter gather](../../../README-id.md#under-development) ke setiap server di cluster untuk menentukan apakah ada hasil untuk query
-        * Menggabungkan, memberi peringkat, mengurutkan, dan mengembalikan hasil
+        * Mengubah query supaya memakai operasi boolean
+    * Mengirim query ke **Search Cluster** (misalnya [Lucene](https://lucene.apache.org/)) untuk memperoleh hasil:
+        * Melakukan [scatter gather](../../../README-id.md#under-development) ke setiap server di cluster untuk mengetahui apakah ada hasil untuk query itu
+        * Menggabungkan, memeringkat, mengurutkan, lalu mengembalikan hasilnya
 
 REST API:
 
@@ -250,26 +250,26 @@ REST API:
 $ curl https://twitter.com/api/v1/search?query=hello+world
 ```
 
-Responsnya akan serupa dengan home timeline, hanya saja berisi tweet yang cocok dengan query yang diberikan.
+Responsnya mirip dengan home timeline, tetapi berisi tweet yang cocok dengan query yang diberikan.
 <a id="step-4-scale-the-design"></a>
 
 ## Langkah 4: Lakukan scaling pada desain
 
-> Identifikasi dan tangani bottleneck, dengan mempertimbangkan constraint.
+> Temukan dan atasi bottleneck berdasarkan constraint yang ada.
 
 ![Arsitektur timeline dan pencarian Twitter](../../../assets/diagrams/sdp_id_c3a14a67452816f4eebb.png)
 
-<span class="diagram-caption" data-diagram="jrubaf7">Keterangan: Desain akhir Twitter: Client memakai DNS dan CDN untuk konten statis; permintaan dinamis masuk lewat Load Balancer ke Web Server. Web Server memanggil Read API, Write API, dan Search API. Read API memakai Timeline Service, yang mengambil data dari Tweet Info Service dan User Info Service; Write API memakai Fan Out Service, yang memakai User Graph Service; Search API memakai Search Service. Fan Out Service mengisi Notification Service dan Memory Cache, sedangkan Timeline Service juga membaca Memory Cache. Data tersimpan di SQL Read Replicas, SQL Write Master-Slave, dan Object Store.</span>
+<span class="diagram-caption" data-diagram="jrubaf7">Keterangan: Desain akhir Twitter: Client memakai DNS dan CDN untuk konten statis; request dinamis masuk lewat Load Balancer ke Web Server. Web Server memanggil Read API, Write API, dan Search API. Read API memakai Timeline Service, yang mengambil data dari Tweet Info Service dan User Info Service; Write API memakai Fan Out Service, yang memakai User Graph Service; Search API memakai Search Service. Fan Out Service mengisi Notification Service dan Memory Cache, sedangkan Timeline Service juga membaca Memory Cache. Data tersimpan di SQL Read Replicas, SQL Write Master-Slave, dan Object Store.</span>
 
-**Penting: Jangan langsung melompat ke desain final dari desain awal!**
+**Penting: Jangan langsung melompat dari desain awal ke desain akhir!**
 
-Nyatakan bahwa Anda akan 1) **Benchmark/Load Test**, 2) **Profile** untuk mencari bottleneck, 3) menangani bottleneck sambil mengevaluasi alternatif dan trade-off, dan 4) mengulanginya. Lihat [Merancang sistem yang melakukan scaling ke jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
+Jelaskan bahwa Anda akan 1) melakukan **Benchmark/Load Test**, 2) melakukan **Profiling** untuk menemukan bottleneck, 3) mengatasi bottleneck sambil mengevaluasi alternatif dan trade-off, lalu 4) mengulanginya. Lihat [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
 
-Penting untuk membahas bottleneck apa yang mungkin Anda temui dengan desain awal dan bagaimana Anda mungkin menangani masing-masingnya. Misalnya, masalah apa yang ditangani dengan menambahkan **Load Balancer** dengan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** untuk masing-masing?
+Penting untuk membahas bottleneck yang mungkin muncul di desain awal dan cara mengatasinya satu per satu. Misalnya, masalah apa yang teratasi dengan menambahkan **Load Balancer** dan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** masing-masing?
 
-Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani masalah scalability. Load balancer internal tidak ditampilkan untuk mengurangi kerumitan.
+Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi masalah scalability. Load balancer internal tidak ditampilkan supaya diagram tetap sederhana.
 
-*Untuk menghindari pengulangan pembahasan*, rujuk [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatif:
+*Supaya pembahasan tidak berulang*, baca [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatifnya:
 
 * [DNS](../../../README-id.md#domain-name-system)
 * [CDN](../../../README-id.md#content-delivery-network)
@@ -284,38 +284,38 @@ Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-**Fanout Service** adalah potensi bottleneck. Pengguna Twitter dengan jutaan follower bisa memerlukan beberapa menit agar tweet mereka melewati proses fanout. Ini dapat menyebabkan race condition dengan @reply ke tweet, yang dapat kami mitigasi dengan mengurutkan ulang tweet pada waktu penyajian.
+**Fanout Service** berpotensi menjadi bottleneck. Untuk pengguna Twitter dengan jutaan follower, proses fan-out tweet bisa memakan waktu beberapa menit. Ini bisa menyebabkan race condition dengan @reply terhadap tweet itu, yang bisa dikurangi dengan mengurutkan ulang tweet saat disajikan.
 
-Kami juga dapat menghindari fan out tweet dari pengguna dengan banyak follower. Sebagai gantinya, kami dapat mencari tweet untuk pengguna dengan banyak follower, menggabungkan hasil pencarian dengan hasil home timeline pengguna, lalu mengurutkan ulang tweet pada waktu penyajian.
+Kita juga bisa menghindari fan-out tweet dari pengguna yang follower-nya sangat banyak. Sebagai gantinya, kita mencari tweet mereka, menggabungkan hasil pencarian itu dengan home timeline pengguna, lalu mengurutkan ulang tweet saat disajikan.
 
-Optimasi tambahan meliputi:
+Optimasi tambahan antara lain:
 
 * Simpan hanya beberapa ratus tweet untuk setiap home timeline di **Memory Cache**
-* Simpan hanya info home timeline pengguna aktif di **Memory Cache**
-    * Jika pengguna tidak aktif dalam 30 hari terakhir, kami dapat membangun ulang timeline dari **SQL Database**
-        * Query **User Graph Service** untuk menentukan siapa yang diikuti pengguna
+* Simpan hanya info home timeline milik pengguna aktif di **Memory Cache**
+    * Jika pengguna tidak aktif selama 30 hari terakhir, kita bisa menyusun ulang timeline-nya dari **SQL Database**
+        * Tanyakan kepada **User Graph Service** siapa saja yang diikuti pengguna
         * Ambil tweet dari **SQL Database** dan tambahkan ke **Memory Cache**
-* Simpan hanya tweet selama satu bulan di **Tweet Info Service**
+* Simpan hanya tweet satu bulan di **Tweet Info Service**
 * Simpan hanya pengguna aktif di **User Info Service**
-* **Search Cluster** kemungkinan perlu menyimpan tweet di memori agar latency tetap rendah
+* **Search Cluster** kemungkinan besar perlu menyimpan tweet di memori supaya latency tetap rendah
 
-Kami juga ingin menangani bottleneck pada **SQL Database**.
+Kita juga perlu mengatasi bottleneck di **SQL Database**.
 
-Meskipun **Memory Cache** seharusnya mengurangi beban pada database, kecil kemungkinan **SQL Read Replica** saja cukup untuk menangani cache miss. Kami kemungkinan perlu menerapkan pola SQL scaling tambahan.
+Meskipun **Memory Cache** seharusnya mengurangi beban database, kecil kemungkinan **SQL Read Replica** saja cukup untuk menangani cache miss. Kemungkinan besar kita perlu menerapkan pola SQL scaling tambahan.
 
-Volume write yang tinggi akan membebani satu **SQL Write Master-Slave**, yang juga menunjukkan perlunya teknik scaling tambahan.
+Volume penulisan yang tinggi akan membuat satu **SQL Write Master-Slave** kewalahan, sehingga teknik scaling tambahan juga diperlukan.
 
 * [Federation](../../../README-id.md#federation)
 * [Sharding](../../../README-id.md#sharding)
 * [Denormalization](../../../README-id.md#denormalization)
 * [SQL Tuning](../../../README-id.md#sql-tuning)
 
-Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
+Sebaiknya kita juga mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
 <a id="additional-talking-points"></a>
 
 ## Poin pembahasan tambahan
 
-> Topik tambahan untuk ditelusuri, tergantung ruang lingkup masalah dan waktu yang tersisa.
+> Topik tambahan yang bisa didalami, tergantung cakupan masalah dan waktu yang tersisa.
 
 #### NoSQL
 
@@ -327,16 +327,16 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Caching
 
-* Di mana melakukan cache
+* Di mana cache dipasang
     * [Client caching](../../../README-id.md#client-caching)
     * [CDN caching](../../../README-id.md#cdn-caching)
     * [Web server caching](../../../README-id.md#web-server-caching)
     * [Database caching](../../../README-id.md#database-caching)
     * [Application caching](../../../README-id.md#application-caching)
-* Apa yang di-cache
+* Apa yang disimpan di cache
     * [Caching pada level query database](../../../README-id.md#caching-at-the-database-query-level)
     * [Caching pada level objek](../../../README-id.md#caching-at-the-object-level)
-* Kapan memperbarui cache
+* Kapan cache diperbarui
     * [Cache-aside](../../../README-id.md#cache-aside)
     * [Write-through](../../../README-id.md#write-through)
     * [Write-behind (write-back)](../../../README-id.md#write-behind-write-back)
@@ -364,17 +364,17 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Keamanan
 
-Rujuk [bagian keamanan](../../../README-id.md#security).
+Baca [bagian keamanan](../../../README-id.md#security).
 
 <a id="latency-numbers"></a>
 
 ### Angka latency
 
-Lihat [Angka latency yang harus diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
+Lihat [angka latency yang perlu diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
 
 <a id="ongoing"></a>
 
-### Berkelanjutan
+### Langkah berkelanjutan
 
-* Terus lakukan benchmarking dan monitoring sistem Anda untuk menangani bottleneck saat muncul
+* Terus lakukan benchmark dan pantau sistem untuk mengatasi bottleneck yang muncul
 * Scaling adalah proses iteratif

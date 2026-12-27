@@ -13,8 +13,7 @@ title: "Terjemahan"
 
 ## Berkontribusi
 
-Lihat [Panduan Berkontribusi](CONTRIBUTING-id.md).
-<a id="translation-statuses"></a>
+Lihat [Panduan Kontribusi](CONTRIBUTING-id.md). <a id="translation-statuses"></a>
 
 ## Status Terjemahan
 
@@ -24,7 +23,7 @@ Lihat [Panduan Berkontribusi](CONTRIBUTING-id.md).
 
 **Dalam 2 bulan terakhir, tidak ada 1) pekerjaan aktif di fork terjemahan, dan 2) diskusi dari maintainer sebelumnya di thread diskusi.*
 
-Bahasa yang tidak tercantum di sini belum dimulai, [berkontribusi](CONTRIBUTING-id.md)!
+Bahasa yang tidak tercantum di sini belum mulai diterjemahkan. Ayo [berkontribusi](CONTRIBUTING-id.md)!
 
 Bahasa dikelompokkan berdasarkan status dan dicantumkan dalam urutan alfabet.
 ## Live
@@ -73,9 +72,9 @@ Bahasa dikelompokkan berdasarkan status dan dicantumkan dalam urutan alfabet.
 
 **Catatan**:
 
-* Jika Anda dapat berkomitmen menjadi maintainer aktif untuk suatu bahasa, beri tahu kami di thread diskusi untuk bahasa Anda dan perbarui file ini dengan pull request.
-    * Jika Anda tercantum di sini sebagai "Previous Maintainer" tetapi dapat berkomitmen menjadi maintainer aktif, beri tahu kami juga.
-* Lihat [Panduan Berkontribusi](CONTRIBUTING-id.md).
+* Jika Anda bisa berkomitmen menjadi maintainer aktif untuk suatu bahasa, beri tahu kami di thread diskusi untuk bahasa Anda dan perbarui berkas ini dengan pull request.
+    * Jika Anda tercantum di sini sebagai "Previous Maintainer" tetapi bisa berkomitmen menjadi maintainer aktif, beri tahu kami juga.
+* Lihat [Panduan Kontribusi](CONTRIBUTING-id.md).
 
 <a id="-arabic"></a>
 

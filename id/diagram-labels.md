@@ -26,7 +26,7 @@ Keterangan yang sama juga muncul tepat di bawah gambar pada dokumen terkait dan 
     * [Desain akhir Mint.com](#diagram-v5q57vu)
     * [Desain struktur data jejaring sosial](#diagram-cdcv5g7)
     * [Desain key-value store untuk search engine](#diagram-4j99mhe)
-    * [Desain peringkat penjualan Amazon](#diagram-mzexp06)
+    * [Desain sales rank Amazon](#diagram-mzexp06)
     * [Teorema CAP](#diagram-bglmi2u)
     * [Alur resolusi nama DNS](#diagram-ioylj4i)
     * [Content delivery network](#diagram-h9taugi)
@@ -57,10 +57,10 @@ Keterangan yang sama juga muncul tepat di bawah gambar pada dokumen terkait dan 
     * [Desain tingkat tinggi Mint.com](#diagram-mint-step2)
 * **Rancang Pastebin.com**
     * [Desain tingkat tinggi Pastebin](#diagram-pastebin-step2)
-* **Rancang key-value store**
+* **Rancang key-value cache**
     * [Desain tingkat tinggi key-value store](#diagram-query-cache-step2)
-* **Rancang peringkat penjualan**
-    * [Desain tingkat tinggi peringkat penjualan](#diagram-sales-rank-step2)
+* **Rancang fitur sales rank Amazon**
+    * [Desain tingkat tinggi sales rank](#diagram-sales-rank-step2)
 * **Scaling ke jutaan pengguna di AWS**
     * [Desain awal sistem yang melakukan scaling](#diagram-scaling-aws-step2)
     * [Scaling tahap satu: pisahkan database dan object store](#diagram-scaling-aws-stage1)
@@ -84,14 +84,14 @@ Keterangan yang sama juga muncul tepat di bawah gambar pada dokumen terkait dan 
 
 ![Arsitektur akhir pada skala besar](../../images/jj3A5N8.png)
 
-Keterangan: Arsitektur akhir latihan scaling: Client memakai DNS dan dilayani CDN untuk konten statis; permintaan dinamis masuk lewat Load Balancer ke Web Server. Jalur tulis memakai Write API dan Write API Async dengan bantuan Queue serta Worker Service; jalur baca memakai Read API dan Memory Cache. Penyimpanan mencakup NoSQL, SQL Write Master-Slave, SQL Read Replicas, dan Object Store. Dua shard Customers A-M SQL serta Customers N-Z SQL menunjukkan Sharding, sedangkan Customers SQL dan Products SQL menunjukkan Federation.
+Keterangan: Arsitektur akhir latihan scaling: Client memakai DNS dan dilayani CDN untuk konten statis; request dinamis masuk lewat Load Balancer ke Web Server. Jalur tulis memakai Write API dan Write API Async dengan bantuan Queue serta Worker Service; jalur baca memakai Read API dan Memory Cache. Penyimpanan mencakup NoSQL, SQL Write Master-Slave, SQL Read Replicas, dan Object Store. Dua shard Customers A-M SQL serta Customers N-Z SQL menunjukkan Sharding, sedangkan Customers SQL dan Products SQL menunjukkan Federation.
 
 * Berkas gambar: images/jj3A5N8.png
 * SHA-256: 963c16b9d49f788d04bbe0ed2d74de50e438a47426e37fe9393a416121970686
 * Ukuran: 1234 x 1666 piksel
 * Rujukan berkas: ../../../assets/diagrams/sdp_id_963c16b9d49f788d04bb.png, images/jj3A5N8.png
 * Media Anki: _sdp_id_963c16b9d49f788d04bb.png
-* Muncul di: [The System Design Primer](../../README-id.html); [Rancang sistem yang dapat menangani jutaan pengguna di AWS](../../README-id.html#design-a-system-that-scales-to-millions-of-users-on-aws); [Users+++++](../../solutions/system_design/scaling_aws/README-id.html)
+* Muncul di: [The System Design Primer](../../README-id.html); [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../../README-id.html#design-a-system-that-scales-to-millions-of-users-on-aws); [Users+++++](../../solutions/system_design/scaling_aws/README-id.html)
 
 **Label teknis yang dipertahankan:** Client, DNS, CDN, Load Balancer, Web Server, Worker Service, Queue, Write API Async, Write API, Read API, Memory Cache, NoSQL, SQL Write Master-Slave, SQL Read Replicas, Object Store, Customers A-M SQL, Customers N-Z SQL, Customers SQL, Products SQL, Sharding, Federation
 
@@ -117,10 +117,10 @@ Keterangan: Dua tangkapan layar aplikasi Anki yang menampilkan kartu dari deck S
 | Not all data is present. Do not resend. | Tidak semua data tersedia. Jangan kirim ulang. |
 | Source: How to make a multiplayer game | Sumber: How to make a multiplayer game |
 | UDP is connectionless. Datagrams (analogous to packets) are guaranteed only at the datagram level. | UDP bersifat connectionless. Datagram, yang serupa dengan paket, hanya dijamin pada tingkat datagram. |
-| Datagrams might reach their destination out of order or not at all. UDP does not support congestion control. | Datagram dapat tiba tidak berurutan atau tidak tiba sama sekali. UDP tidak mendukung congestion control. |
+| Datagrams might reach their destination out of order or not at all. UDP does not support congestion control. | Datagram bisa tiba tidak berurutan atau tidak tiba sama sekali. UDP tidak mendukung congestion control. |
 | Without the guarantees that TCP support, UDP is generally more efficient. | Tanpa jaminan yang dimiliki TCP, UDP umumnya lebih efisien. |
-| UDP can broadcast, sending datagrams to all devices on the subnet. | UDP dapat melakukan broadcast, yaitu mengirim datagram ke semua perangkat di subnet. |
-| This is useful with DHCP because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address. | Ini berguna pada DHCP karena client belum menerima alamat IP, sehingga TCP tidak dapat mengalirkan data tanpa alamat tersebut. |
+| UDP can broadcast, sending datagrams to all devices on the subnet. | UDP bisa melakukan broadcast, yaitu mengirim datagram ke semua perangkat di subnet. |
+| This is useful with DHCP because the client has not yet received an IP address, thus preventing a way for TCP to stream without the IP address. | Ini berguna pada DHCP karena client belum menerima alamat IP, sehingga TCP tidak bisa mengalirkan data tanpa alamat tersebut. |
 | UDP is less reliable but works well in real time use cases such as VoIP, video chat, streaming, and realtime gaming. | UDP kurang andal tetapi cocok untuk penggunaan real time seperti VoIP, video chat, streaming, dan game real time. |
 | Outline a high level design with all important components. | Uraikan desain tingkat tinggi dengan semua komponen penting. |
 
@@ -154,7 +154,7 @@ Keterangan: Dua tangkapan layar aplikasi Anki untuk deck Coding: satu kartu beri
 
 ![Arsitektur timeline dan pencarian Twitter](../../images/jrUBAF7.png)
 
-Keterangan: Desain akhir Twitter: Client memakai DNS dan CDN untuk konten statis; permintaan dinamis masuk lewat Load Balancer ke Web Server. Web Server memanggil Read API, Write API, dan Search API. Read API memakai Timeline Service, yang mengambil data dari Tweet Info Service dan User Info Service; Write API memakai Fan Out Service, yang memakai User Graph Service; Search API memakai Search Service. Fan Out Service mengisi Notification Service dan Memory Cache, sedangkan Timeline Service juga membaca Memory Cache. Data tersimpan di SQL Read Replicas, SQL Write Master-Slave, dan Object Store.
+Keterangan: Desain akhir Twitter: Client memakai DNS dan CDN untuk konten statis; request dinamis masuk lewat Load Balancer ke Web Server. Web Server memanggil Read API, Write API, dan Search API. Read API memakai Timeline Service, yang mengambil data dari Tweet Info Service dan User Info Service; Write API memakai Fan Out Service, yang memakai User Graph Service; Search API memakai Search Service. Fan Out Service mengisi Notification Service dan Memory Cache, sedangkan Timeline Service juga membaca Memory Cache. Data tersimpan di SQL Read Replicas, SQL Write Master-Slave, dan Object Store.
 
 * Berkas gambar: images/jrUBAF7.png
 * SHA-256: c3a14a67452816f4eebb9f506324b3977810887900948a37558d8dac047db287
@@ -199,7 +199,7 @@ Keterangan: Peta belajar System Design Topics: Short, Medium, dan Long mengarah 
 
 ![Arsitektur akhir Pastebin](../../images/4edXG0T.png)
 
-Keterangan: Alur desain akhir Pastebin: Client diarahkan oleh DNS dan dilayani CDN, lalu Load Balancer meneruskan permintaan ke Web Server. Web Server melayani Write API dan Read API; Analytics mengolah log secara batch. Read API memakai Memory Cache, sedangkan data permanen tersebar ke SQL Write Master-Slave, SQL Read Replicas, SQL Analytics, dan Object Store.
+Keterangan: Alur desain akhir Pastebin: Client diarahkan oleh DNS dan dilayani CDN, lalu Load Balancer meneruskan request ke Web Server. Web Server melayani Write API dan Read API; Analytics mengolah log secara batch. Read API memakai Memory Cache, sedangkan data permanen tersebar ke SQL Write Master-Slave, SQL Read Replicas, SQL Analytics, dan Object Store.
 
 * Berkas gambar: images/4edXG0T.png
 * SHA-256: a978d3792ad7088935f8fff137cc38392ee6f547b5e7c06f0bc4e99e0cd6fcc0
@@ -255,7 +255,7 @@ Keterangan: Desain akhir Mint.com: Web Server memanggil Accounts API dan Read AP
 
 ![Desain struktur data jejaring sosial](../../images/cdCv5g7.png)
 
-Keterangan: Query API menerima permintaan dari Web Server dan memanggil User Graph Service. Layanan graf itu memakai Lookup Service untuk menemukan orang, Person Server untuk mengambil data orang, dan Memory Cache untuk mempercepat pembacaan hubungan.
+Keterangan: Query API menerima request dari Web Server dan memanggil User Graph Service. Layanan graph itu memakai Lookup Service untuk menemukan orang, Person Server untuk mengambil data orang, dan Memory Cache untuk mempercepat pembacaan hubungan.
 
 * Berkas gambar: images/cdCv5g7.png
 * SHA-256: 3ddaad49d0e6f990a85005d48d1bac2f7f3a0b669398fe6730f2831310def2eb
@@ -272,7 +272,7 @@ Keterangan: Query API menerima permintaan dari Web Server dan memanggil User Gra
 
 ![Desain key-value store untuk search engine](../../images/4j99mhe.png)
 
-Keterangan: Client melakukan lookup DNS, lalu permintaan masuk lewat Load Balancer dan Web Server ke Query API. Query API memakai Memory Cache dan meneruskan pencarian ke Reverse Index Service serta Document Service. Reverse Index Service mengembalikan daftar dokumen yang cocok, lalu Document Service menyusun isi dokumen itu.
+Keterangan: Client melakukan lookup DNS, lalu request masuk lewat Load Balancer dan Web Server ke Query API. Query API memakai Memory Cache dan meneruskan pencarian ke Reverse Index Service serta Document Service. Reverse Index Service mengembalikan daftar dokumen yang cocok, lalu Document Service menyusun isi dokumen itu.
 
 * Berkas gambar: images/4j99mhe.png
 * SHA-256: 0add63466555e5b378d54b0a223b010dd35930a0b536b93ceb73dee80cb334e0
@@ -283,20 +283,20 @@ Keterangan: Client melakukan lookup DNS, lalu permintaan masuk lewat Load Balanc
 
 **Label teknis yang dipertahankan:** Client, DNS, Load Balancer, Web Server, Query API, Reverse Index Service, Document Service, Memory Cache
 
-### Desain peringkat penjualan Amazon
+### Desain sales rank Amazon
 
 <a id="diagram-mzexp06"></a>
 
-![Desain peringkat penjualan Amazon](../../images/MzExP06.png)
+![Desain sales rank Amazon](../../images/MzExP06.png)
 
-Keterangan: Desain akhir fitur peringkat penjualan: Web Server melayani Sales API dan Read API, dengan Sales Rank Service menghitung peringkat. Memory Cache mempercepat pembacaan, sedangkan data disimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store.
+Keterangan: Desain akhir fitur sales rank: Web Server melayani Sales API dan Read API, dengan Sales Rank Service menghitung peringkat. Memory Cache mempercepat pembacaan, sedangkan data disimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store.
 
 * Berkas gambar: images/MzExP06.png
 * SHA-256: b8db8707b6e52e4b89aeb118c3dd3f8c2634d4be3bc0bc60a3d58e8b69146428
 * Ukuran: 924 x 1376 piksel
 * Rujukan berkas: ../../../assets/diagrams/sdp_id_b8db8707b6e52e4b89ae.png, images/MzExP06.png
 * Media Anki: _sdp_id_b8db8707b6e52e4b89ae.png
-* Muncul di: [Rancang fitur peringkat penjualan berdasarkan kategori milik Amazon](../../README-id.html#design-amazons-sales-ranking-by-category-feature); [Langkah 4: Lakukan scaling pada desain](../../solutions/system_design/sales_rank/README-id.html#step-4-scale-the-design)
+* Muncul di: [Rancang fitur sales rank Amazon berdasarkan kategori](../../README-id.html#design-amazons-sales-ranking-by-category-feature); [Langkah 4: Lakukan scaling pada desain](../../solutions/system_design/sales_rank/README-id.html#step-4-scale-the-design)
 
 **Label teknis yang dipertahankan:** Client, DNS, CDN, Load Balancer, Web Server, Sales API, Read API, Sales Rank Service, Memory Cache, SQL Write Master-Slave, SQL Read Replicas, Object Store
 
@@ -306,7 +306,7 @@ Keterangan: Desain akhir fitur peringkat penjualan: Web Server melayani Sales AP
 
 ![Teorema CAP](../../images/bgLMI2u.png)
 
-Keterangan: Teorema CAP menyatakan bahwa sistem terdistribusi hanya dapat memenuhi dua dari tiga jaminan: Consistency, Availability, dan Partition Tolerance. Sketsa menunjukkan dua node N1 dan N2: pada Consistency keduanya memegang nilai x yang sama, pada Availability keduanya menjawab permintaan, dan pada Partition Tolerance hubungan antar-node terputus; dalam definisi CAP, sistem harus tetap beroperasi saat itu terjadi.
+Keterangan: Teorema CAP menyatakan bahwa sistem terdistribusi hanya bisa memenuhi dua dari tiga jaminan: Consistency, Availability, dan Partition Tolerance. Sketsa menunjukkan dua node N1 dan N2: pada Consistency keduanya memegang nilai x yang sama, pada Availability keduanya menjawab request, dan pada Partition Tolerance hubungan antar-node terputus; dalam definisi CAP, sistem harus tetap beroperasi saat itu terjadi.
 
 * Berkas gambar: images/bgLMI2u.png
 * SHA-256: 6e2f3dbae2f0a3ccef4c10ac61de24337cefa111a7f7ca481e0b4aaf75e39bfa
@@ -340,7 +340,7 @@ Keterangan: Client meminta alamat untuk www.google.com. ISP DNS Server belum men
 | I need directions to www.google.com | Saya butuh petunjuk arah ke www.google.com |
 | That domain is not in my server. I will ask another DNS Server | Domain itu tidak ada di server saya. Saya akan bertanya ke DNS Server lain |
 | That's in my cache, it maps to: 173.194.115.96 | Itu ada di cache saya, dipetakan ke: 173.194.115.96 |
-| Great, I put that in my cache in case I get another request | Bagus, saya simpan di cache kalau ada permintaan lain |
+| Great, I put that in my cache in case I get another request | Bagus, saya simpan di cache kalau ada request lain |
 | Great, now I know how to get to www.google.com | Bagus, sekarang saya tahu cara mencapai www.google.com |
 
 ### Content delivery network
@@ -349,7 +349,7 @@ Keterangan: Client meminta alamat untuk www.google.com. ISP DNS Server belum men
 
 ![Content delivery network](../../images/h9TAuGI.jpg)
 
-Keterangan: Content delivery network: server asal di tengah mengirimkan konten ke edge server yang tersebar di banyak wilayah. Setiap edge server melayani client di sekitarnya, sehingga permintaan konten tidak selalu harus menempuh perjalanan jauh ke server asal.
+Keterangan: Content delivery network: server asal di tengah mengirimkan konten ke edge server yang tersebar di banyak wilayah. Setiap edge server melayani client di sekitarnya, sehingga request konten tidak selalu harus menempuh perjalanan jauh ke server asal.
 
 * Berkas gambar: images/h9TAuGI.jpg
 * SHA-256: cdfefab29aa6779051209ac1cb1696b6b2ce5634fd9f09e7f76a5cac34c0cd20
@@ -364,7 +364,7 @@ Keterangan: Content delivery network: server asal di tengah mengirimkan konten k
 
 ![Load balancer dan worker pool](../../images/h81n9iK.png)
 
-Keterangan: Dispatcher menerima request dari Client, memilih satu Worker di Worker Pool, menunggu jawabannya, lalu meneruskan jawaban itu ke Client. Pemilihan worker dapat memakai Random, Round robin, Least busy, Sticky session atau cookies, maupun berdasarkan parameter request.
+Keterangan: Dispatcher menerima request dari Client, memilih satu Worker di Worker Pool, menunggu jawabannya, lalu meneruskan jawaban itu ke Client. Pemilihan worker bisa memakai Random, Round robin, Least busy, Sticky session atau cookies, maupun berdasarkan parameter request.
 
 * Berkas gambar: images/h81n9iK.png
 * SHA-256: 6d9d7104fcf2f1a673133040203d84f9a4bf81295d2f46964262b20bf5a6fe8e
@@ -387,7 +387,7 @@ Keterangan: Dispatcher menerima request dari Client, memilih satu Worker di Work
 
 ![Reverse proxy](../../images/n41Azff.png)
 
-Keterangan: Permintaan dari Internet masuk ke Proxy yang mewakili example.com, lalu diteruskan ke Web server di dalam internal network. Dari luar hanya Proxy yang terlihat; Web server berada di internal network.
+Keterangan: Request dari Internet masuk ke Proxy yang mewakili example.com, lalu diteruskan ke Web server di dalam internal network. Dari luar hanya Proxy yang terlihat; Web server berada di internal network.
 
 * Berkas gambar: images/n41Azff.png
 * SHA-256: ad98e630b154f666cbf52d731e230bfa1c9d4f7450b8e572a9eb164466272523
@@ -404,7 +404,7 @@ Keterangan: Permintaan dari Internet masuk ke Proxy yang mewakili example.com, l
 
 ![Application layer](../../images/yB5SYwm.png)
 
-Keterangan: Request melewati Load Balancer yang membaginya ke beberapa Web Server. Setiap Web Server memanggil Platform Server, lalu Platform Server membaca atau menulis ke salah satu Database. Lapisan aplikasi dan platform dipisahkan agar tiap bagian dapat diskalakan sendiri.
+Keterangan: Request melewati Load Balancer yang membaginya ke beberapa Web Server. Setiap Web Server memanggil Platform Server, lalu Platform Server membaca atau menulis ke salah satu Database. Lapisan aplikasi dan platform dipisahkan supaya tiap bagian bisa di-scale sendiri.
 
 * Berkas gambar: images/yB5SYwm.png
 * SHA-256: 7ad1157d587eeb590e7a7935df3d29d5ac34b28ccc6e1f344b8b359c0abb7515
@@ -472,7 +472,7 @@ Keterangan: Masing-masing Client membaca dan menulis ke salah satu Master. Kedua
 
 ![Federation](../../images/U3qV33e.png)
 
-Keterangan: Federation memecah data menurut fungsi ke database terpisah: Forums DB, Users DB, dan Products DB. Masing-masing memiliki master (M), slave (S), dan read replica (R) sendiri, sehingga tiap kelompok dapat diskala dan dikelola secara terpisah.
+Keterangan: Federation memecah data menurut fungsi ke database terpisah: Forums DB, Users DB, dan Products DB. Masing-masing punya master (M), slave (S), dan read replica (R) sendiri, sehingga tiap kelompok bisa di-scale dan dikelola secara terpisah.
 
 * Berkas gambar: images/U3qV33e.png
 * SHA-256: 19b6a7aa257fcffb784601ec0e7b6c2f7b3c5219f42af2ee4e86e80914ee4e26
@@ -523,7 +523,7 @@ Keterangan: Contoh struktur wide column store: super column family companies mem
 
 ![Graph database](../../images/fNcl65g.png)
 
-Keterangan: Graf memuat node Alice, Bob, dan grup Chess beserta edge berlabel knows dan is_member. Dua edge lain berlabel Members, kemungkinan salah ketik untuk is_member pada sumber asli. Edge dapat menyimpan properti seperti Id dan Since, sehingga hubungan ikut menjadi bagian dari model data.
+Keterangan: Graph memuat node Alice, Bob, dan grup Chess beserta edge berlabel knows dan is_member. Dua edge lain berlabel Members, kemungkinan salah ketik untuk is_member pada sumber asli. Edge bisa menyimpan properti seperti Id dan Since, sehingga hubungan ikut menjadi bagian dari model data.
 
 * Berkas gambar: images/fNcl65g.png
 * SHA-256: a7e3445cb70756d849a845c044aea3bff030b748082386331018427cb87a31e8
@@ -585,7 +585,7 @@ Keterangan: Dispatcher memeriksa Cache lebih dahulu. Jika hasilnya ada, hasil it
 
 ![Cache-aside](../../images/ONjORqk.png)
 
-Keterangan: Client membaca dari Cache; bila data tidak ada di sana, Client membaca dari Storage. Aplikasi lalu menyimpan hasilnya ke Cache agar permintaan berikutnya dapat dilayani lebih cepat.
+Keterangan: Client membaca dari Cache; bila data tidak ada di sana, Client membaca dari Storage. Aplikasi lalu menyimpan hasilnya ke Cache supaya request berikutnya bisa dilayani lebih cepat.
 
 * Berkas gambar: images/ONjORqk.png
 * SHA-256: f8baa030832f403c4b4a9d91c7b8c404b02a8e0e5c3aa4078d141c0f4ce58ace
@@ -649,7 +649,7 @@ Keterangan: Alur write-behind mengikuti urutan pada gambar: User menulis ke Cach
 
 ![Refresh-ahead](../../images/kxtjqgE.png)
 
-Keterangan: Cache menyajikan data ke Client dan memperbarui entry sebelum kedaluwarsa dengan membaca ulang dari Storage. Garis putus-putus menandai pembaruan proaktif itu, sehingga permintaan berikutnya tidak perlu menunggu cache miss.
+Keterangan: Cache menyajikan data ke Client dan memperbarui entry sebelum kedaluwarsa dengan membaca ulang dari Storage. Garis putus-putus menandai pembaruan proaktif itu, sehingga request berikutnya tidak perlu menunggu cache miss.
 
 * Berkas gambar: images/kxtjqgE.png
 * SHA-256: 920751970586291bddd8db82ffb37f40447fd7fd81e4a1b54d1e37e10b14b1c9
@@ -666,7 +666,7 @@ Keterangan: Cache menyajikan data ke Client dan memperbarui entry sebelum kedalu
 
 ![Alur asynchronism dengan message queue](../../images/54GYsSx.png)
 
-Keterangan: Request masuk ke Web Server. Web Server menulis ke Database dan mengirim pesan ke Message Queue; Queue Consumer mengambil pesan dari antrean lalu memperbarui Database. Pola ini memisahkan pekerjaan lambat dari jalur permintaan yang menunggu jawaban.
+Keterangan: Request masuk ke Web Server. Web Server menulis ke Database dan mengirim pesan ke Message Queue; Queue Consumer mengambil pesan dari queue lalu memperbarui Database. Pola ini memisahkan pekerjaan lambat dari jalur request yang menunggu jawaban.
 
 * Berkas gambar: images/54GYsSx.png
 * SHA-256: b975ef346a0935ca296e6efdb06b77f96b0499bab50e6d394105f340789e39fa
@@ -697,12 +697,12 @@ Keterangan: Tabel model OSI dari lapisan Application (7) sampai Physical (1), be
 | Teks asli | Terjemahan |
 | --- | --- |
 | Serves as the window for users and application processes to access the network services. | Menjadi jendela bagi pengguna dan proses aplikasi untuk mengakses layanan jaringan. |
-| Formats the data to be presented to the Application layer. It can be viewed as the Translator for the network. | Memformat data agar dapat disajikan ke lapisan Application; dapat dianggap sebagai penerjemah bagi jaringan. |
+| Formats the data to be presented to the Application layer. It can be viewed as the Translator for the network. | Memformat data supaya bisa disajikan ke lapisan Application; bisa dianggap sebagai penerjemah bagi jaringan. |
 | Allows session establishment between processes running on different stations. | Memungkinkan pembentukan sesi antara proses yang berjalan di station berbeda. |
 | Ensures that messages are delivered error-free, in sequence, and with no losses or duplications. | Memastikan pesan terkirim tanpa error, berurutan, dan tanpa kehilangan atau duplikasi. |
 | Controls the operations of the subnet, deciding which physical path the data takes. | Mengendalikan operasi subnet dan menentukan jalur fisik yang ditempuh data. |
-| Provides error-free transfer of data frames from one node to another over the Physical layer. | Menyediakan transfer frame data tanpa error dari satu node ke node lain melalui lapisan Physical. |
-| Concerned with the transmission and reception of the unstructured raw bit stream over the physical medium. | Menangani transmisi dan penerimaan aliran bit mentah yang tidak terstruktur melalui media fisik. |
+| Provides error-free transfer of data frames from one node to another over the Physical layer. | Menyediakan transfer frame data tanpa error dari satu node ke node lain lewat lapisan Physical. |
+| Concerned with the transmission and reception of the unstructured raw bit stream over the physical medium. | Menangani transmisi dan penerimaan aliran bit mentah yang tidak terstruktur lewat media fisik. |
 | Host to Host, Flow Control | Host ke host, kontrol aliran |
 | Packets (letter, contains IP address) | Paket (berisi alamat IP) |
 | Frames (envelopes, contains MAC address) | Frame (berisi alamat MAC) |
@@ -733,16 +733,16 @@ Keterangan: Tabel model OSI dari lapisan Application (7) sampai Physical (1), be
 | Transport (4) | Transport (4) — lapisan transport |
 | Message segmentation | Segmentasi pesan |
 | Message acknowledgment | Acknowledgment pesan |
-| Message traffic control | Kontrol lalu lintas pesan |
+| Message traffic control | Kontrol traffic pesan |
 | Session multiplexing | Multiplexing sesi |
 | Network (3) | Network (3) — lapisan jaringan |
-| Subnet traffic control | Kontrol lalu lintas subnet |
+| Subnet traffic control | Kontrol traffic subnet |
 | Frame fragmentation | Fragmentasi frame |
 | Logical-physical address mapping | Pemetaan alamat logis ke fisik |
 | Subnet usage accounting | Akuntansi penggunaan subnet |
 | Data Link (2) | Data Link (2) — lapisan data link |
 | Establishes and terminates the logical link between nodes | Membentuk dan mengakhiri tautan logis antar-node |
-| Frame traffic control | Kontrol lalu lintas frame |
+| Frame traffic control | Kontrol traffic frame |
 | Frame sequencing | Pengurutan frame |
 | Frame acknowledgment | Acknowledgment frame |
 | Frame delimiting | Pembatasan frame |
@@ -865,7 +865,7 @@ Keterangan: Arsitektur timeline Twitter: Write API meneruskan pekerjaan ke Inges
 
 ![Desain tingkat tinggi Mint.com](../../assets/diagrams/sdp_id_93123bfb16cd645cf105.png)
 
-Keterangan: Desain awal Mint.com: Client memanggil Web Server, yang meneruskan permintaan ke Accounts API. Accounts API menaruh job ekstraksi ke Queue, lalu Transaction Extraction Service mengambilnya dan memakai Category Service, Budget Service, serta Notification Service. Data disimpan di satu SQL dan satu Object Store.
+Keterangan: Desain awal Mint.com: Client memanggil Web Server, yang meneruskan request ke Accounts API. Accounts API menaruh job ekstraksi ke Queue, lalu Transaction Extraction Service mengambilnya dan memakai Category Service, Budget Service, serta Notification Service. Data disimpan di satu SQL dan satu Object Store.
 
 * Berkas gambar: assets/diagrams/sdp_id_93123bfb16cd645cf105.png
 * SHA-256: 93123bfb16cd645cf1057c1b179f4b306402079b2a684f3844ac8061ba8b48ca
@@ -884,7 +884,7 @@ Keterangan: Desain awal Mint.com: Client memanggil Web Server, yang meneruskan p
 
 ![Desain tingkat tinggi Pastebin](../../assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png)
 
-Keterangan: Desain awal Pastebin: Client memanggil Web Server, yang meneruskan permintaan ke Write API dan Read API. Analytics mengolah log Web Server secara batch, bukan berada di jalur permintaan. Penyimpanan masih berupa satu basis data SQL dan satu Object Store.
+Keterangan: Desain awal Pastebin: Client memanggil Web Server, yang meneruskan request ke Write API dan Read API. Analytics mengolah log Web Server secara batch, bukan berada di jalur request. Penyimpanan masih berupa satu database SQL dan satu Object Store.
 
 * Berkas gambar: assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png
 * SHA-256: 64cfcc1b99fa41050fc9c8cc6e59cb028f253c2364ec668f7f4ec97c43563af6
@@ -895,7 +895,7 @@ Keterangan: Desain awal Pastebin: Client memanggil Web Server, yang meneruskan p
 
 **Label teknis yang dipertahankan:** Client, Web Server, Write API, Read API, Analytics, SQL, Object Store
 
-## Rancang key-value store
+## Rancang key-value cache
 
 ### Desain tingkat tinggi key-value store
 
@@ -914,15 +914,15 @@ Keterangan: Desain awal key-value store: Client memanggil Web Server, yang mener
 
 **Label teknis yang dipertahankan:** Client, Web Server, Query API, Reverse Index Service, Document Service, Memory Cache
 
-## Rancang peringkat penjualan
+## Rancang fitur sales rank Amazon
 
-### Desain tingkat tinggi peringkat penjualan
+### Desain tingkat tinggi sales rank
 
 <a id="diagram-sales-rank-step2"></a>
 
-![Desain tingkat tinggi peringkat penjualan](../../assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png)
+![Desain tingkat tinggi sales rank](../../assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png)
 
-Keterangan: Desain awal fitur peringkat penjualan: Client memanggil Web Server, yang melayani Sales API dan Read API. Sales Rank Service menghitung peringkat; log penjualan mentah disimpan di Object Store, sedangkan hasil peringkat ditulis ke SQL.
+Keterangan: Desain awal fitur sales rank: Client memanggil Web Server, yang melayani Sales API dan Read API. Sales Rank Service menghitung peringkat; log penjualan mentah disimpan di Object Store, sedangkan hasil peringkat ditulis ke SQL.
 
 * Berkas gambar: assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png
 * SHA-256: e826f36a2e6f5b10a46c3489f04144553e547d5d5a1e8d149b6321d289d200c0
@@ -958,7 +958,7 @@ Keterangan: Titik awal latihan scaling AWS: hanya ada Client, DNS, dan satu Web 
 
 ![Scaling tahap satu: pisahkan database dan object store](../../assets/diagrams/sdp_id_fcc27a244313dedf4fab.png)
 
-Keterangan: Tahap pertama memindahkan penyimpanan keluar dari kotak web server: Web Server memakai SQL dan Object Store yang dikelola terpisah. Setiap komponen masih satu instans, jadi belum ada redundansi.
+Keterangan: Tahap pertama memindahkan penyimpanan keluar dari web server: Web Server memakai SQL dan Object Store yang dikelola terpisah. Setiap komponen masih satu instance, jadi belum ada redundansi.
 
 * Berkas gambar: assets/diagrams/sdp_id_fcc27a244313dedf4fab.png
 * SHA-256: fcc27a244313dedf4fabebc5cdba691a96e64412bace8161f54ed315b78a9d2a
@@ -992,7 +992,7 @@ Keterangan: Tahap kedua memisahkan jalur baca dan tulis: Load Balancer berada di
 
 ![Scaling tahap tiga: cache dan read replica](../../assets/diagrams/sdp_id_67c846a1b3ebb758802e.png)
 
-Keterangan: Karena beban didominasi pembacaan, tahap ketiga menambahkan Memory Cache dan SQL Read Replicas. Read API kini dapat mengambil data dari cache atau replica, sehingga master tidak menanggung seluruh lalu lintas baca.
+Keterangan: Karena beban didominasi pembacaan, tahap ketiga menambahkan Memory Cache dan SQL Read Replicas. Read API kini bisa mengambil data dari cache atau replica, sehingga master tidak menanggung seluruh traffic baca.
 
 * Berkas gambar: assets/diagrams/sdp_id_67c846a1b3ebb758802e.png
 * SHA-256: 67c846a1b3ebb758802ec58f66baf3160997060810b24b9070860bd519e63b45
@@ -1009,7 +1009,7 @@ Keterangan: Karena beban didominasi pembacaan, tahap ketiga menambahkan Memory C
 
 ![Scaling tahap empat: autoscaling](../../assets/diagrams/sdp_id_1ed021d166c31a24f845.png)
 
-Keterangan: Tahap keempat menambahkan Autoscaling agar kapasitas mengikuti lonjakan lalu lintas dan turun kembali saat beban berkurang. Autoscaling tidak muncul pada diagram ini; komponen lain sama dengan tahap sebelumnya.
+Keterangan: Tahap keempat menambahkan Autoscaling supaya kapasitas mengikuti lonjakan traffic dan turun kembali saat beban berkurang. Autoscaling tidak muncul pada diagram ini; komponen lain sama dengan tahap sebelumnya.
 
 * Berkas gambar: assets/diagrams/sdp_id_1ed021d166c31a24f845.png
 * SHA-256: 1ed021d166c31a24f845645733fcd51a1054d674441c9d268aa03155154f892b
@@ -1028,7 +1028,7 @@ Keterangan: Tahap keempat menambahkan Autoscaling agar kapasitas mengikuti lonja
 
 ![Desain tingkat tinggi struktur data jejaring sosial](../../assets/diagrams/sdp_id_b099a33d602e32b624af.png)
 
-Keterangan: Desain awal jejaring sosial: Web Server meneruskan permintaan ke Search API, yang kemudian memanggil User Graph Service. User Graph Service memakai Lookup Service untuk menemukan Person Server yang menyimpan data orang tersebut.
+Keterangan: Desain awal jejaring sosial: Web Server meneruskan request ke Search API, yang kemudian memanggil User Graph Service. User Graph Service memakai Lookup Service untuk menemukan Person Server yang menyimpan data orang tersebut.
 
 * Berkas gambar: assets/diagrams/sdp_id_b099a33d602e32b624af.png
 * SHA-256: b099a33d602e32b624afaf51e55b9e095b0ce3abb3c1e663b73aa9fc8884d869
@@ -1085,7 +1085,7 @@ Keterangan: Desain awal web crawler: Client memanggil Web Server, yang melayani 
 
 ![Reverse proxy (ilustrasi kartu Anki)](../../assets/diagrams/sdp_id_d4aa6b1e6645403a2788.png)
 
-Keterangan: Alice meminta waktu saat ini kepada Bob melalui Proxy. Proxy meneruskan pertanyaan "What is the current time", menerima jawaban "The time is 7pm", lalu menyampaikannya kepada Alice sebagai "Bob says the time is 7pm". Ilustrasi ini menegaskan bahwa Client hanya berkomunikasi dengan proxy, bukan langsung dengan server di belakangnya.
+Keterangan: Alice meminta waktu saat ini kepada Bob lewat Proxy. Proxy meneruskan pertanyaan "What is the current time", menerima jawaban "The time is 7pm", lalu menyampaikannya kepada Alice sebagai "Bob says the time is 7pm". Ilustrasi ini menegaskan bahwa Client hanya berkomunikasi dengan proxy, bukan langsung dengan server di belakangnya.
 
 * Berkas gambar: assets/diagrams/sdp_id_d4aa6b1e6645403a2788.png
 * SHA-256: d4aa6b1e6645403a27884f1085dec5fcb13ebc731e557fd7dfd5fc85f324e564

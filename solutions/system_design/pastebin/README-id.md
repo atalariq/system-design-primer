@@ -8,9 +8,9 @@ title: "Rancang Pastebin.com (atau Bit.ly)"
 
 # Rancang Pastebin.com (atau Bit.ly)
 
-*Catatan: Dokumen ini menautkan langsung ke area relevan yang ada di [topik system design](../../../README-id.md#index-of-system-design-topics) untuk menghindari duplikasi. Rujuk konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatif.*
+*Catatan: Dokumen ini langsung menautkan ke bagian terkait di [topik system design](../../../README-id.md#index-of-system-design-topics) supaya tidak ada pengulangan. Baca konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatifnya.*
 
-**Rancang Bit.ly** - adalah pertanyaan serupa, hanya saja pastebin memerlukan penyimpanan isi paste alih-alih url asli yang belum dipendekkan.
+**Rancang Bit.ly** - pertanyaannya serupa, hanya saja pastebin perlu menyimpan isi paste, bukan url asli yang belum dipendekkan.
 <a id="step-1-outline-use-cases-and-constraints"></a>
 
 ## Langkah 1: Uraikan use case dan constraint
@@ -19,7 +19,7 @@ title: "Rancang Pastebin.com (atau Bit.ly)"
 > Ajukan pertanyaan untuk memperjelas use case dan constraint.
 > Bahas asumsi.
 
-Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisikan beberapa use case dan constraint.
+Karena tidak ada pewawancara yang bisa menjawab pertanyaan klarifikasi, kita tentukan sendiri beberapa use case dan constraint.
 
 <a id="use-cases"></a>
 
@@ -27,18 +27,18 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="well-scope-the-problem-to-handle-only-the-following-use-cases"></a>
 
-#### Kami membatasi masalah hanya untuk menangani use case berikut
+#### Batasi masalah hanya pada use case berikut
 
-* **Pengguna** memasukkan blok teks dan mendapatkan tautan yang dihasilkan secara acak
+* **Pengguna** memasukkan blok teks dan memperoleh tautan yang dibuat secara acak
     * Kedaluwarsa
-        * Pengaturan default tidak kedaluwarsa
-        * Dapat secara opsional menetapkan kedaluwarsa berbasis waktu
+        * Secara default tidak kedaluwarsa
+        * Batas waktu kedaluwarsa bisa ditentukan secara opsional
 * **Pengguna** memasukkan url paste dan melihat isinya
 * **Pengguna** bersifat anonim
 * **Layanan** melacak analytics halaman
     * Statistik kunjungan bulanan
 * **Layanan** menghapus paste yang kedaluwarsa
-* **Layanan** memiliki high availability
+* **Layanan** punya high availability
 
 <a id="out-of-scope"></a>
 
@@ -46,10 +46,10 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 * **Pengguna** mendaftar akun
     * **Pengguna** memverifikasi email
-* **Pengguna** login ke akun terdaftar
+* **Pengguna** login ke akun yang sudah terdaftar
     * **Pengguna** mengedit dokumen
-* **Pengguna** dapat mengatur visibilitas
-* **Pengguna** dapat mengatur shortlink
+* **Pengguna** bisa mengatur visibilitas
+* **Pengguna** bisa menentukan shortlink
 
 <a id="constraints-and-assumptions"></a>
 
@@ -57,37 +57,37 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="state-assumptions"></a>
 
-#### Nyatakan asumsi
+#### Tetapkan asumsi
 
-* Traffic tidak terdistribusi secara merata
-* Mengikuti short link seharusnya cepat
+* Traffic tidak tersebar merata
+* Membuka shortlink harus cepat
 * Paste hanya berupa teks
-* Analytics page view tidak perlu realtime
+* Analytics kunjungan halaman tidak perlu realtime
 * 10 juta pengguna
-* 10 juta write paste per bulan
-* 100 juta read paste per bulan
-* Rasio baca:tulis 10:1
+* 10 juta penulisan paste per bulan
+* 100 juta pembacaan paste per bulan
+* Rasio baca banding tulis 10:1
 
 <a id="calculate-usage"></a>
 
-#### Hitung penggunaan
+#### Hitung pemakaian
 
-**Klarifikasi dengan pewawancara Anda apakah Anda sebaiknya menjalankan perhitungan penggunaan back-of-the-envelope.**
+**Tanyakan kepada pewawancara apakah Anda perlu membuat perkiraan kasar (back-of-the-envelope) untuk pemakaian.**
 
 * Ukuran per paste
-    * 1 KB konten per paste
-    * `shortlink` - 7 bytes
-    * `expiration_length_in_minutes` - 4 bytes
-    * `created_at` - 5 bytes
-    * `paste_path` - 255 bytes
+    * 1 KB isi per paste
+    * `shortlink` - 7 byte
+    * `expiration_length_in_minutes` - 4 byte
+    * `created_at` - 5 byte
+    * `paste_path` - 255 byte
     * total = ~1,27 KB
-* 12,7 GB konten paste baru per bulan
+* 12,7 GB isi paste baru per bulan
     * 1,27 KB per paste * 10 juta paste per bulan
-    * ~450 GB konten paste baru dalam 3 tahun
+    * ~450 GB isi paste baru dalam 3 tahun
     * 360 juta shortlink dalam 3 tahun
-    * Asumsikan sebagian besar merupakan paste baru, bukan pembaruan paste yang sudah ada
-* 4 write paste per detik secara rata-rata
-* 40 request baca per detik secara rata-rata
+    * Anggap sebagian besar adalah paste baru, bukan pembaruan paste yang sudah ada
+* Rata-rata 4 penulisan paste per detik
+* Rata-rata 40 request baca per detik
 
 Panduan konversi praktis:
 
@@ -99,41 +99,41 @@ Panduan konversi praktis:
 
 ## Langkah 2: Buat desain tingkat tinggi
 
-> Uraikan desain tingkat tinggi dengan semua komponen penting.
+> Buat garis besar desain tingkat tinggi dengan semua komponen penting.
 
 ![Desain tingkat tinggi Pastebin](../../../assets/diagrams/sdp_id_64cfcc1b99fa41050fc9.png)
 
-<span class="diagram-caption" data-diagram="pastebin-step2">Keterangan: Desain awal Pastebin: Client memanggil Web Server, yang meneruskan permintaan ke Write API dan Read API. Analytics mengolah log Web Server secara batch, bukan berada di jalur permintaan. Penyimpanan masih berupa satu basis data SQL dan satu Object Store.</span>
+<span class="diagram-caption" data-diagram="pastebin-step2">Keterangan: Desain awal Pastebin: Client memanggil Web Server, yang meneruskan request ke Write API dan Read API. Analytics mengolah log Web Server secara batch, bukan berada di jalur request. Penyimpanan masih berupa satu database SQL dan satu Object Store.</span>
 <a id="step-3-design-core-components"></a>
 
 ## Langkah 3: Rancang komponen inti
 
-> Telusuri detail setiap komponen inti.
+> Bahas detail setiap komponen inti.
 
 <a id="use-case-user-enters-a-block-of-text-and-gets-a-randomly-generated-link"></a>
 
-### Use case: Pengguna memasukkan blok teks dan mendapatkan tautan yang dihasilkan secara acak
+### Use case: Pengguna memasukkan blok teks dan memperoleh tautan yang dibuat secara acak
 
-Kami dapat menggunakan [relational database](../../../README-id.md#relational-database-management-system-rdbms) sebagai hash table besar, memetakan url yang dihasilkan ke file server dan path yang berisi file paste.
+Kita bisa memakai [relational database](../../../README-id.md#relational-database-management-system-rdbms) sebagai hash table besar yang memetakan url yang dibuat ke file server dan path tempat berkas paste berada.
 
-Alih-alih mengelola file server, kami dapat menggunakan **Object Store** terkelola seperti Amazon S3 atau [NoSQL document store](../../../README-id.md#document-store).
+Daripada mengelola file server sendiri, kita bisa memakai **Object Store** terkelola seperti Amazon S3 atau [NoSQL document store](../../../README-id.md#document-store).
 
-Sebagai alternatif relational database yang berperan sebagai hash table besar, kami dapat menggunakan [NoSQL key-value store](../../../README-id.md#key-value-store). Kita sebaiknya membahas [trade-off antara memilih SQL atau NoSQL](../../../README-id.md#sql-or-nosql). Pembahasan berikut menggunakan pendekatan relational database.
+Sebagai alternatif relational database yang berperan sebagai hash table besar, kita bisa memakai [NoSQL key-value store](../../../README-id.md#key-value-store). Sebaiknya kita membahas [trade-off antara SQL dan NoSQL](../../../README-id.md#sql-or-nosql). Pembahasan berikut memakai pendekatan relational database.
 
-* **Client** mengirim request create paste ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
+* **Client** mengirim request pembuatan paste ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
 * **Web Server** meneruskan request ke server **Write API**
 * Server **Write API** melakukan hal berikut:
-    * Menghasilkan url unik
-        * Memeriksa keunikan url dengan mencari duplikat di **SQL Database**
-        * Jika url tidak unik, ia menghasilkan url lain
-        * Jika kami mendukung url kustom, kami dapat menggunakan url yang diberikan pengguna (juga memeriksa duplikat)
-    * Menyimpan ke tabel `pastes` di **SQL Database**
+    * Membuat url unik
+        * Memeriksa apakah url itu unik dengan mencari duplikatnya di **SQL Database**
+        * Jika tidak unik, membuat url lain
+        * Jika url kustom didukung, kita bisa memakai url dari pengguna (duplikatnya juga perlu diperiksa)
+    * Menyimpannya ke tabel `pastes` di **SQL Database**
     * Menyimpan data paste ke **Object Store**
-    * Mengembalikan url
+    * Mengembalikan url itu
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
-Tabel `pastes` bisa memiliki struktur berikut:
+Struktur tabel `pastes` bisa seperti berikut:
 
 ```
 shortlink char(7) NOT NULL
@@ -143,19 +143,19 @@ paste_path varchar(255) NOT NULL
 PRIMARY KEY(shortlink)
 ```
 
-Menetapkan primary key berdasarkan kolom `shortlink` membuat [index](../../../README-id.md#use-good-indices) yang digunakan database untuk menegakkan keunikan. Kami akan membuat index tambahan pada `created_at` untuk mempercepat lookup (waktu logaritmik alih-alih memindai seluruh tabel) dan untuk menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori membutuhkan sekitar 250 mikrodetik, sedangkan membaca dari SSD membutuhkan 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Menjadikan kolom `shortlink` sebagai primary key akan membuat [index](../../../README-id.md#use-good-indices) yang dipakai database untuk menjamin keunikan. Kita akan membuat index tambahan pada `created_at` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
-Untuk menghasilkan url unik, kami dapat:
+Untuk membuat url unik, kita bisa:
 
-* Mengambil hash [**MD5**](https://en.wikipedia.org/wiki/MD5) dari ip_address + timestamp pengguna
-    * MD5 adalah fungsi hashing yang banyak digunakan dan menghasilkan nilai hash 128-bit
-    * MD5 terdistribusi secara merata
-    * Sebagai alternatif, kami juga dapat mengambil hash MD5 dari data yang dihasilkan secara acak
+* Mengambil hash [**MD5**](https://en.wikipedia.org/wiki/MD5) dari ip_address pengguna + timestamp
+    * MD5 adalah hashing function yang banyak dipakai dan menghasilkan nilai hash 128-bit
+    * Hasil MD5 tersebar merata
+    * Sebagai alternatif, kita juga bisa mengambil hash MD5 dari data yang dibuat secara acak
 * Mengodekan hash MD5 dengan [**Base 62**](https://www.kerstner.at/2012/07/shortening-strings-using-base-62-encoding/)
-    * Base 62 mengodekan ke `[a-zA-Z0-9]` yang cocok untuk url, menghilangkan kebutuhan escaping karakter khusus
-    * Hanya ada satu hasil hash untuk input asli dan Base 62 bersifat deterministik (tanpa randomness)
-    * Base 64 adalah encoding populer lainnya tetapi menimbulkan masalah untuk url karena karakter tambahan `+` dan `/`
-    * [Pseudocode Base 62](http://stackoverflow.com/questions/742013/how-to-code-a-url-shortener) berikut berjalan dalam waktu O(k) dengan k adalah jumlah digit = 7:
+    * Base 62 menghasilkan karakter `[a-zA-Z0-9]`, yang cocok untuk url karena tidak ada karakter khusus yang perlu di-escape
+    * Hanya ada satu hasil hash untuk input asli, dan Base 62 bersifat deterministik (tidak ada unsur acak)
+    * Base 64 adalah encoding populer lain, tetapi menimbulkan masalah di url karena ada karakter tambahan `+` dan `/`
+    * [Pseudocode Base 62](http://stackoverflow.com/questions/742013/how-to-code-a-url-shortener) berikut berjalan dalam waktu O(k), dengan k adalah jumlah digit = 7:
 
 ```python
 def base_encode(num, base=62):
@@ -167,13 +167,13 @@ def base_encode(num, base=62):
     digits = digits.reverse
 ```
 
-* Mengambil 7 karakter pertama dari output, yang menghasilkan 62^7 kemungkinan nilai dan seharusnya cukup untuk menangani constraint kami sebesar 360 juta shortlink dalam 3 tahun:
+* Mengambil 7 karakter pertama dari output, sehingga ada 62^7 kemungkinan nilai; ini seharusnya cukup untuk constraint kita, yaitu 360 juta shortlink dalam 3 tahun:
 
 ```python
 url = base_encode(md5(ip_address+timestamp))[:URL_LENGTH]
 ```
 
-Kami akan menggunakan [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
+Kita akan memakai [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
 
 ```
 $ curl -X POST --data '{ "expiration_length_in_minutes": "60", \
@@ -188,18 +188,18 @@ Respons:
 }
 ```
 
-Untuk komunikasi internal, kami dapat menggunakan [Remote Procedure Calls](../../../README-id.md#remote-procedure-call-rpc).
+Untuk komunikasi internal, kita bisa memakai [Remote Procedure Call](../../../README-id.md#remote-procedure-call-rpc).
 
 <a id="use-case-user-enters-a-pastes-url-and-views-the-contents"></a>
 
 ### Use case: Pengguna memasukkan url paste dan melihat isinya
 
-* **Client** mengirim request get paste ke **Web Server**
+* **Client** mengirim request pengambilan paste ke **Web Server**
 * **Web Server** meneruskan request ke server **Read API**
 * Server **Read API** melakukan hal berikut:
-    * Memeriksa **SQL Database** untuk url yang dihasilkan
-        * Jika url ada di **SQL Database**, ambil isi paste dari **Object Store**
-        * Jika tidak, kembalikan pesan error kepada pengguna
+    * Mencari url itu di **SQL Database**
+        * Jika url ada di **SQL Database**, mengambil isi paste dari **Object Store**
+        * Jika tidak, mengembalikan pesan error kepada pengguna
 
 REST API:
 
@@ -221,9 +221,9 @@ Respons:
 
 ### Use case: Layanan melacak analytics halaman
 
-Karena analytics realtime bukan persyaratan, kami dapat cukup menjalankan **MapReduce** pada log **Web Server** untuk menghasilkan hit count.
+Karena analytics tidak harus realtime, kita cukup menjalankan **MapReduce** pada log **Web Server** untuk menghitung jumlah kunjungan.
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
 ```python
 class HitCounts(MRJob):
@@ -262,26 +262,26 @@ class HitCounts(MRJob):
 
 ### Use case: Layanan menghapus paste yang kedaluwarsa
 
-Untuk menghapus paste yang kedaluwarsa, kami dapat cukup memindai **SQL Database** untuk semua entri yang timestamp kedaluwarsanya lebih lama daripada timestamp saat ini. Semua entri yang kedaluwarsa kemudian akan dihapus (atau ditandai sebagai kedaluwarsa) dari tabel.
+Untuk menghapus paste yang kedaluwarsa, kita cukup memindai **SQL Database** dan mencari semua entri dengan timestamp kedaluwarsa yang lebih lama daripada timestamp saat ini. Semua entri itu lalu dihapus dari tabel (atau ditandai kedaluwarsa).
 <a id="step-4-scale-the-design"></a>
 
 ## Langkah 4: Lakukan scaling pada desain
 
-> Identifikasi dan tangani bottleneck, dengan mempertimbangkan constraint.
+> Temukan dan atasi bottleneck berdasarkan constraint yang ada.
 
 ![Arsitektur akhir Pastebin](../../../assets/diagrams/sdp_id_a978d3792ad7088935f8.png)
 
-<span class="diagram-caption" data-diagram="4edxg0t">Keterangan: Alur desain akhir Pastebin: Client diarahkan oleh DNS dan dilayani CDN, lalu Load Balancer meneruskan permintaan ke Web Server. Web Server melayani Write API dan Read API; Analytics mengolah log secara batch. Read API memakai Memory Cache, sedangkan data permanen tersebar ke SQL Write Master-Slave, SQL Read Replicas, SQL Analytics, dan Object Store.</span>
+<span class="diagram-caption" data-diagram="4edxg0t">Keterangan: Alur desain akhir Pastebin: Client diarahkan oleh DNS dan dilayani CDN, lalu Load Balancer meneruskan request ke Web Server. Web Server melayani Write API dan Read API; Analytics mengolah log secara batch. Read API memakai Memory Cache, sedangkan data permanen tersebar ke SQL Write Master-Slave, SQL Read Replicas, SQL Analytics, dan Object Store.</span>
 
-**Penting: Jangan langsung melompat ke desain final dari desain awal!**
+**Penting: Jangan langsung melompat dari desain awal ke desain akhir!**
 
-Nyatakan bahwa Anda akan melakukannya secara iteratif: 1) **Benchmark/Load Test**, 2) **Profile** untuk mencari bottleneck, 3) menangani bottleneck sambil mengevaluasi alternatif dan trade-off, dan 4) mengulanginya. Lihat [Merancang sistem yang melakukan scaling ke jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
+Jelaskan bahwa Anda akan melakukannya secara iteratif: 1) lakukan **Benchmark/Load Test**, 2) lakukan **Profiling** untuk menemukan bottleneck, 3) atasi bottleneck sambil mengevaluasi alternatif dan trade-off, lalu 4) ulangi. Lihat [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
 
-Penting untuk membahas bottleneck apa yang mungkin Anda temui dengan desain awal dan bagaimana Anda mungkin menangani masing-masingnya. Misalnya, masalah apa yang ditangani dengan menambahkan **Load Balancer** dengan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** untuk masing-masing?
+Penting untuk membahas bottleneck yang mungkin muncul di desain awal dan cara mengatasinya satu per satu. Misalnya, masalah apa yang teratasi dengan menambahkan **Load Balancer** dan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** masing-masing?
 
-Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani masalah scalability. Load balancer internal tidak ditampilkan untuk mengurangi kerumitan.
+Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi masalah scalability. Load balancer internal tidak ditampilkan supaya diagram tetap sederhana.
 
-*Untuk menghindari pengulangan pembahasan*, rujuk [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatif:
+*Supaya pembahasan tidak berulang*, baca [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatifnya:
 
 * [DNS](../../../README-id.md#domain-name-system)
 * [CDN](../../../README-id.md#content-delivery-network)
@@ -296,25 +296,25 @@ Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-**Analytics Database** dapat menggunakan solusi data warehousing seperti Amazon Redshift atau Google BigQuery.
+**Analytics Database** bisa memakai solusi data warehouse seperti Amazon Redshift atau Google BigQuery.
 
-**Object Store** seperti Amazon S3 dapat dengan nyaman menangani constraint 12,7 GB konten baru per bulan.
+**Object Store** seperti Amazon S3 bisa menangani constraint 12,7 GB konten baru per bulan dengan mudah.
 
-Untuk menangani 40 request baca *rata-rata* per detik (lebih tinggi pada puncak), traffic untuk konten populer sebaiknya ditangani oleh **Memory Cache** alih-alih database. **Memory Cache** juga berguna untuk menangani traffic yang tidak terdistribusi merata dan lonjakan traffic. **SQL Read Replica** sebaiknya dapat menangani cache miss, selama replica tidak terbebani oleh replikasi write.
+Untuk menangani *rata-rata* 40 request baca per detik (lebih tinggi pada jam puncak), traffic konten populer sebaiknya dilayani **Memory Cache**, bukan database. **Memory Cache** juga berguna untuk menghadapi traffic yang tidak merata dan lonjakan traffic. **SQL Read Replica** seharusnya bisa menangani cache miss, selama replica tidak kewalahan mereplikasi penulisan.
 
-4 write paste *rata-rata* per detik (dengan puncak yang lebih tinggi) seharusnya dapat dilakukan oleh satu **SQL Write Master-Slave**. Jika tidak, kami perlu menerapkan pola SQL scaling tambahan:
+*Rata-rata* 4 penulisan paste per detik (lebih tinggi pada jam puncak) seharusnya masih sanggup ditangani satu **SQL Write Master-Slave**. Jika tidak, kita perlu menerapkan pola SQL scaling tambahan:
 
 * [Federation](../../../README-id.md#federation)
 * [Sharding](../../../README-id.md#sharding)
 * [Denormalization](../../../README-id.md#denormalization)
 * [SQL Tuning](../../../README-id.md#sql-tuning)
 
-Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
+Sebaiknya kita juga mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
 <a id="additional-talking-points"></a>
 
 ## Poin pembahasan tambahan
 
-> Topik tambahan untuk ditelusuri, tergantung ruang lingkup masalah dan waktu yang tersisa.
+> Topik tambahan yang bisa didalami, tergantung cakupan masalah dan waktu yang tersisa.
 
 #### NoSQL
 
@@ -326,16 +326,16 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Caching
 
-* Di mana melakukan cache
+* Di mana cache dipasang
     * [Client caching](../../../README-id.md#client-caching)
     * [CDN caching](../../../README-id.md#cdn-caching)
     * [Web server caching](../../../README-id.md#web-server-caching)
     * [Database caching](../../../README-id.md#database-caching)
     * [Application caching](../../../README-id.md#application-caching)
-* Apa yang di-cache
+* Apa yang disimpan di cache
     * [Caching pada level query database](../../../README-id.md#caching-at-the-database-query-level)
     * [Caching pada level objek](../../../README-id.md#caching-at-the-object-level)
-* Kapan memperbarui cache
+* Kapan cache diperbarui
     * [Cache-aside](../../../README-id.md#cache-aside)
     * [Write-through](../../../README-id.md#write-through)
     * [Write-behind (write-back)](../../../README-id.md#write-behind-write-back)
@@ -363,17 +363,17 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Keamanan
 
-Rujuk [bagian keamanan](../../../README-id.md#security).
+Baca [bagian keamanan](../../../README-id.md#security).
 
 <a id="latency-numbers"></a>
 
 ### Angka latency
 
-Lihat [Angka latency yang harus diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
+Lihat [angka latency yang perlu diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
 
 <a id="ongoing"></a>
 
-### Berkelanjutan
+### Langkah berkelanjutan
 
-* Terus lakukan benchmarking dan monitoring sistem Anda untuk menangani bottleneck saat muncul
+* Terus lakukan benchmark dan pantau sistem untuk mengatasi bottleneck yang muncul
 * Scaling adalah proses iteratif

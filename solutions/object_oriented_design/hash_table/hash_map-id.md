@@ -16,17 +16,17 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
 
 <a id="constraints-and-assumptions"></a>
 
-## Batasan dan asumsi
+## Constraint dan asumsi
 
 * Demi kesederhanaan, apakah key hanya berupa integer?
     * Ya
-* Untuk collision resolution, dapatkah kita menggunakan chaining?
+* Untuk collision resolution, bisakah kita memakai chaining?
     * Ya
 * Apakah kita perlu memperhatikan load factor?
     * Tidak
-* Dapatkah kita mengasumsikan input valid, atau kita harus memvalidasinya?
-    * Asumsikan input valid
-* Dapatkah kita mengasumsikan data ini muat di memory?
+* Bisakah kita mengasumsikan input valid, atau kita harus memvalidasinya?
+    * Anggap input valid
+* Bisakah kita mengasumsikan data ini muat di memori?
     * Ya
 
 <a id="solution"></a>

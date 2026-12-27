@@ -16,24 +16,24 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
 
 <a id="constraints-and-assumptions"></a>
 
-## Batasan dan asumsi
+## Constraint dan asumsi
 
 * Apa saja jenjang karyawan di call center?
     * Operator, supervisor, director
-* Dapatkah kita mengasumsikan operator selalu menerima panggilan pertama?
+* Bisakah kita mengasumsikan operator selalu menerima panggilan pertama?
     * Ya
-* Jika tidak ada operator yang tersedia atau operator tidak dapat menangani panggilan tersebut, apakah panggilan diteruskan ke supervisor?
+* Jika tidak ada operator yang tersedia atau operator tidak bisa menangani panggilan tersebut, apakah panggilan diteruskan ke supervisor?
     * Ya
-* Jika tidak ada supervisor yang tersedia atau supervisor tidak dapat menangani panggilan tersebut, apakah panggilan diteruskan ke director?
+* Jika tidak ada supervisor yang tersedia atau supervisor tidak bisa menangani panggilan tersebut, apakah panggilan diteruskan ke director?
     * Ya
-* Dapatkah kita mengasumsikan director dapat menangani semua panggilan?
+* Bisakah kita mengasumsikan director bisa menangani semua panggilan?
     * Ya
-* Apa yang terjadi jika tidak ada orang yang dapat menjawab panggilan?
+* Apa yang terjadi jika tidak ada orang yang bisa menjawab panggilan?
     * Panggilan dimasukkan ke antrean
 * Apakah kita perlu menangani panggilan 'VIP' dengan menempatkan seseorang di urutan terdepan antrean?
     * Tidak
-* Dapatkah kita mengasumsikan input valid, atau kita harus memvalidasinya?
-    * Asumsikan input valid
+* Bisakah kita mengasumsikan input valid, atau kita harus memvalidasinya?
+    * Anggap input valid
 
 <a id="solution"></a>
 

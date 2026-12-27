@@ -16,14 +16,14 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
 
 <a id="constraints-and-assumptions"></a>
 
-## Batasan dan asumsi
+## Constraint dan asumsi
 
 * Apakah ini deck of cards umum untuk permainan seperti poker dan black jack?
     * Ya, rancang deck umum lalu perluas untuk black jack
-* Dapatkah kita mengasumsikan deck memiliki 52 kartu (2-10, Jack, Queen, King, Ace) dan 4 suit?
+* Bisakah kita mengasumsikan deck punya 52 kartu (2-10, Jack, Queen, King, Ace) dan 4 suit?
     * Ya
-* Dapatkah kita mengasumsikan input valid, atau kita harus memvalidasinya?
-    * Asumsikan input valid
+* Bisakah kita mengasumsikan input valid, atau kita harus memvalidasinya?
+    * Anggap input valid
 
 <a id="solution"></a>
 

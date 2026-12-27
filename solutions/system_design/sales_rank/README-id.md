@@ -8,7 +8,7 @@ title: "Rancang fitur sales rank Amazon berdasarkan kategori"
 
 # Rancang fitur sales rank Amazon berdasarkan kategori
 
-*Catatan: Dokumen ini menautkan langsung ke area relevan yang ada di [topik system design](../../../README-id.md#index-of-system-design-topics) untuk menghindari duplikasi. Rujuk konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatif.*
+*Catatan: Dokumen ini langsung menautkan ke bagian terkait di [topik system design](../../../README-id.md#index-of-system-design-topics) supaya tidak ada pengulangan. Baca konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatifnya.*
 <a id="step-1-outline-use-cases-and-constraints"></a>
 
 ## Langkah 1: Uraikan use case dan constraint
@@ -17,7 +17,7 @@ title: "Rancang fitur sales rank Amazon berdasarkan kategori"
 > Ajukan pertanyaan untuk memperjelas use case dan constraint.
 > Bahas asumsi.
 
-Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisikan beberapa use case dan constraint.
+Karena tidak ada pewawancara yang bisa menjawab pertanyaan klarifikasi, kita tentukan sendiri beberapa use case dan constraint.
 
 <a id="use-cases"></a>
 
@@ -25,18 +25,18 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="well-scope-the-problem-to-handle-only-the-following-use-case"></a>
 
-#### Kami membatasi masalah hanya untuk menangani use case berikut
+#### Batasi masalah hanya pada use case berikut
 
-* **Layanan** menghitung produk paling populer selama seminggu terakhir per kategori
-* **Pengguna** melihat produk paling populer selama seminggu terakhir per kategori
-* **Layanan** memiliki high availability
+* **Layanan** menghitung produk terpopuler selama seminggu terakhir berdasarkan kategori
+* **Pengguna** melihat produk terpopuler selama seminggu terakhir berdasarkan kategori
+* **Layanan** punya high availability
 
 <a id="out-of-scope"></a>
 
 #### Di luar cakupan
 
 * Situs e-commerce secara umum
-    * Hanya merancang komponen untuk menghitung sales rank
+    * Rancang komponen hanya untuk menghitung sales rank
 
 <a id="constraints-and-assumptions"></a>
 
@@ -44,41 +44,41 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="state-assumptions"></a>
 
-#### Nyatakan asumsi
+#### Tetapkan asumsi
 
-* Traffic tidak terdistribusi secara merata
-* Item dapat berada di beberapa kategori
-* Item tidak dapat berpindah kategori
-* Tidak ada subkategori, yaitu `foo/bar/baz`
+* Traffic tidak tersebar merata
+* Item bisa berada di beberapa kategori
+* Item tidak bisa berpindah kategori
+* Tidak ada subkategori, misalnya `foo/bar/baz`
 * Hasil harus diperbarui setiap jam
     * Produk yang lebih populer mungkin perlu diperbarui lebih sering
 * 10 juta produk
 * 1000 kategori
 * 1 miliar transaksi per bulan
 * 100 miliar request baca per bulan
-* Rasio baca:tulis 100:1
+* Rasio baca banding tulis 100:1
 
 <a id="calculate-usage"></a>
 
-#### Hitung penggunaan
+#### Hitung pemakaian
 
-**Klarifikasi dengan pewawancara Anda apakah Anda sebaiknya menjalankan perhitungan penggunaan back-of-the-envelope.**
+**Tanyakan kepada pewawancara apakah Anda perlu membuat perkiraan kasar (back-of-the-envelope) untuk pemakaian.**
 
 * Ukuran per transaksi:
-    * `created_at` - 5 bytes
-    * `product_id` - 8 bytes
-    * `category_id` - 4 bytes
-    * `seller_id` - 8 bytes
-    * `buyer_id` - 8 bytes
-    * `quantity` - 4 bytes
-    * `total_price` - 5 bytes
-    * Total: ~40 bytes
+    * `created_at` - 5 byte
+    * `product_id` - 8 byte
+    * `category_id` - 4 byte
+    * `seller_id` - 8 byte
+    * `buyer_id` - 8 byte
+    * `quantity` - 4 byte
+    * `total_price` - 5 byte
+    * Total: ~40 byte
 * 40 GB konten transaksi baru per bulan
-    * 40 bytes per transaksi * 1 miliar transaksi per bulan
+    * 40 byte per transaksi * 1 miliar transaksi per bulan
     * 1,44 TB konten transaksi baru dalam 3 tahun
-    * Asumsikan sebagian besar merupakan transaksi baru, bukan pembaruan transaksi yang sudah ada
-* 400 transaksi per detik secara rata-rata
-* 40.000 request baca per detik secara rata-rata
+    * Anggap sebagian besar adalah transaksi baru, bukan pembaruan transaksi yang sudah ada
+* Rata-rata 400 transaksi per detik
+* Rata-rata 40.000 request baca per detik
 
 Panduan konversi praktis:
 
@@ -90,26 +90,26 @@ Panduan konversi praktis:
 
 ## Langkah 2: Buat desain tingkat tinggi
 
-> Uraikan desain tingkat tinggi dengan semua komponen penting.
+> Buat garis besar desain tingkat tinggi dengan semua komponen penting.
 
-![Desain tingkat tinggi peringkat penjualan](../../../assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png)
+![Desain tingkat tinggi sales rank](../../../assets/diagrams/sdp_id_e826f36a2e6f5b10a46c.png)
 
-<span class="diagram-caption" data-diagram="sales-rank-step2">Keterangan: Desain awal fitur peringkat penjualan: Client memanggil Web Server, yang melayani Sales API dan Read API. Sales Rank Service menghitung peringkat; log penjualan mentah disimpan di Object Store, sedangkan hasil peringkat ditulis ke SQL.</span>
+<span class="diagram-caption" data-diagram="sales-rank-step2">Keterangan: Desain awal fitur sales rank: Client memanggil Web Server, yang melayani Sales API dan Read API. Sales Rank Service menghitung peringkat; log penjualan mentah disimpan di Object Store, sedangkan hasil peringkat ditulis ke SQL.</span>
 <a id="step-3-design-core-components"></a>
 
 ## Langkah 3: Rancang komponen inti
 
-> Telusuri detail setiap komponen inti.
+> Bahas detail setiap komponen inti.
 
 <a id="use-case-service-calculates-the-past-weeks-most-popular-products-by-category"></a>
 
-### Use case: Layanan menghitung produk paling populer selama seminggu terakhir per kategori
+### Use case: Layanan menghitung produk terpopuler selama seminggu terakhir berdasarkan kategori
 
-Kami dapat menyimpan file log server **Sales API** mentah di **Object Store** terkelola seperti Amazon S3, alih-alih mengelola sistem berkas terdistribusi sendiri.
+Kita bisa menyimpan berkas log mentah server **Sales API** di **Object Store** terkelola seperti Amazon S3, daripada mengelola distributed file system sendiri.
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
-Kami akan mengasumsikan ini contoh entri log, dipisahkan tab:
+Anggap contoh entri log-nya seperti berikut, dipisahkan tab:
 
 ```
 timestamp   product_id  category_id    qty     total_price   seller_id    buyer_id
@@ -122,12 +122,12 @@ t5          product4    category1      1        5.00         5            6
 ...
 ```
 
-**Sales Rank Service** dapat menggunakan **MapReduce**, dengan file log server **Sales API** sebagai input dan menulis hasilnya ke tabel agregat `sales_rank` di **SQL Database**. Kita sebaiknya membahas [use case dan trade-off antara memilih SQL atau NoSQL](../../../README-id.md#sql-or-nosql).
+**Sales Rank Service** bisa memakai **MapReduce**, dengan berkas log server **Sales API** sebagai input, lalu menulis hasilnya ke tabel agregat `sales_rank` di **SQL Database**. Sebaiknya kita membahas [use case dan trade-off antara SQL dan NoSQL](../../../README-id.md#sql-or-nosql).
 
-Kami akan menggunakan **MapReduce** multi-langkah:
+Kita akan memakai **MapReduce** multilangkah:
 
-* **Langkah 1** - Transformasikan data menjadi `(category, product_id), sum(quantity)`
-* **Langkah 2** - Lakukan pengurutan terdistribusi
+* **Langkah 1** - Ubah data menjadi `(category, product_id), sum(quantity)`
+* **Langkah 2** - Lakukan distributed sort
 
 ```python
 class SalesRanker(MRJob):
@@ -201,7 +201,7 @@ class SalesRanker(MRJob):
         ]
 ```
 
-Hasilnya adalah daftar terurut berikut, yang dapat kami masukkan ke tabel `sales_rank`:
+Hasilnya adalah daftar terurut berikut, yang bisa kita sisipkan ke tabel `sales_rank`:
 
 ```
 (category1, 1), product4
@@ -211,7 +211,7 @@ Hasilnya adalah daftar terurut berikut, yang dapat kami masukkan ke tabel `sales
 (category2, 7), product3
 ```
 
-Tabel `sales_rank` bisa memiliki struktur berikut:
+Struktur tabel `sales_rank` bisa seperti berikut:
 
 ```
 id int NOT NULL AUTO_INCREMENT
@@ -223,17 +223,17 @@ FOREIGN KEY(category_id) REFERENCES Categories(id)
 FOREIGN KEY(product_id) REFERENCES Products(id)
 ```
 
-Kami akan membuat [index](../../../README-id.md#use-good-indices) pada `id `, `category_id`, dan `product_id` untuk mempercepat lookup (waktu logaritmik alih-alih memindai seluruh tabel) dan untuk menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori membutuhkan sekitar 250 mikrodetik, sedangkan membaca dari SSD membutuhkan 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Kita akan membuat [index](../../../README-id.md#use-good-indices) pada `id `, `category_id`, dan `product_id` untuk mempercepat lookup (waktu logaritmik, bukan memindai seluruh tabel) dan menjaga data tetap di memori. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
 <a id="use-case-user-views-the-past-weeks-most-popular-products-by-category"></a>
 
-### Use case: Pengguna melihat produk paling populer selama seminggu terakhir per kategori
+### Use case: Pengguna melihat produk terpopuler selama seminggu terakhir berdasarkan kategori
 
 * **Client** mengirim request ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
 * **Web Server** meneruskan request ke server **Read API**
 * Server **Read API** membaca dari tabel `sales_rank` di **SQL Database**
 
-Kami akan menggunakan [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
+Kita akan memakai [**REST API**](../../../README-id.md#representational-state-transfer-rest) publik:
 
 ```
 $ curl https://amazon.com/api/v1/popular?category_id=1234
@@ -262,26 +262,26 @@ Respons:
 },
 ```
 
-Untuk komunikasi internal, kami dapat menggunakan [Remote Procedure Calls](../../../README-id.md#remote-procedure-call-rpc).
+Untuk komunikasi internal, kita bisa memakai [Remote Procedure Call](../../../README-id.md#remote-procedure-call-rpc).
 <a id="step-4-scale-the-design"></a>
 
 ## Langkah 4: Lakukan scaling pada desain
 
-> Identifikasi dan tangani bottleneck, dengan mempertimbangkan constraint.
+> Temukan dan atasi bottleneck berdasarkan constraint yang ada.
 
-![Desain peringkat penjualan Amazon](../../../assets/diagrams/sdp_id_b8db8707b6e52e4b89ae.png)
+![Desain sales rank Amazon](../../../assets/diagrams/sdp_id_b8db8707b6e52e4b89ae.png)
 
-<span class="diagram-caption" data-diagram="mzexp06">Keterangan: Desain akhir fitur peringkat penjualan: Web Server melayani Sales API dan Read API, dengan Sales Rank Service menghitung peringkat. Memory Cache mempercepat pembacaan, sedangkan data disimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store.</span>
+<span class="diagram-caption" data-diagram="mzexp06">Keterangan: Desain akhir fitur sales rank: Web Server melayani Sales API dan Read API, dengan Sales Rank Service menghitung peringkat. Memory Cache mempercepat pembacaan, sedangkan data disimpan di SQL Write Master-Slave, SQL Read Replicas, dan Object Store.</span>
 
-**Penting: Jangan langsung melompat ke desain final dari desain awal!**
+**Penting: Jangan langsung melompat dari desain awal ke desain akhir!**
 
-Nyatakan bahwa Anda akan 1) **Benchmark/Load Test**, 2) **Profile** untuk mencari bottleneck, 3) menangani bottleneck sambil mengevaluasi alternatif dan trade-off, dan 4) mengulanginya. Lihat [Merancang sistem yang melakukan scaling ke jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
+Jelaskan bahwa Anda akan 1) melakukan **Benchmark/Load Test**, 2) melakukan **Profiling** untuk menemukan bottleneck, 3) mengatasi bottleneck sambil mengevaluasi alternatif dan trade-off, lalu 4) mengulanginya. Lihat [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
 
-Penting untuk membahas bottleneck apa yang mungkin Anda temui dengan desain awal dan bagaimana Anda mungkin menangani masing-masingnya. Misalnya, masalah apa yang ditangani dengan menambahkan **Load Balancer** dengan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** untuk masing-masing?
+Penting untuk membahas bottleneck yang mungkin muncul di desain awal dan cara mengatasinya satu per satu. Misalnya, masalah apa yang teratasi dengan menambahkan **Load Balancer** dan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** masing-masing?
 
-Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani masalah scalability. Load balancer internal tidak ditampilkan untuk mengurangi kerumitan.
+Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi masalah scalability. Load balancer internal tidak ditampilkan supaya diagram tetap sederhana.
 
-*Untuk menghindari pengulangan pembahasan*, rujuk [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatif:
+*Supaya pembahasan tidak berulang*, baca [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatifnya:
 
 * [DNS](../../../README-id.md#domain-name-system)
 * [CDN](../../../README-id.md#content-delivery-network)
@@ -296,27 +296,27 @@ Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani
 * [Consistency patterns](../../../README-id.md#consistency-patterns)
 * [Availability patterns](../../../README-id.md#availability-patterns)
 
-**Analytics Database** dapat menggunakan solusi data warehousing seperti Amazon Redshift atau Google BigQuery.
+**Analytics Database** bisa memakai solusi data warehouse seperti Amazon Redshift atau Google BigQuery.
 
-Kami mungkin hanya ingin menyimpan data untuk periode waktu terbatas di database, sementara sisanya disimpan di data warehouse atau di **Object Store**. **Object Store** seperti Amazon S3 dapat dengan nyaman menangani constraint 40 GB konten baru per bulan.
+Kita mungkin hanya ingin menyimpan data dari jangka waktu terbatas di database, dan menyimpan sisanya di data warehouse atau **Object Store**. **Object Store** seperti Amazon S3 bisa menangani constraint 40 GB konten baru per bulan dengan mudah.
 
-Untuk menangani 40.000 request baca *rata-rata* per detik (lebih tinggi pada puncak), traffic untuk konten populer (dan sales rank-nya) sebaiknya ditangani oleh **Memory Cache** alih-alih database. **Memory Cache** juga berguna untuk menangani traffic yang tidak terdistribusi merata dan lonjakan traffic. Dengan volume baca yang besar, **SQL Read Replica** mungkin tidak dapat menangani cache miss. Kami kemungkinan perlu menerapkan pola SQL scaling tambahan.
+Untuk menangani *rata-rata* 40.000 request baca per detik (lebih tinggi pada jam puncak), traffic konten populer (dan sales rank-nya) sebaiknya dilayani **Memory Cache**, bukan database. **Memory Cache** juga berguna untuk menghadapi traffic yang tidak merata dan lonjakan traffic. Dengan volume baca sebesar itu, **SQL Read Replica** mungkin tidak sanggup menangani cache miss. Kemungkinan besar kita perlu menerapkan pola SQL scaling tambahan.
 
-400 write *rata-rata* per detik (lebih tinggi pada puncak) mungkin sulit bagi satu **SQL Write Master-Slave**, yang juga menunjukkan perlunya teknik scaling tambahan.
+*Rata-rata* 400 penulisan per detik (lebih tinggi pada jam puncak) mungkin berat untuk satu **SQL Write Master-Slave**, sehingga teknik scaling tambahan juga diperlukan.
 
-Pola SQL scaling meliputi:
+Pola SQL scaling antara lain:
 
 * [Federation](../../../README-id.md#federation)
 * [Sharding](../../../README-id.md#sharding)
 * [Denormalization](../../../README-id.md#denormalization)
 * [SQL Tuning](../../../README-id.md#sql-tuning)
 
-Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
+Sebaiknya kita juga mempertimbangkan memindahkan sebagian data ke **NoSQL Database**.
 <a id="additional-talking-points"></a>
 
 ## Poin pembahasan tambahan
 
-> Topik tambahan untuk ditelusuri, tergantung ruang lingkup masalah dan waktu yang tersisa.
+> Topik tambahan yang bisa didalami, tergantung cakupan masalah dan waktu yang tersisa.
 
 #### NoSQL
 
@@ -328,16 +328,16 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Caching
 
-* Di mana melakukan cache
+* Di mana cache dipasang
     * [Client caching](../../../README-id.md#client-caching)
     * [CDN caching](../../../README-id.md#cdn-caching)
     * [Web server caching](../../../README-id.md#web-server-caching)
     * [Database caching](../../../README-id.md#database-caching)
     * [Application caching](../../../README-id.md#application-caching)
-* Apa yang di-cache
+* Apa yang disimpan di cache
     * [Caching pada level query database](../../../README-id.md#caching-at-the-database-query-level)
     * [Caching pada level objek](../../../README-id.md#caching-at-the-object-level)
-* Kapan memperbarui cache
+* Kapan cache diperbarui
     * [Cache-aside](../../../README-id.md#cache-aside)
     * [Write-through](../../../README-id.md#write-through)
     * [Write-behind (write-back)](../../../README-id.md#write-behind-write-back)
@@ -365,17 +365,17 @@ Kami juga sebaiknya mempertimbangkan memindahkan sebagian data ke **NoSQL Databa
 
 ### Keamanan
 
-Rujuk [bagian keamanan](../../../README-id.md#security).
+Baca [bagian keamanan](../../../README-id.md#security).
 
 <a id="latency-numbers"></a>
 
 ### Angka latency
 
-Lihat [Angka latency yang harus diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
+Lihat [angka latency yang perlu diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
 
 <a id="ongoing"></a>
 
-### Berkelanjutan
+### Langkah berkelanjutan
 
-* Terus lakukan benchmarking dan monitoring sistem Anda untuk menangani bottleneck saat muncul
+* Terus lakukan benchmark dan pantau sistem untuk mengatasi bottleneck yang muncul
 * Scaling adalah proses iteratif

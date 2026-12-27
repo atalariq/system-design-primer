@@ -16,19 +16,19 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
 
 <a id="constraints-and-assumptions"></a>
 
-## Batasan dan asumsi
+## Constraint dan asumsi
 
-* Asumsikan kita berfokus pada workflow berikut:
+* Anggap kita berfokus pada workflow berikut:
     * Hanya percakapan teks
-    * User
-        * Menambahkan user
-        * Menghapus user
-        * Memperbarui user
-        * Menambahkan ke daftar teman seorang user
+    * Pengguna
+        * Menambahkan pengguna
+        * Menghapus pengguna
+        * Memperbarui pengguna
+        * Menambahkan ke daftar teman seorang pengguna
             * Menambahkan permintaan pertemanan
                 * Menyetujui permintaan pertemanan
                 * Menolak permintaan pertemanan
-        * Menghapus dari daftar teman seorang user
+        * Menghapus dari daftar teman seorang pengguna
     * Membuat group chat
         * Mengundang teman ke group chat
         * Mengirim pesan ke group chat

@@ -8,7 +8,7 @@ title: "Rancang key-value cache untuk menyimpan hasil query web server terbaru"
 
 # Rancang key-value cache untuk menyimpan hasil query web server terbaru
 
-*Catatan: Dokumen ini menautkan langsung ke area relevan yang ada di [topik system design](../../../README-id.md#index-of-system-design-topics) untuk menghindari duplikasi. Rujuk konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatif.*
+*Catatan: Dokumen ini langsung menautkan ke bagian terkait di [topik system design](../../../README-id.md#index-of-system-design-topics) supaya tidak ada pengulangan. Baca konten yang ditautkan untuk poin pembahasan umum, trade-off, dan alternatifnya.*
 <a id="step-1-outline-use-cases-and-constraints"></a>
 
 ## Langkah 1: Uraikan use case dan constraint
@@ -17,7 +17,7 @@ title: "Rancang key-value cache untuk menyimpan hasil query web server terbaru"
 > Ajukan pertanyaan untuk memperjelas use case dan constraint.
 > Bahas asumsi.
 
-Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisikan beberapa use case dan constraint.
+Karena tidak ada pewawancara yang bisa menjawab pertanyaan klarifikasi, kita tentukan sendiri beberapa use case dan constraint.
 
 <a id="use-cases"></a>
 
@@ -25,11 +25,11 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="well-scope-the-problem-to-handle-only-the-following-use-cases"></a>
 
-#### Kami membatasi masalah hanya untuk menangani use case berikut
+#### Batasi masalah hanya pada use case berikut
 
 * **Pengguna** mengirim request pencarian yang menghasilkan cache hit
 * **Pengguna** mengirim request pencarian yang menghasilkan cache miss
-* **Layanan** memiliki high availability
+* **Layanan** punya high availability
 
 <a id="constraints-and-assumptions"></a>
 
@@ -37,33 +37,33 @@ Tanpa pewawancara untuk menjawab pertanyaan klarifikasi, kami akan mendefinisika
 
 <a id="state-assumptions"></a>
 
-#### Nyatakan asumsi
+#### Tetapkan asumsi
 
-* Traffic tidak terdistribusi secara merata
+* Traffic tidak tersebar merata
     * Query populer seharusnya hampir selalu ada di cache
-    * Perlu menentukan cara kedaluwarsa/refresh
-* Penyajian dari cache memerlukan lookup cepat
-* Latency rendah antarmesin
-* Memori terbatas di cache
-    * Perlu menentukan apa yang disimpan/dihapus
-    * Perlu meng-cache jutaan query
+    * Perlu ditentukan cara membuat entri kedaluwarsa/memperbaruinya
+* Melayani dari cache memerlukan lookup yang cepat
+* Latency antarmesin rendah
+* Memori di cache terbatas
+    * Perlu ditentukan apa yang dipertahankan/dihapus
+    * Jutaan query perlu disimpan di cache
 * 10 juta pengguna
 * 10 miliar query per bulan
 
 <a id="calculate-usage"></a>
 
-#### Hitung penggunaan
+#### Hitung pemakaian
 
-**Klarifikasi dengan pewawancara Anda apakah Anda sebaiknya menjalankan perhitungan penggunaan back-of-the-envelope.**
+**Tanyakan kepada pewawancara apakah Anda perlu membuat perkiraan kasar (back-of-the-envelope) untuk pemakaian.**
 
-* Cache menyimpan daftar terurut key: query, value: results
-    * `query` - 50 bytes
-    * `title` - 20 bytes
-    * `snippet` - 200 bytes
-    * Total: 270 bytes
-* 2,7 TB data cache per bulan jika semua 10 miliar query unik dan semuanya disimpan
-    * 270 bytes per pencarian * 10 miliar pencarian per bulan
-    * Asumsi menyatakan memori terbatas, perlu menentukan cara membuat konten kedaluwarsa
+* Cache menyimpan daftar terurut berisi key: query, value: hasil
+    * `query` - 50 byte
+    * `title` - 20 byte
+    * `snippet` - 200 byte
+    * Total: 270 byte
+* 2,7 TB data cache per bulan jika semua dari 10 miliar query itu unik dan semuanya disimpan
+    * 270 byte per pencarian * 10 miliar pencarian per bulan
+    * Asumsinya memori terbatas, jadi perlu ditentukan cara membuat isi cache kedaluwarsa
 * 4.000 request per detik
 
 Panduan konversi praktis:
@@ -76,7 +76,7 @@ Panduan konversi praktis:
 
 ## Langkah 2: Buat desain tingkat tinggi
 
-> Uraikan desain tingkat tinggi dengan semua komponen penting.
+> Buat garis besar desain tingkat tinggi dengan semua komponen penting.
 
 ![Desain tingkat tinggi key-value store](../../../assets/diagrams/sdp_id_2c037135cc611650a12f.png)
 
@@ -85,42 +85,42 @@ Panduan konversi praktis:
 
 ## Langkah 3: Rancang komponen inti
 
-> Telusuri detail setiap komponen inti.
+> Bahas detail setiap komponen inti.
 
 <a id="use-case-user-sends-a-request-resulting-in-a-cache-hit"></a>
 
 ### Use case: Pengguna mengirim request yang menghasilkan cache hit
 
-Query populer dapat disajikan dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi latency baca dan menghindari overload pada **Reverse Index Service** dan **Document Service**. Membaca 1 MB secara berurutan dari memori membutuhkan sekitar 250 mikrodetik, sedangkan membaca dari SSD membutuhkan 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Query populer bisa dilayani dari **Memory Cache** seperti Redis atau Memcached untuk mengurangi latency baca dan mencegah **Reverse Index Service** serta **Document Service** kelebihan beban. Membaca 1 MB secara berurutan dari memori perlu sekitar 250 mikrodetik, sedangkan dari SSD 4x lebih lama dan dari disk 80x lebih lama.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
-Karena cache memiliki kapasitas terbatas, kami akan menggunakan pendekatan least recently used (LRU) untuk membuat entri lama kedaluwarsa.
+Karena kapasitas cache terbatas, kita akan memakai pendekatan least recently used (LRU) untuk membuang entri lama.
 
 * **Client** mengirim request ke **Web Server**, yang berjalan sebagai [reverse proxy](../../../README-id.md#reverse-proxy-web-server)
 * **Web Server** meneruskan request ke server **Query API**
 * Server **Query API** melakukan hal berikut:
-    * Mengurai query
+    * Melakukan parsing pada query
         * Menghapus markup
-        * Memecah teks menjadi term
+        * Memecah teks menjadi beberapa istilah
         * Memperbaiki typo
         * Menormalisasi kapitalisasi
-        * Mengonversi query agar menggunakan operasi boolean
-    * Memeriksa **Memory Cache** untuk konten yang cocok dengan query
+        * Mengubah query supaya memakai operasi boolean
+    * Mencari konten yang cocok dengan query di **Memory Cache**
         * Jika ada hit di **Memory Cache**, **Memory Cache** melakukan hal berikut:
-            * Memperbarui posisi entri yang di-cache ke depan daftar LRU
-            * Mengembalikan konten yang di-cache
+            * Memindahkan posisi entri itu ke depan daftar LRU
+            * Mengembalikan isi yang tersimpan di cache
         * Jika tidak, **Query API** melakukan hal berikut:
-            * Menggunakan **Reverse Index Service** untuk mencari dokumen yang cocok dengan query
-                * **Reverse Index Service** memberi peringkat hasil yang cocok dan mengembalikan yang teratas
-            * Menggunakan **Document Service** untuk mengembalikan title dan snippet
-            * Memperbarui **Memory Cache** dengan konten tersebut, menempatkan entri di depan daftar LRU
+            * Memakai **Reverse Index Service** untuk mencari dokumen yang cocok dengan query
+                * **Reverse Index Service** memeringkat hasil yang cocok dan mengembalikan yang teratas
+            * Memakai **Document Service** untuk mengembalikan judul dan snippet
+            * Memperbarui **Memory Cache** dengan isi itu dan menaruh entrinya di depan daftar LRU
 
 <a id="cache-implementation"></a>
 
 #### Implementasi cache
 
-Cache dapat menggunakan doubly-linked list: item baru akan ditambahkan ke head sementara item yang akan kedaluwarsa dihapus dari tail. Kami akan menggunakan hash table untuk lookup cepat ke setiap node linked list.
+Cache bisa memakai doubly-linked list: item baru ditambahkan di head, sedangkan item yang akan dibuang diambil dari tail. Kita akan memakai hash table supaya lookup ke setiap node linked list cepat.
 
-**Klarifikasi dengan pewawancara Anda berapa banyak kode yang diharapkan Anda tulis**.
+**Tanyakan kepada pewawancara berapa banyak kode yang perlu Anda tulis**.
 
 Implementasi **Query API Server**:
 
@@ -225,36 +225,36 @@ class Cache(object):
 
 <a id="when-to-update-the-cache"></a>
 
-#### Kapan memperbarui cache
+#### Kapan cache diperbarui
 
 Cache sebaiknya diperbarui ketika:
 
-* Konten halaman berubah
+* Isi halaman berubah
 * Halaman dihapus atau halaman baru ditambahkan
 * Peringkat halaman berubah
 
-Cara paling langsung untuk menangani kasus-kasus ini adalah dengan menetapkan waktu maksimum suatu entri yang di-cache dapat berada di cache sebelum diperbarui, biasanya disebut time to live (TTL).
+Cara paling sederhana untuk menangani kasus ini adalah menetapkan batas waktu maksimum sebuah entri boleh berada di cache sebelum diperbarui, yang biasa disebut time to live (TTL).
 
-Rujuk [Kapan memperbarui cache](../../../README-id.md#when-to-update-the-cache) untuk trade-off dan alternatif. Pendekatan di atas menjelaskan [cache-aside](../../../README-id.md#cache-aside).
+Baca [Kapan cache diperbarui](../../../README-id.md#when-to-update-the-cache) untuk trade-off dan alternatifnya. Pendekatan di atas adalah [cache-aside](../../../README-id.md#cache-aside).
 <a id="step-4-scale-the-design"></a>
 
 ## Langkah 4: Lakukan scaling pada desain
 
-> Identifikasi dan tangani bottleneck, dengan mempertimbangkan constraint.
+> Temukan dan atasi bottleneck berdasarkan constraint yang ada.
 
 ![Desain key-value store untuk search engine](../../../assets/diagrams/sdp_id_0add63466555e5b378d5.png)
 
-<span class="diagram-caption" data-diagram="4j99mhe">Keterangan: Client melakukan lookup DNS, lalu permintaan masuk lewat Load Balancer dan Web Server ke Query API. Query API memakai Memory Cache dan meneruskan pencarian ke Reverse Index Service serta Document Service. Reverse Index Service mengembalikan daftar dokumen yang cocok, lalu Document Service menyusun isi dokumen itu.</span>
+<span class="diagram-caption" data-diagram="4j99mhe">Keterangan: Client melakukan lookup DNS, lalu request masuk lewat Load Balancer dan Web Server ke Query API. Query API memakai Memory Cache dan meneruskan pencarian ke Reverse Index Service serta Document Service. Reverse Index Service mengembalikan daftar dokumen yang cocok, lalu Document Service menyusun isi dokumen itu.</span>
 
-**Penting: Jangan langsung melompat ke desain final dari desain awal!**
+**Penting: Jangan langsung melompat dari desain awal ke desain akhir!**
 
-Nyatakan bahwa Anda akan 1) **Benchmark/Load Test**, 2) **Profile** untuk mencari bottleneck, 3) menangani bottleneck sambil mengevaluasi alternatif dan trade-off, dan 4) mengulanginya. Lihat [Merancang sistem yang melakukan scaling ke jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
+Jelaskan bahwa Anda akan 1) melakukan **Benchmark/Load Test**, 2) melakukan **Profiling** untuk menemukan bottleneck, 3) mengatasi bottleneck sambil mengevaluasi alternatif dan trade-off, lalu 4) mengulanginya. Lihat [Rancang sistem yang bisa menangani jutaan pengguna di AWS](../scaling_aws/README-id.md) sebagai contoh cara melakukan scaling desain awal secara iteratif.
 
-Penting untuk membahas bottleneck apa yang mungkin Anda temui dengan desain awal dan bagaimana Anda mungkin menangani masing-masingnya. Misalnya, masalah apa yang ditangani dengan menambahkan **Load Balancer** dengan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** untuk masing-masing?
+Penting untuk membahas bottleneck yang mungkin muncul di desain awal dan cara mengatasinya satu per satu. Misalnya, masalah apa yang teratasi dengan menambahkan **Load Balancer** dan beberapa **Web Server**? **CDN**? **Master-Slave Replica**? Apa alternatif dan **Trade-Off** masing-masing?
 
-Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani masalah scalability. Load balancer internal tidak ditampilkan untuk mengurangi kerumitan.
+Kita akan menambahkan beberapa komponen untuk melengkapi desain dan mengatasi masalah scalability. Load balancer internal tidak ditampilkan supaya diagram tetap sederhana.
 
-*Untuk menghindari pengulangan pembahasan*, rujuk [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatif:
+*Supaya pembahasan tidak berulang*, baca [topik system design](../../../README-id.md#index-of-system-design-topics) berikut untuk poin pembahasan utama, trade-off, dan alternatifnya:
 
 * [DNS](../../../README-id.md#domain-name-system)
 * [Load balancer](../../../README-id.md#load-balancer)
@@ -269,16 +269,15 @@ Kami akan memperkenalkan beberapa komponen untuk melengkapi desain dan menangani
 
 ### Memperluas Memory Cache ke banyak mesin
 
-Untuk menangani beban request yang berat dan jumlah memori besar yang dibutuhkan, kami akan melakukan horizontal scaling. Kami memiliki tiga opsi utama untuk menyimpan data pada cluster **Memory Cache** kami:
+Untuk menangani beban request yang berat dan kebutuhan memori yang besar, kita akan melakukan horizontal scaling. Ada tiga pilihan utama untuk menyimpan data di cluster **Memory Cache**:
 
-* **Setiap mesin di cache cluster memiliki cache sendiri** - Sederhana, meskipun kemungkinan menghasilkan cache hit rate yang rendah.
-* **Setiap mesin di cache cluster memiliki salinan cache** - Sederhana, meskipun penggunaan memorinya tidak efisien.
-* **Cache di-[shard](../../../README-id.md#sharding) ke semua mesin di cache cluster** - Lebih kompleks, meskipun kemungkinan merupakan opsi terbaik. Kami dapat menggunakan hashing untuk menentukan mesin mana yang mungkin memiliki hasil cache suatu query dengan `machine = hash(query)`. Kami kemungkinan ingin menggunakan [consistent hashing](../../../README-id.md#under-development).
-<a id="additional-talking-points"></a>
+* **Setiap mesin di cluster cache punya cache sendiri** - Sederhana, tetapi cache hit rate-nya kemungkinan besar rendah.
+* **Setiap mesin di cluster cache punya salinan cache** - Sederhana, tetapi pemakaian memorinya tidak efisien.
+* **Cache di-[shard](../../../README-id.md#sharding) ke semua mesin di cluster cache** - Lebih kompleks, tetapi kemungkinan besar ini pilihan terbaik. Kita bisa memakai hashing untuk menentukan mesin mana yang mungkin menyimpan hasil sebuah query dengan `machine = hash(query)`. Kemungkinan besar kita perlu memakai [consistent hashing](../../../README-id.md#under-development). <a id="additional-talking-points"></a>
 
 ## Poin pembahasan tambahan
 
-> Topik tambahan untuk ditelusuri, tergantung ruang lingkup masalah dan waktu yang tersisa.
+> Topik tambahan yang bisa didalami, tergantung cakupan masalah dan waktu yang tersisa.
 
 <a id="sql-scaling-patterns"></a>
 
@@ -300,16 +299,16 @@ Untuk menangani beban request yang berat dan jumlah memori besar yang dibutuhkan
 
 ### Caching
 
-* Di mana melakukan cache
+* Di mana cache dipasang
     * [Client caching](../../../README-id.md#client-caching)
     * [CDN caching](../../../README-id.md#cdn-caching)
     * [Web server caching](../../../README-id.md#web-server-caching)
     * [Database caching](../../../README-id.md#database-caching)
     * [Application caching](../../../README-id.md#application-caching)
-* Apa yang di-cache
+* Apa yang disimpan di cache
     * [Caching pada level query database](../../../README-id.md#caching-at-the-database-query-level)
     * [Caching pada level objek](../../../README-id.md#caching-at-the-object-level)
-* Kapan memperbarui cache
+* Kapan cache diperbarui
     * [Cache-aside](../../../README-id.md#cache-aside)
     * [Write-through](../../../README-id.md#write-through)
     * [Write-behind (write-back)](../../../README-id.md#write-behind-write-back)
@@ -337,17 +336,17 @@ Untuk menangani beban request yang berat dan jumlah memori besar yang dibutuhkan
 
 ### Keamanan
 
-Rujuk [bagian keamanan](../../../README-id.md#security).
+Baca [bagian keamanan](../../../README-id.md#security).
 
 <a id="latency-numbers"></a>
 
 ### Angka latency
 
-Lihat [Angka latency yang harus diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
+Lihat [angka latency yang perlu diketahui setiap programmer](../../../README-id.md#latency-numbers-every-programmer-should-know).
 
 <a id="ongoing"></a>
 
-### Berkelanjutan
+### Langkah berkelanjutan
 
-* Terus lakukan benchmarking dan monitoring sistem Anda untuk menangani bottleneck saat muncul
+* Terus lakukan benchmark dan pantau sistem untuk mengatasi bottleneck yang muncul
 * Scaling adalah proses iteratif

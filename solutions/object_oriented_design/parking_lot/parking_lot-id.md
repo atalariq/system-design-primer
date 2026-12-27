@@ -16,17 +16,17 @@ Notebook ini disusun oleh [Donne Martin](https://github.com/donnemartin). Inform
 
 <a id="constraints-and-assumptions"></a>
 
-## Batasan dan asumsi
+## Constraint dan asumsi
 
 * Jenis kendaraan apa yang perlu kita dukung?
     * Motorcycle, Car, Bus
-* Apakah setiap jenis kendaraan membutuhkan jumlah tempat parkir yang berbeda?
+* Apakah setiap jenis kendaraan memerlukan jumlah tempat parkir yang berbeda?
     * Ya
     * Motorcycle spot -> Motorcycle
     * Compact spot -> Motorcycle, Car
     * Large spot -> Motorcycle, Car
-    * Bus dapat parkir jika tersedia 5 "large" spot yang berurutan
-* Apakah tempat parkir memiliki beberapa lantai?
+    * Bus bisa parkir jika tersedia 5 "large" spot yang berurutan
+* Apakah tempat parkir punya beberapa lantai?
     * Ya
 
 <a id="solution"></a>
